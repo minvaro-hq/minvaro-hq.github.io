@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minvaro: Data that works. Web data tools for teams and AI agents</title>
+<link rel="canonical" href="https://minvaro-hq.github.io/">
+    <meta name="description" content="Minvaro builds reliable web data tools: job and hiring intelligence, app review insights, brand and domain research. Ready-to-use data for teams and AI agents." />
+    <meta name="theme-color" content="#0B1220" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Minvaro" />
+    <meta property="og:title" content="Minvaro: Data that works. Web data tools for teams and AI agents" />
+    <meta property="og:description" content="Minvaro builds reliable web data tools: job and hiring intelligence, app review insights, brand and domain research. Ready-to-use data for teams and AI agents." />
+    <meta property="og:image" content="https://minvaro-hq.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_419" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Minvaro: Data that works. Web data tools for teams and AI agents" />
+    <meta name="twitter:description" content="Minvaro builds reliable web data tools: job and hiring intelligence, app review insights, brand and domain research. Ready-to-use data for teams and AI agents." />
+    <meta name="twitter:image" content="https://minvaro-hq.github.io/og-image.png" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1220'/%3E%3Cg transform='translate(9,8) scale(0.72)'%3E%3Cpolygon points='6,58 6,16 20,8 20,58' fill='%2314B8A6'/%3E%3Cpolygon points='20,8 32,30 32,48 20,26' fill='%2399F6E4'/%3E%3Cpolygon points='44,8 32,30 32,48 44,26' fill='%232DD4BF'/%3E%3Cpolygon points='44,8 58,16 58,58 44,58' fill='%230F766E'/%3E%3Cpolygon points='32,48 28,40.5 32,33 36,40.5' fill='%23F59E0B'/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Minvaro",
+            "slogan": "Data that works.",
+            "description": "Minvaro builds reliable web data tools: job and hiring intelligence, app review insights, brand and domain research.",
+            "sameAs": ["https://apify.com/minvaro"]
+          },
+          {
+            "@type": "ItemList",
+            "name": "Minvaro tools",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "ATS Jobs Radar", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://apify.com/minvaro/ats-jobs-radar", "description": "Every open job from Greenhouse, Lever, Ashby, Workable, Recruitee and SmartRecruiters career sites, in one clean feed." } },
+              { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Company Hiring Signals", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://apify.com/minvaro/company-hiring-signals", "description": "Open roles, new roles in 7 and 30 days, a hiring momentum score and the teams that are scaling." } },
+              { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "App Store Review Insights", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://apify.com/minvaro/app-store-review-insights", "description": "Apple App Store reviews from up to 175 countries, plus an insight report per app." } },
+              { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "Brand Name & Domain Finder", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://apify.com/minvaro/brand-name-domain-finder", "description": "Generate brandable names and check domain availability in bulk across .com, .io, .ai, .co and more." } }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --ink: #0b1220;
+        --ink-2: #0f1a2c;
+        --ink-3: #142238;
+        --teal: #14b8a6;
+        --teal-700: #0f766e;
+        --teal-800: #115e59;
+        --teal-900: #134e4a;
+        --teal-300: #5eead4;
+        --teal-200: #99f6e4;
+        --amber: #f59e0b;
+        --off: #f8fafc;
+        --slate-400: #94a3b8;
+        --slate-600: #475569;
+        --line-d: rgba(148, 163, 184, 0.15);
+        --line-l: rgba(71, 85, 105, 0.16);
+        --r: 14px;
+        --max: 1160px;
+        --gut: 24px;
+        --head: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        --text: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
+      body { margin: 0; font: 400 16px/1.6 var(--text); color: var(--ink); background: var(--off); -webkit-font-smoothing: antialiased; }
+      h1, h2, h3 { font-family: var(--head); margin: 0; letter-spacing: -0.02em; line-height: 1.1; }
+      p { margin: 0; }
+      a { color: inherit; }
+      svg { display: block; }
+      .x-sr { position: absolute; left: -10000px; top: auto; white-space: nowrap; }
+      .x-dark .x-sr, .x-code .x-sr { color: var(--off); }
+      :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+      .x-skip { position: fixed; left: 16px; top: -60px; z-index: 100; background: var(--teal); color: var(--ink); padding: 10px 16px; border-radius: 10px; font-weight: 600; text-decoration: none; transition: top 0.2s; }
+      .x-skip:focus { top: 16px; }
+      .x-wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gut); }
+      .x-dark { background: var(--ink); color: var(--off); }
+      .x-sec { padding: 112px 0; position: relative; }
+      .x-eyebrow { font: 500 13px/1.4 var(--text); letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-700); margin-bottom: 16px; display: inline-flex; align-items: center; gap: 10px; }
+      .x-dark .x-eyebrow { color: var(--teal-300); }
+      .x-eyebrow::before { content: ""; width: 8px; height: 8px; background: currentColor; transform: rotate(45deg); }
+      .x-h2 { font-size: clamp(32px, 4.4vw, 48px); font-weight: 600; max-width: 18ch; }
+      .x-lead { margin-top: 16px; color: var(--slate-600); font-size: 18px; max-width: 58ch; }
+      .x-dark .x-lead { color: var(--slate-400); }
+      .x-shead { margin-bottom: 56px; }
+
+      /* buttons */
+      .x-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 10px; font: 600 15px/1 var(--text); text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: transform 0.2s var(--ease), background-color 0.2s, border-color 0.2s, box-shadow 0.2s; }
+      .x-btn--primary { background: var(--teal); color: var(--ink); box-shadow: 0 0 0 1px rgba(94, 234, 212, 0.3) inset, 0 8px 24px -8px rgba(20, 184, 166, 0.55); }
+      .x-btn--primary:hover { background: var(--teal-300); transform: translateY(-1px); }
+      .x-btn--ghost { border-color: rgba(148, 163, 184, 0.3); color: var(--off); background: #142238; }
+      .x-btn--ghost:hover { border-color: var(--teal-300); background: rgba(20, 184, 166, 0.08); }
+      .x-btn--line { border-color: var(--line-l); color: var(--ink); background: #fff; }
+      .x-btn--line:hover { border-color: var(--teal-700); color: var(--teal-700); }
+      .x-btn svg { width: 16px; height: 16px; }
+
+      /* header */
+      .x-header { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background-color 0.25s, border-color 0.25s, backdrop-filter 0.25s; border-bottom: 1px solid transparent; color: var(--off); background-color: var(--ink); }
+      .x-header.is-scrolled, .x-header.is-open { background-color: rgba(11, 18, 32, 0.86); -webkit-backdrop-filter: saturate(160%) blur(14px); backdrop-filter: saturate(160%) blur(14px); border-bottom-color: var(--line-d); }
+      .x-header__in { display: flex; align-items: center; gap: 24px; height: 72px; }
+      .x-logo { display: inline-flex; align-items: center; min-height: 44px; }
+      .x-logo svg { height: 32px; width: auto; }
+      .x-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+      .x-nav a { text-decoration: none; color: var(--slate-400); font-size: 15px; font-weight: 500; padding: 0 12px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 8px; transition: color 0.2s; }
+      .x-nav a:hover { color: var(--off); }
+      .x-nav a.x-btn--primary, .x-nav a.x-btn--primary:hover { color: var(--ink); }
+      .x-nav .x-nav__cta { display: none; }
+      .x-tools { display: flex; align-items: center; gap: 12px; }
+      .x-lang { display: inline-flex; align-items: center; border: 1px solid var(--line-d); border-radius: 10px; padding: 2px; }
+      .x-lang button { background: none; border: 0; color: var(--slate-400); font: 600 13px/1 var(--text); letter-spacing: 0.04em; min-width: 44px; min-height: 44px; border-radius: 8px; cursor: pointer; }
+      .x-lang button[aria-pressed="true"] { color: var(--ink); background: var(--teal-200); }
+      .x-burger { display: none; width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line-d); background: none; color: var(--off); cursor: pointer; align-items: center; justify-content: center; }
+      .x-burger svg { width: 20px; height: 20px; }
+      .x-burger .x-close { display: none; }
+      .x-header.is-open .x-burger .x-open { display: none; }
+      .x-header.is-open .x-burger .x-close { display: block; }
+
+      /* hero */
+      .x-hero { position: relative; overflow: hidden; padding: 168px 0 0; background: radial-gradient(60% 70% at 78% 30%, rgba(20, 184, 166, 0.22), transparent 70%), radial-gradient(40% 50% at 10% 10%, rgba(15, 118, 110, 0.25), transparent 70%), var(--ink); }
+      .x-hero__grid { position: absolute; inset: 0; background-image: linear-gradient(var(--line-d) 1px, transparent 1px), linear-gradient(90deg, var(--line-d) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(70% 60% at 60% 35%, #000, transparent 80%); mask-image: radial-gradient(70% 60% at 60% 35%, #000, transparent 80%); pointer-events: none; }
+      .x-hero__facets { position: absolute; right: -120px; top: 40px; width: 760px; height: 640px; opacity: 0.9; pointer-events: none; }
+      .x-hero__in { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+      .x-hero h1 { font-size: clamp(48px, 7.4vw, 88px); font-weight: 700; letter-spacing: -0.035em; margin: 8px 0 24px; }
+      .x-hero h1 span { color: var(--off); }
+      .x-hero__sub { font-size: 18px; color: var(--slate-400); max-width: 54ch; }
+      .x-hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+
+      .x-code { background-color: var(--ink-2); background-image: linear-gradient(180deg, rgba(20, 34, 56, 0.92), rgba(11, 18, 32, 0.96)); border: 1px solid var(--line-d); border-radius: var(--r); box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(94, 234, 212, 0.06) inset; overflow: hidden; }
+      .x-code__bar { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line-d); font: 500 13px/1.4 var(--mono); color: var(--slate-400); }
+      .x-code__dots { display: flex; gap: 6px; }
+      .x-code__dots i { width: 10px; height: 10px; border-radius: 50%; background: rgba(148, 163, 184, 0.25); }
+      .x-live { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 999px; background: var(--teal-900); color: var(--teal-200); border: 1px solid rgba(94, 234, 212, 0.3); font: 600 12px/1.4 var(--text); }
+      .x-live i { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2); animation: x-pulse 2s infinite; }
+      @keyframes x-pulse { 50% { box-shadow: 0 0 0 6px rgba(245, 158, 11, 0); } }
+      .x-code pre { margin: 0; padding: 20px 20px 24px; font: 400 14px/1.75 var(--mono); color: #cbd5e1; overflow-x: auto; }
+      .x-k { color: var(--teal-300); }
+      .x-s { color: var(--teal-200); opacity: 0.85; }
+      .x-n { color: #e2e8f0; font-weight: 600; }
+      .x-p { color: var(--slate-400); }
+      .x-code__foot { display: flex; justify-content: space-between; gap: 12px; padding: 12px 20px; border-top: 1px solid var(--line-d); font: 400 12px/1.4 var(--mono); color: var(--slate-400); }
+
+      .x-trust { position: relative; margin-top: 96px; border-top: 1px solid var(--line-d); }
+      .x-trust ul { list-style: none; margin: 0 auto; padding: 0 var(--gut); max-width: var(--max); display: grid; grid-template-columns: repeat(4, 1fr); }
+      .x-trust li { display: flex; align-items: center; gap: 12px; padding: 28px 16px; color: #cbd5e1; font-size: 15px; font-weight: 500; border-left: 1px solid var(--line-d); }
+      .x-trust li:first-child { border-left: 0; padding-left: 0; }
+      .x-trust svg { width: 20px; height: 20px; flex: none; color: var(--teal); }
+
+      /* icons */
+      .x-ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: var(--teal-700); background: linear-gradient(135deg, rgba(20, 184, 166, 0.14), rgba(20, 184, 166, 0.04)); border: 1px solid rgba(15, 118, 110, 0.18); }
+      .x-dark .x-ico { color: var(--teal-300); background: linear-gradient(135deg, rgba(20, 184, 166, 0.18), rgba(20, 184, 166, 0.03)); border-color: rgba(94, 234, 212, 0.18); }
+      .x-ico svg { width: 22px; height: 22px; }
+
+      /* products */
+      .x-products { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .x-card { position: relative; background: #fff; border: 1px solid var(--line-l); border-radius: var(--r); padding: 32px; transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), border-color 0.25s; }
+      .x-card:hover { transform: translateY(-3px); box-shadow: 0 24px 48px -28px rgba(11, 18, 32, 0.28); border-color: rgba(15, 118, 110, 0.35); }
+      .x-card::after { content: ""; position: absolute; top: 0; right: 0; width: 56px; height: 56px; background: linear-gradient(225deg, rgba(20, 184, 166, 0.14) 50%, transparent 50%); border-top-right-radius: var(--r); pointer-events: none; }
+      .x-prod { display: flex; flex-direction: column; }
+      .x-prod__top { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+      .x-prod h3 { font-size: 22px; font-weight: 600; }
+      .x-prod__pitch { color: var(--slate-600); margin-bottom: 20px; }
+      .x-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 10px; font-size: 15px; }
+      .x-list li { display: flex; gap: 12px; }
+      .x-list li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 9px; background: var(--teal); transform: rotate(45deg); }
+      .x-best { font-size: 14px; color: var(--slate-600); padding-top: 16px; border-top: 1px solid var(--line-l); margin-top: auto; }
+      .x-best b { color: var(--ink); font-weight: 600; }
+      .x-prod__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
+      .x-stat { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #fef3c7; color: #92400e; font: 600 13px/1.3 var(--text); border: 1px solid rgba(245, 158, 11, 0.3); }
+      .x-stat::before { content: ""; width: 6px; height: 6px; background: var(--amber); transform: rotate(45deg); }
+      .x-note { margin-top: 32px; font-size: 14px; color: var(--slate-600); text-align: center; }
+
+      /* use cases */
+      .x-uses { background: radial-gradient(50% 60% at 90% 0%, rgba(20, 184, 166, 0.14), transparent 70%), var(--ink); }
+      .x-ugrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+      .x-dcard { position: relative; background: linear-gradient(180deg, rgba(20, 34, 56, 0.7), rgba(15, 26, 44, 0.5)); border: 1px solid var(--line-d); border-radius: var(--r); padding: 32px; transition: transform 0.25s var(--ease), border-color 0.25s; }
+      .x-dcard:hover { transform: translateY(-3px); border-color: rgba(94, 234, 212, 0.3); }
+      .x-dcard h3 { font-size: 20px; font-weight: 600; margin: 24px 0 10px; }
+      .x-dcard p { color: var(--slate-400); }
+      .x-dcard--wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; gap: 32px; align-items: center; background: linear-gradient(110deg, rgba(19, 78, 74, 0.6), rgba(17, 94, 89, 0.25) 60%, rgba(20, 34, 56, 0.6)); border-color: rgba(94, 234, 212, 0.2); overflow: hidden; }
+      .x-dcard--wide h3 { margin-top: 0; }
+      .x-dcard--wide p { color: #cbd5e1; max-width: 60ch; }
+      .x-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+      .x-tags span { font: 500 13px/1 var(--mono); padding: 8px 12px; border-radius: 8px; border: 1px solid rgba(94, 234, 212, 0.25); color: var(--teal-200); }
+      .x-tags span.x-amb { border-color: rgba(245, 158, 11, 0.45); color: #fcd34d; }
+
+      /* how */
+      .x-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: s; }
+      .x-step { padding: 32px 0 0; border-top: 1px solid var(--line-l); }
+      .x-facet { width: 56px; height: 56px; margin-bottom: 24px; position: relative; display: grid; place-items: center; font: 700 22px/1 var(--head); color: var(--off); background-color: var(--teal-900); clip-path: polygon(7% 93%, 7% 25%, 32% 11%, 93% 25%, 93% 93%); }
+      .x-facet svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .x-facet span { position: relative; }
+      .x-step h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+      .x-step p { color: var(--slate-600); }
+      .x-term { margin-top: 56px; }
+      .x-term .x-code__bar { color: var(--slate-400); }
+      .x-term pre { white-space: pre-wrap; word-break: break-all; }
+      .x-copy { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line-d); background: #1e293b; color: #e2e8f0; font: 500 13px/1 var(--text); cursor: pointer; transition: border-color 0.2s, color 0.2s; }
+      .x-copy:hover { border-color: var(--teal-300); color: var(--teal-200); }
+      .x-copy svg { width: 15px; height: 15px; }
+
+      /* principles */
+      .x-princ { background: #fff; border-top: 1px solid var(--line-l); }
+      .x-pgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+      .x-pgrid .x-card { padding: 28px; background: var(--off); }
+      .x-pgrid h3 { font-size: 18px; font-weight: 600; margin: 20px 0 8px; }
+      .x-pgrid p { color: var(--slate-600); font-size: 15px; }
+
+      /* request */
+      .x-req { padding: 0 0 112px; background: #fff; }
+      .x-band { position: relative; overflow: hidden; border-radius: 20px; padding: 64px; background-color: var(--ink); background-image: radial-gradient(60% 120% at 100% 0%, rgba(20, 184, 166, 0.28), transparent 60%), linear-gradient(135deg, var(--ink) 40%, var(--teal-900)); color: var(--off); display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; }
+      .x-band::before { content: ""; position: absolute; left: 64px; top: 0; width: 72px; height: 3px; background: var(--amber); }
+      .x-band h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 600; max-width: 22ch; }
+      .x-band p { color: #cbd5e1; margin-top: 12px; max-width: 52ch; font-size: 17px; }
+      .x-band__facets { position: absolute; right: -40px; bottom: -60px; width: 320px; height: 240px; opacity: 0.5; pointer-events: none; }
+
+      /* brand kit */
+      .x-brand { background: var(--off); border-top: 1px solid var(--line-l); padding: 96px 0; }
+      .x-bgrid { display: grid; grid-template-columns: 1fr 1fr 0.6fr; gap: 16px; }
+      .x-tile { border: 1px solid var(--line-l); border-radius: var(--r); padding: 40px 32px; display: grid; place-items: center; min-height: 180px; position: relative; background: #fff; }
+      .x-tile--dark { background: var(--ink); border-color: var(--ink); }
+      .x-tile svg { width: 100%; max-width: 220px; height: auto; }
+      .x-tile--mark svg { max-width: 72px; }
+      .x-tile small { position: absolute; left: 16px; bottom: 12px; font: 500 12px/1 var(--text); color: var(--slate-600); }
+      .x-tile--dark small { color: var(--slate-400); }
+      .x-swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 16px; }
+      .x-sw { border: 1px solid var(--line-l); border-radius: var(--r); overflow: hidden; background: #fff; }
+      .x-sw i { display: block; height: 88px; }
+      .x-sw div { padding: 12px 16px; font-size: 14px; }
+      .x-sw b { display: block; font-weight: 600; }
+      .x-sw code { font: 400 13px/1.4 var(--mono); color: var(--slate-600); }
+      .x-type { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+      .x-type .x-tile { place-items: start; min-height: 0; padding: 28px 32px; }
+      .x-type__big { font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; margin: 8px 0 12px; }
+      .x-type__meta { font: 500 13px/1.4 var(--text); color: var(--slate-600); }
+      .x-rules { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: r; }
+      .x-rules li { border: 1px solid var(--line-l); border-radius: var(--r); padding: 20px; background: #fff; font-size: 15px; color: var(--slate-600); counter-increment: r; }
+      .x-rules li::before { content: "0" counter(r); display: block; font: 600 13px/1 var(--head); color: var(--teal-700); margin-bottom: 12px; }
+
+      /* footer */
+      .x-foot { background: var(--ink); color: var(--slate-400); padding: 72px 0 40px; border-top: 1px solid var(--line-d); }
+      .x-foot__in { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; }
+      .x-foot__brand svg { height: 32px; width: auto; }
+      .x-foot__brand p { margin-top: 16px; color: #cbd5e1; font-family: var(--head); font-size: 18px; }
+      .x-foot h2 { font: 600 13px/1 var(--text); letter-spacing: 0.08em; text-transform: uppercase; color: var(--off); margin-bottom: 16px; }
+      .x-foot ul { list-style: none; margin: 0; padding: 0; }
+      .x-foot li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: 15px; transition: color 0.2s; }
+      .x-foot li a:hover { color: var(--teal-200); }
+      .x-foot__base { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line-d); font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+      /* responsive */
+      @media (max-width: 1020px) {
+        .x-hero__in { grid-template-columns: 1fr; }
+        .x-pgrid { grid-template-columns: repeat(2, 1fr); }
+        .x-rules { grid-template-columns: repeat(2, 1fr); }
+        .x-trust ul { grid-template-columns: repeat(2, 1fr); }
+        .x-trust li:nth-child(3) { border-left: 0; padding-left: 0; }
+        .x-trust li { border-top: 1px solid var(--line-d); }
+        .x-trust li:nth-child(-n + 2) { border-top: 0; }
+      }
+      @media (max-width: 860px) {
+        .x-nav, .x-header__cta { display: none; }
+        .x-burger { display: inline-flex; }
+        .x-tools { margin-left: auto; }
+        .x-header.is-open .x-nav { display: flex; flex-direction: column; align-items: stretch; position: absolute; top: 72px; left: 0; right: 0; margin: 0; padding: 8px var(--gut) 24px; background: rgba(11, 18, 32, 0.96); border-bottom: 1px solid var(--line-d); }
+        .x-header.is-open .x-nav a { font-size: 17px; color: var(--off); border-bottom: 1px solid var(--line-d); border-radius: 0; min-height: 52px; padding: 0; }
+        .x-header.is-open .x-nav .x-nav__cta { display: inline-flex; margin-top: 16px; border: 0; border-radius: 10px; justify-content: center; color: var(--ink); }
+        .x-products, .x-ugrid, .x-steps { grid-template-columns: 1fr; }
+        .x-dcard--wide { grid-template-columns: 1fr; gap: 20px; }
+        .x-band { grid-template-columns: 1fr; padding: 48px 28px; }
+        .x-band::before { left: 28px; }
+        .x-bgrid { grid-template-columns: 1fr 1fr; }
+        .x-bgrid .x-tile--mark { grid-column: 1 / -1; }
+        .x-swatches { grid-template-columns: repeat(3, 1fr); }
+        .x-type { grid-template-columns: 1fr; }
+        .x-foot__in { grid-template-columns: 1fr 1fr; }
+        .x-foot__brand { grid-column: 1 / -1; }
+        .x-sec { padding: 80px 0; }
+        .x-req { padding-bottom: 80px; }
+      }
+      @media (max-width: 560px) {
+        :root { --gut: 20px; }
+        .x-hero { padding-top: 128px; }
+        .x-hero__facets { width: 520px; right: -260px; opacity: 0.6; }
+        .x-trust { margin-top: 64px; }
+        .x-trust ul { grid-template-columns: 1fr; }
+        .x-trust li { border-left: 0; padding-left: 0; border-top: 1px solid var(--line-d); padding: 18px 0; }
+        .x-trust li:nth-child(2) { border-top: 1px solid var(--line-d); }
+        .x-card, .x-dcard { padding: 24px; }
+        .x-pgrid, .x-rules, .x-bgrid { grid-template-columns: 1fr; }
+        .x-swatches { grid-template-columns: repeat(2, 1fr); }
+        .x-code pre { font-size: 13px; }
+        .x-btn { width: 100%; }
+        .x-header .x-btn, .x-prod__foot .x-btn { width: auto; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+        .x-card:hover, .x-dcard:hover, .x-btn:hover { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="mk-d" viewBox="0 0 64 64"><polygon points="6,58 6,16 20,8 20,58" fill="#14B8A6"/><polygon points="20,8 32,30 32,48 20,26" fill="#99F6E4"/><polygon points="44,8 32,30 32,48 44,26" fill="#2DD4BF"/><polygon points="44,8 58,16 58,58 44,58" fill="#0F766E"/><polygon points="32,48 28,40.5 32,33 36,40.5" fill="#F59E0B"/></symbol>
+        <symbol id="mk-l" viewBox="0 0 64 64"><polygon points="6,58 6,16 20,8 20,58" fill="#0F766E"/><polygon points="20,8 32,30 32,48 20,26" fill="#5EEAD4"/><polygon points="44,8 32,30 32,48 44,26" fill="#14B8A6"/><polygon points="44,8 58,16 58,58 44,58" fill="#115E59"/><polygon points="32,48 28,40.5 32,33 36,40.5" fill="#F59E0B"/></symbol>
+        <symbol id="wm" viewBox="0 0 248 64"><path fill="currentColor" d="M77.21859033203125 47.0V25.25299462890625H82.16642578125V27.7059892578125H82.91222900390625Q83.4996279296875 26.59059033203125 84.84272631835938 25.738093017578127Q86.18582470703124 24.885595703125002 88.43421826171875 24.885595703125002Q90.8124150390625 24.885595703125002 92.25506262207031 25.837642211914066Q93.69771020507812 26.789688720703126 94.4380107421875 28.28018603515625H95.18381396484375Q95.93181396484374 26.825989257812502 97.33431127929687 25.85579248046875Q98.73680859375 24.885595703125002 101.306404296875 24.885595703125002Q103.3612021484375 24.885595703125002 105.00735241699218 25.751295166015627Q106.65350268554687 26.61699462890625 107.63195349121094 28.33189624023438Q108.610404296875 30.046797851562502 108.610404296875 32.602103759765626V47.0H103.57456884765625V32.97500537109375Q103.57456884765625 31.086311279296876 102.56972448730468 30.0996171875Q101.56488012695313 29.112923095703128 99.74659033203125 29.112923095703128Q97.73909838867188 29.112923095703128 96.5857567138672 30.399917724609374Q95.4324150390625 31.686912353515623 95.4324150390625 34.09260107421875V47.0H90.39657958984375V32.97500537109375Q90.39657958984375 31.086311279296876 89.39173522949218 30.0996171875Q88.38689086914063 29.112923095703128 86.56860107421875 29.112923095703128Q84.56110913085938 29.112923095703128 83.4077674560547 30.399917724609374Q82.25442578125 31.686912353515623 82.25442578125 34.09260107421875V47.0ZM114.33859033203126 47.0V25.25299462890625H119.37442578125001V47.0ZM116.85650805664064 22.50080859375Q115.45290161132813 22.50080859375 114.48434704589845 21.586704833984378Q113.51579248046876 20.67260107421875 113.51579248046876 19.1963935546875Q113.51579248046876 17.712486572265625 114.48434704589845 16.802232543945316Q115.45290161132813 15.891978515625002 116.85650805664064 15.891978515625002Q118.30411450195314 15.891978515625002 119.25066906738283 16.802232543945316Q120.19722363281251 17.712486572265625 120.19722363281251 19.1963935546875Q120.19722363281251 20.67260107421875 119.25066906738283 21.586704833984378Q118.30411450195314 22.50080859375 116.85650805664064 22.50080859375ZM125.32259033203125 47.0V25.25299462890625H130.27042578125V28.305481201171876H131.01622900390626Q131.59042578125 27.061388183593753 133.10402148437498 25.973491943359377Q134.6176171875 24.885595703125002 137.6503112792969 24.885595703125002Q140.16381396484374 24.885595703125002 142.08166369628907 26.01694812011719Q143.99951342773437 27.148300537109375 145.07476208496092 29.178901611328126Q146.1500107421875 31.209502685546877 146.1500107421875 33.976V47.0H141.11417529296875V34.36980322265625Q141.11417529296875 31.72101611328125 139.80793200683593 30.435119873046876Q138.50168872070313 29.1492236328125 136.1344973144531 29.1492236328125Q133.4516064453125 29.1492236328125 131.90501611328125 30.927917724609376Q130.35842578125 32.70661181640625 130.35842578125 35.98129516601563V47.0ZM156.67417529296873 47.0 149.53738818359375 25.25299462890625H154.89442578125L160.3009016113281 43.30617529296875H161.04670483398436L166.45318066406247 25.25299462890625H171.81021826171875L164.67343115234374 47.0ZM182.14409301757811 47.616Q179.82749194335935 47.616 177.98334167480465 46.80969946289062Q176.13919140624998 46.00339892578125 175.0650411376953 44.452948120117185Q173.9908908691406 42.90249731445313 173.9908908691406 40.681595703125Q173.9908908691406 38.452994628906254 175.0650411376953 36.954243286132815Q176.13919140624998 35.45549194335938 178.03394274902342 34.697041137695315Q179.92869409179687 33.938590332031254 182.3464973144531 33.938590332031254H188.65387475585936V32.62189624023438Q188.65387475585936 30.897109130859377 187.59348120117187 29.826264770507812Q186.53308764648438 28.75542041015625 184.29019677734374 28.75542041015625Q182.0913059082031 28.75542041015625 180.96766369628904 29.7784150390625Q179.844021484375 30.801409667968752 179.48982470703123 32.44369946289063L174.83239355468748 30.897087646484376Q175.36039355468748 29.18659033203125 176.5225438232422 27.777491943359376Q177.68469409179687 26.3683935546875 179.63114489746093 25.502694091796876Q181.57759570312498 24.63699462890625 184.36279785156248 24.63699462890625Q188.62860107421875 24.63699462890625 191.08655456542968 26.785295166015626Q193.5445080566406 28.933595703125 193.5445080566406 32.971699462890626V41.5043720703125Q193.5445080566406 42.8243720703125 194.7765080566406 42.8243720703125H196.590404296875V47.0H193.0483935546875Q191.46659033203125 47.0 190.456787109375 46.204150268554685Q189.44698388671873 45.408300537109376 189.44698388671873 44.07290161132813V43.98270483398438H188.68027905273436Q188.43498388671873 44.587699462890626 187.76893737792966 45.457248657226565Q187.10289086914062 46.3267978515625 185.75979248046875 46.97139892578125Q184.41669409179687 47.616 182.14409301757811 47.616ZM182.97350268554686 43.49757421875Q185.49028979492186 43.49757421875 187.0720822753906 42.06868334960937Q188.65387475585936 40.63979248046875 188.65387475585936 38.20661181640625V37.751212890625H182.68090161132812Q181.0100107421875 37.751212890625 180.01836853027342 38.46895886230469Q179.02672631835935 39.18670483398438 179.02672631835935 40.52869409179688Q179.02672631835935 41.87068334960937 180.06236853027343 42.68412878417969Q181.09801074218748 43.49757421875 182.97350268554686 43.49757421875ZM200.29459033203125 47.0V25.25299462890625H205.24242578125V27.755491943359377H205.98822900390624Q206.4953273925781 26.4123935546875 207.63272631835935 25.788694091796877Q208.77012524414062 25.16499462890625 210.38161718749998 25.16499462890625H212.99851879882812V29.66182470703125H210.25511987304688Q208.0892236328125 29.66182470703125 206.70982470703126 30.82617175292969Q205.33042578125 31.990518798828127 205.33042578125 34.42261181640625V47.0ZM227.2747978515625 47.616Q224.0187978515625 47.616 221.4497459716797 46.284450805664065Q218.88069409179687 44.95290161132812 217.41164221191406 42.448751342773434Q215.94259033203124 39.94460107421875 215.94259033203124 36.463098388671874V35.78989624023438Q215.94259033203124 32.3083935546875 217.41164221191406 29.804243286132813Q218.88069409179687 27.300093017578128 221.4497459716797 25.96854382324219Q224.0187978515625 24.63699462890625 227.2747978515625 24.63699462890625Q230.5307978515625 24.63699462890625 233.09984973144532 25.96854382324219Q235.66890161132812 27.300093017578128 237.13795349121094 29.804243286132813Q238.60700537109375 32.3083935546875 238.60700537109375 35.78989624023438V36.463098388671874Q238.60700537109375 39.94460107421875 237.13795349121094 42.448751342773434Q235.66890161132812 44.95290161132812 233.09984973144532 46.284450805664065Q230.5307978515625 47.616 227.2747978515625 47.616ZM227.2747978515625 43.13456884765625Q230.0423828125 43.13456884765625 231.8067763671875 41.35367797851562Q233.571169921875 39.572787109375 233.571169921875 36.338797851562504V35.91419677734375Q233.571169921875 32.68020751953125 231.8249266357422 30.899316650390624Q230.07868334960938 29.11842578125 227.2747978515625 29.11842578125Q224.51491235351563 29.11842578125 222.7466690673828 30.899316650390624Q220.97842578125 32.68020751953125 220.97842578125 35.91419677734375V36.338797851562504Q220.97842578125 39.572787109375 222.7466690673828 41.35367797851562Q224.51491235351563 43.13456884765625 227.2747978515625 43.13456884765625Z"/></symbol>
+      </defs>
+    </svg>
+    <a class="x-skip" href="#main" data-es="Saltar al contenido">Skip to content</a>
+    <header class="x-header" id="top">
+      <div class="x-wrap x-header__in">
+        <a class="x-logo" href="#main" aria-label="Minvaro, back to top" data-es-aria-label="Minvaro, volver al inicio">
+          <svg viewBox="0 0 248 64" width="125" height="32" aria-hidden="true" style="color: #f8fafc"><use href="#mk-d" width="64" height="64" /><use href="#wm" width="248" height="64" /></svg>
+        </a>
+        <nav class="x-nav" id="x-menu" aria-label="Main" data-es-aria-label="Principal">
+          <a href="#products" data-es="Productos">Products</a>
+          <a href="#use-cases" data-es="Casos de uso">Use cases</a>
+          <a href="#how" data-es="Cómo funciona">How it works</a>
+          <a href="#principles" data-es="Principios">Principles</a>
+          <a class="x-btn x-btn--primary x-nav__cta" href="#products" data-es="Ver herramientas">Explore tools</a>
+        </nav>
+        <div class="x-tools">
+          <div class="x-lang" role="group" aria-label="Language" data-es-aria-label="Idioma">
+            <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+            <button type="button" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+          </div>
+          <a class="x-btn x-btn--primary x-header__cta" href="#products" data-es="Ver herramientas">Explore tools</a>
+          <button class="x-burger" type="button" aria-expanded="false" aria-controls="x-menu" aria-label="Open menu" data-es-aria-label="Abrir menú">
+            <svg class="x-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            <svg class="x-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="x-hero x-dark" aria-labelledby="hero-title">
+        <div class="x-hero__grid" aria-hidden="true"></div>
+        <svg class="x-hero__facets" viewBox="0 0 760 640" fill="none" aria-hidden="true">
+          <g stroke="rgba(148,163,184,.15)" stroke-width="1">
+            <polygon points="120,560 120,200 260,120 260,560" />
+            <polygon points="260,120 380,340 380,520 260,300" fill="rgba(94,234,212,.04)" />
+            <polygon points="500,120 380,340 380,520 500,300" fill="rgba(20,184,166,.05)" />
+            <polygon points="500,120 640,200 640,560 500,560" />
+            <path d="M0 200 L120 200 M640 200 L760 200 M260 120 L500 120 M380 520 L380 640 M60 640 L260 300 M700 640 L500 300" />
+          </g>
+          <polygon points="380,520 352,470 380,420 408,470" fill="none" stroke="rgba(245,158,11,.35)" />
+        </svg>
+        <div class="x-wrap x-hero__in">
+          <div>
+            <p class="x-eyebrow" data-es="Herramientas de datos web para equipos y agentes de IA">Web data tools for teams and AI agents</p>
+            <h1 id="hero-title"><span data-es="Datos que trabajan por vos.">Data that works.</span></h1>
+            <p class="x-hero__sub" data-es="Minvaro convierte la web pública en datos limpios, estructurados y listos para usar. Empleos, señales de contratación, reseñas de apps y dominios, en JSON, CSV o Excel, o directo a tu agente de IA.">Minvaro turns the public web into clean, structured, ready-to-use data. Jobs, hiring signals, app reviews and domains, delivered as JSON, CSV or Excel, or straight into your AI agent.</p>
+            <div class="x-hero__cta">
+              <a class="x-btn x-btn--primary" href="#products"><span data-es="Ver herramientas">Explore tools</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              <a class="x-btn x-btn--ghost" href="https://apify.com/minvaro" target="_blank" rel="noopener"><span data-es="Ver en Apify">View on Apify</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></a>
+            </div>
+          </div>
+          <figure class="x-code" style="margin: 0" aria-label="Sample result from Company Hiring Signals" data-es-aria-label="Resultado de ejemplo de Company Hiring Signals">
+            <div class="x-code__bar">
+              <span class="x-code__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>company-hiring-signals</span>
+              <span class="x-live"><i aria-hidden="true"></i><span data-es="En vivo">Live run</span></span>
+            </div>
+<pre><code><span class="x-p">{</span>
+  <span class="x-k">"company"</span><span class="x-p">:</span> <span class="x-s">"stripe"</span><span class="x-p">,</span>
+  <span class="x-k">"openJobs"</span><span class="x-p">:</span> <span class="x-n">736</span><span class="x-p">,</span>
+  <span class="x-k">"newLast7Days"</span><span class="x-p">:</span> <span class="x-n">41</span><span class="x-p">,</span>
+  <span class="x-k">"hiringMomentum"</span><span class="x-p">:</span> <span class="x-s">"high"</span><span class="x-p">,</span>
+  <span class="x-k">"topFunctions"</span><span class="x-p">: [</span><span class="x-s">"Engineering"</span><span class="x-p">,</span> <span class="x-s">"Sales"</span><span class="x-p">]</span>
+<span class="x-p">}</span></code></pre>
+            <figcaption class="x-code__foot"><span data-es="Ejemplo de resultado">Sample result</span><span>JSON · CSV · Excel</span></figcaption>
+          </figure>
+        </div>
+        <div class="x-trust">
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 7.5-2" /><path d="M4 4l16 16" /></svg><span data-es="Sin logins ni cookies">No logins or cookies needed</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 5v8l-8 5-8-5V8z" /><path d="M9 12l2 2 4-4" /></svg><span data-es="Pagás solo por resultados">Pay only for results</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></svg><span data-es="Modo monitor para cambios diarios">Monitor mode for daily changes</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" /></svg><span data-es="Listo para API, MCP y agentes de IA">API, MCP and AI-agent ready</span></li>
+          </ul>
+        </div>
+      </section>
+      <section class="x-sec" id="products" aria-labelledby="products-title">
+        <div class="x-wrap">
+          <div class="x-shead">
+            <p class="x-eyebrow" data-es="Productos">Products</p>
+            <h2 class="x-h2" id="products-title" data-es="Herramientas que entregan resultados">Tools that ship results</h2>
+          </div>
+          <div class="x-products">
+            <article class="x-card x-prod" aria-labelledby="p1">
+              <div class="x-prod__top">
+                <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><path d="M12 12l5.5-5.5" /><circle cx="12" cy="12" r="0.8" fill="currentColor" /></svg></span>
+                <h3 id="p1">ATS Jobs Radar</h3>
+              </div>
+              <p class="x-prod__pitch" data-es="Todas las vacantes de Greenhouse, Lever, Ashby, Workable, Recruitee y SmartRecruiters en un solo feed limpio.">Every open job from Greenhouse, Lever, Ashby, Workable, Recruitee and SmartRecruiters career sites, in one clean feed.</p>
+              <ul class="x-list">
+                <li data-es="Pegá el sitio o el nombre de la empresa; detectamos la plataforma sola">Paste a company website or name; the board is detected automatically</li>
+                <li data-es="Filtrá por palabra clave, ubicación, remoto y fecha">Filter by keyword, location, remote and posting date</li>
+                <li data-es="El modo monitor devuelve solo vacantes nuevas">Monitor mode returns only new jobs</li>
+              </ul>
+              <p class="x-best"><b data-es="Ideal para:">Best for:</b> <span data-es="reclutadores, portales de empleo, inteligencia de talento">recruiters, job boards, talent intelligence</span></p>
+              <div class="x-prod__foot">
+                <a class="x-btn x-btn--line" href="https://apify.com/minvaro/ats-jobs-radar" target="_blank" rel="noopener"><span data-es="Abrir en Apify">Open on Apify</span><span class="x-sr">: ATS Jobs Radar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></a>
+                <span class="x-stat" data-es="438 vacantes en 10 segundos (prueba)">438 jobs in 10 seconds (test run)</span>
+              </div>
+            </article>
+            <article class="x-card x-prod" aria-labelledby="p2">
+              <div class="x-prod__top">
+                <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16" /><path d="M6 16l4-5 3 3 5-7" /><path d="M14 7h4v4" /></svg></span>
+                <h3 id="p2">Company Hiring Signals</h3>
+              </div>
+              <p class="x-prod__pitch" data-es="Sabé quién está creciendo. Vacantes abiertas, nuevas en 7 y 30 días, un puntaje de impulso de contratación y los equipos que escalan.">Know who is growing. Open roles, new roles in 7 and 30 days, a hiring momentum score and the teams that are scaling.</p>
+              <ul class="x-list">
+                <li data-es="Puntaje de impulso por empresa">Momentum score per company</li>
+                <li data-es="Áreas, seniority, ubicaciones y rangos salariales">Functions, seniority, locations and salary ranges</li>
+                <li data-es="Pensado para prospección B2B e investigación de cuentas">Built for B2B prospecting and account research</li>
+              </ul>
+              <p class="x-best"><b data-es="Ideal para:">Best for:</b> <span data-es="equipos de ventas, inversores, agencias">sales teams, investors, agencies</span></p>
+              <div class="x-prod__foot">
+                <a class="x-btn x-btn--line" href="https://apify.com/minvaro/company-hiring-signals" target="_blank" rel="noopener"><span data-es="Abrir en Apify">Open on Apify</span><span class="x-sr">: Company Hiring Signals</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></a>
+              </div>
+            </article>
+            <article class="x-card x-prod" aria-labelledby="p3">
+              <div class="x-prod__top">
+                <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15a2 2 0 0 1-2 2H8l-4 3.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z" /><path d="M12 7.5l1.1 2.2 2.4.3-1.8 1.7.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.7 2.4-.3z" /></svg></span>
+                <h3 id="p3">App Store Review Insights</h3>
+              </div>
+              <p class="x-prod__pitch" data-es="Reseñas de Apple App Store de hasta 175 países, con un informe de insights por app.">Apple App Store reviews from up to 175 countries, plus an insight report per app.</p>
+              <ul class="x-list">
+                <li data-es="Calificación por versión y por país">Rating by version and by country</li>
+                <li data-es="Principales términos de queja y elogio con ejemplos">Top complaint and praise terms with sample quotes</li>
+                <li data-es="Monitor diario de reseñas nuevas">Daily monitor for new reviews</li>
+              </ul>
+              <p class="x-best"><b data-es="Ideal para:">Best for:</b> <span data-es="equipos de producto, consultores ASO, análisis de competencia">product teams, ASO consultants, competitor research</span></p>
+              <div class="x-prod__foot">
+                <a class="x-btn x-btn--line" href="https://apify.com/minvaro/app-store-review-insights" target="_blank" rel="noopener"><span data-es="Abrir en Apify">Open on Apify</span><span class="x-sr">: App Store Review Insights</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></a>
+              </div>
+            </article>
+            <article class="x-card x-prod" aria-labelledby="p4">
+              <div class="x-prod__top">
+                <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z" /></svg></span>
+                <h3 id="p4">Brand Name &amp; Domain Finder</h3>
+              </div>
+              <p class="x-prod__pitch" data-es="Generá nombres de marca y verificá dominios en masa en .com, .io, .ai, .co y más.">Generate brandable names and check domain availability in bulk across .com, .io, .ai, .co and more.</p>
+              <ul class="x-list">
+                <li data-es="Ideas de nombres desde tus palabras clave">Name ideas from your keywords</li>
+                <li data-es="Verificación RDAP a nivel registro, no estimaciones">Registry-level RDAP checks, not guesses</li>
+                <li data-es="Lista corta de los mejores nombres disponibles">Shortlist of the best available names</li>
+              </ul>
+              <p class="x-best"><b data-es="Ideal para:">Best for:</b> <span data-es="fundadores, agencias, proyectos de naming">founders, agencies, naming projects</span></p>
+              <div class="x-prod__foot">
+                <a class="x-btn x-btn--line" href="https://apify.com/minvaro/brand-name-domain-finder" target="_blank" rel="noopener"><span data-es="Abrir en Apify">Open on Apify</span><span class="x-sr">: Brand Name &amp; Domain Finder</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></a>
+              </div>
+            </article>
+          </div>
+          <p class="x-note" data-es="Todas las herramientas corren en Apify, la plataforma de datos web. Prueba gratis durante el lanzamiento.">All tools run on Apify, the full-stack web data platform. Free to try during launch.</p>
+        </div>
+      </section>
+
+      <section class="x-sec x-dark x-uses" id="use-cases" aria-labelledby="uses-title">
+        <div class="x-wrap">
+          <div class="x-shead">
+            <p class="x-eyebrow" data-es="Casos de uso">Use cases</p>
+            <h2 class="x-h2" id="uses-title" data-es="Hecho para quienes actúan con datos">Built for the people who act on data</h2>
+          </div>
+          <div class="x-ugrid">
+            <article class="x-dcard">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5" /><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" /><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c1.8.9 3 2.9 3 5.5" /></svg></span>
+              <h3 data-es="Talento y reclutamiento">Talent and recruiting</h3>
+              <p data-es="Seguí la contratación en tus empresas objetivo y alimentá portales de empleo con vacantes frescas.">Track hiring at target companies and feed job boards with fresh openings.</p>
+            </article>
+            <article class="x-dcard">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><circle cx="12" cy="12" r="0.8" fill="currentColor" /><path d="M20.5 3.5L12 12" /></svg></span>
+              <h3 data-es="Ventas y crecimiento">Sales and growth</h3>
+              <p data-es="Encontrá empresas que están contratando y creciendo, y elegí el momento justo para contactarlas.">Find companies that are hiring and growing, and time your outreach.</p>
+            </article>
+            <article class="x-dcard">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L20 20" /><path d="M8 10.5h5M10.5 8v5" /></svg></span>
+              <h3 data-es="Producto e investigación">Product and research</h3>
+              <p data-es="Escuchá lo que dicen los usuarios de tu app y de la competencia, y detectá a tiempo una mala versión.">Hear what users say about your app and competitors, and catch bad releases early.</p>
+            </article>
+            <article class="x-dcard x-dcard--wide">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3" /><path d="M12 4v4M9.5 13h.01M14.5 13h.01M2.5 13v2M21.5 13v2" /></svg></span>
+              <div>
+                <h3 data-es="Agentes de IA">AI agents</h3>
+                <p data-es="Cada herramienta se puede llamar desde la API y el servidor MCP de Apify, así tus agentes obtienen datos frescos y estructurados cuando los necesitan.">Every tool is callable through the Apify API and MCP server, so agents get fresh structured data on demand.</p>
+              </div>
+              <div class="x-tags" aria-hidden="true"><span>REST API</span><span class="x-amb">MCP</span><span>JSON</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="x-sec" id="how" aria-labelledby="how-title">
+        <div class="x-wrap">
+          <div class="x-shead">
+            <p class="x-eyebrow" data-es="Cómo funciona">How it works</p>
+            <h2 class="x-h2" id="how-title" data-es="De la pregunta al dataset en minutos">From question to dataset in minutes</h2>
+          </div>
+          <ol class="x-steps" style="list-style: none; margin: 0; padding: 0">
+            <li class="x-step">
+              <div class="x-facet" aria-hidden="true"><svg viewBox="0 0 56 56"><polygon points="4,52 4,14 18,6 18,52" fill="#0F766E" /><polygon points="18,6 52,14 52,52 18,52" fill="#134E4A" /></svg><span>1</span></div>
+              <h3 data-es="Elegí una herramienta">Choose a tool</h3>
+              <p data-es="Elegí una herramienta y pegá tus datos de entrada.">Choose a tool and paste your inputs.</p>
+            </li>
+            <li class="x-step">
+              <div class="x-facet" aria-hidden="true"><svg viewBox="0 0 56 56"><polygon points="4,52 4,14 18,6 18,52" fill="#0F766E" /><polygon points="18,6 52,14 52,52 18,52" fill="#115E59" /></svg><span>2</span></div>
+              <h3 data-es="Ejecutá o programá">Run or schedule</h3>
+              <p data-es="Ejecutá una vez o programalo a diario.">Run once or schedule it daily.</p>
+            </li>
+            <li class="x-step">
+              <div class="x-facet" aria-hidden="true"><svg viewBox="0 0 56 56"><polygon points="4,52 4,14 18,6 18,52" fill="#14B8A6" /><polygon points="18,6 52,14 52,52 18,52" fill="#0F766E" /><polygon points="46,52 42,45 46,38 50,45" fill="#F59E0B" /></svg><span>3</span></div>
+              <h3 data-es="Usá los datos">Use the data</h3>
+              <p data-es="Exportá a JSON, CSV, Excel, Google Sheets, o llamalo desde código y agentes de IA.">Export to JSON, CSV, Excel, Google Sheets, or call it from code and AI agents.</p>
+            </li>
+          </ol>
+          <div class="x-code x-term">
+            <div class="x-code__bar">
+              <span class="x-code__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span data-es="Ejecutar desde código">Run from code</span>
+              <button class="x-copy" type="button" data-copy="x-curl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></svg><span class="x-copy__label" data-es="Copiar">Copy</span></button>
+            </div>
+<pre><code id="x-curl"><span class="x-k">curl</span> -X POST <span class="x-s">"https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/run-sync-get-dataset-items?token=YOUR_TOKEN"</span> -d <span class="x-s">'{"companies":["stripe.com"]}'</span></code></pre>
+            <span class="x-sr" role="status" aria-live="polite" id="x-copy-status"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="x-sec x-princ" id="principles" aria-labelledby="princ-title">
+        <div class="x-wrap">
+          <div class="x-shead">
+            <p class="x-eyebrow" data-es="Principios">Principles</p>
+            <h2 class="x-h2" id="princ-title" data-es="Cómo construimos">How we build</h2>
+          </div>
+          <div class="x-pgrid">
+            <article class="x-card">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z" /><path d="M9 12l2 2 4-4" /></svg></span>
+              <h3 data-es="Confiables por diseño">Reliable by design</h3>
+              <p data-es="Probadas con datos reales antes de publicarse y monitoreadas a diario.">Tested on real data before release, monitored daily.</p>
+            </article>
+            <article class="x-card">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l8-8H20v8.5l-8 8z" /><circle cx="15.5" cy="8.5" r="1.3" /></svg></span>
+              <h3 data-es="Precios transparentes">Transparent pricing</h3>
+              <p data-es="Pagás por resultado, sin suscripciones, sin sorpresas.">Pay per result, no subscriptions, no surprises.</p>
+            </article>
+            <article class="x-card">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z" /><circle cx="12" cy="12" r="3" /></svg></span>
+              <h3 data-es="Datos públicos, con responsabilidad">Public data, responsibly</h3>
+              <p data-es="Usamos solo fuentes disponibles públicamente y respetamos los términos de cada una.">We only use publicly available sources and respect each source's terms.</p>
+            </article>
+            <article class="x-card">
+              <span class="x-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z" /></svg></span>
+              <h3 data-es="Simples y rápidas">Lean and fast</h3>
+              <p data-es="Herramientas chicas y enfocadas que hacen un solo trabajo muy bien.">Small, focused tools that do one job very well.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="x-req" aria-labelledby="req-title">
+        <div class="x-wrap">
+          <div class="x-band">
+            <svg class="x-band__facets" viewBox="0 0 320 240" fill="none" aria-hidden="true"><g stroke="rgba(148,163,184,.25)"><polygon points="40,240 40,90 100,56 100,240" /><polygon points="100,56 160,160 160,240 100,150" /><polygon points="220,56 160,160 160,240 220,150" /><polygon points="220,56 280,90 280,240 220,240" /></g></svg>
+            <div>
+              <h2 id="req-title" data-es="¿Necesitás datos que todavía no cubrimos?">Need data we don't cover yet?</h2>
+              <p data-es="Contanos la fuente y los campos que necesitás. Construimos herramientas nuevas cada semana.">Tell us the source and the fields you need. We build new tools every week.</p>
+            </div>
+            <a class="x-btn x-btn--primary" href="https://apify.com/minvaro" target="_blank" rel="noopener"><span data-es="Escribinos en Apify">Contact us on Apify</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="x-brand" id="brand" aria-labelledby="brand-title">
+        <div class="x-wrap">
+          <div class="x-shead" style="margin-bottom: 40px">
+            <p class="x-eyebrow" data-es="Kit de marca">Brand kit</p>
+            <h2 class="x-h2" id="brand-title" data-es="La marca Minvaro">The Minvaro brand</h2>
+            <p class="x-lead" data-es="Logo, símbolo, colores y tipografías para usar Minvaro de forma correcta.">Logo, symbol, colors and type for using Minvaro correctly.</p>
+          </div>
+          <div class="x-bgrid">
+            <div class="x-tile">
+              <svg viewBox="0 0 248 64" width="220" height="57" role="img" aria-label="Minvaro logo for light backgrounds" data-es-aria-label="Logo Minvaro para fondos claros" style="color: #0b1220"><use href="#mk-l" width="64" height="64" /><use href="#wm" width="248" height="64" /></svg>
+              <small data-es="Logo sobre off-white">Logo on off-white</small>
+            </div>
+            <div class="x-tile x-tile--dark">
+              <svg viewBox="0 0 248 64" width="220" height="57" role="img" aria-label="Minvaro logo for dark backgrounds" data-es-aria-label="Logo Minvaro para fondos oscuros" style="color: #f8fafc"><use href="#mk-d" width="64" height="64" /><use href="#wm" width="248" height="64" /></svg>
+              <small data-es="Logo sobre ink">Logo on ink</small>
+            </div>
+            <div class="x-tile x-tile--mark">
+              <svg viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Minvaro symbol" data-es-aria-label="Símbolo Minvaro"><use href="#mk-l" width="64" height="64" /></svg>
+              <small data-es="Símbolo">Symbol</small>
+            </div>
+          </div>
+          <div class="x-swatches">
+            <div class="x-sw"><i style="background: #0b1220"></i><div><b>Ink</b><code>#0B1220</code></div></div>
+            <div class="x-sw"><i style="background: #14b8a6"></i><div><b>Teal</b><code>#14B8A6</code></div></div>
+            <div class="x-sw"><i style="background: #0f766e"></i><div><b>Deep Teal</b><code>#0F766E</code></div></div>
+            <div class="x-sw"><i style="background: #f59e0b"></i><div><b>Amber</b><code>#F59E0B</code></div></div>
+            <div class="x-sw"><i style="background: #f8fafc; border-bottom: 1px solid var(--line-l)"></i><div><b>Off-white</b><code>#F8FAFC</code></div></div>
+          </div>
+          <div class="x-type">
+            <div class="x-tile">
+              <p class="x-type__meta" data-es="Títulos · 500 600 700">Headings · 500 600 700</p>
+              <p class="x-type__big" style="font-family: var(--head); font-weight: 600">Space Grotesk</p>
+              <p style="font-family: var(--head); color: var(--slate-600)">Aa Bb Cc 0123456789</p>
+            </div>
+            <div class="x-tile">
+              <p class="x-type__meta" data-es="Texto · 400 500 600">Text · 400 500 600</p>
+              <p class="x-type__big" style="font-weight: 500">Inter</p>
+              <p style="color: var(--slate-600)" data-es="Datos limpios y estructurados, listos para usar.">Clean, structured data, ready to use.</p>
+            </div>
+          </div>
+          <ul class="x-rules">
+            <li data-es="Dejá alrededor del logo un espacio libre igual a la altura de la gema ámbar.">Keep clear space equal to the height of the amber gem around the logo.</li>
+            <li data-es="Usá el ámbar solo como un acento pequeño.">Use amber only as a small accent.</li>
+            <li data-es="Nunca estires, recolorees ni agregues efectos al logo.">Never stretch, recolor or add effects to the logo.</li>
+            <li data-es="Logo oscuro sobre ink, logo claro sobre off-white.">Dark logo on ink, light logo on off-white.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="x-foot">
+      <div class="x-wrap">
+        <div class="x-foot__in">
+          <div class="x-foot__brand">
+            <svg viewBox="0 0 248 64" width="125" height="32" role="img" aria-label="Minvaro" style="color: #f8fafc"><use href="#mk-d" width="64" height="64" /><use href="#wm" width="248" height="64" /></svg>
+            <p data-es="Datos que trabajan por vos.">Data that works.</p>
+          </div>
+          <nav aria-labelledby="f-prod">
+            <h2 id="f-prod" data-es="Productos">Products</h2>
+            <ul>
+              <li><a href="https://apify.com/minvaro/ats-jobs-radar" target="_blank" rel="noopener">ATS Jobs Radar</a></li>
+              <li><a href="https://apify.com/minvaro/company-hiring-signals" target="_blank" rel="noopener">Company Hiring Signals</a></li>
+              <li><a href="https://apify.com/minvaro/app-store-review-insights" target="_blank" rel="noopener">App Store Review Insights</a></li>
+              <li><a href="https://apify.com/minvaro/brand-name-domain-finder" target="_blank" rel="noopener">Brand Name &amp; Domain Finder</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="f-co">
+            <h2 id="f-co" data-es="Empresa">Company</h2>
+            <ul>
+              <li><a href="#principles" data-es="Principios">Principles</a></li>
+              <li><a href="#brand" data-es="Kit de marca">Brand kit</a></li>
+              <li><a href="https://apify.com/minvaro" target="_blank" rel="noopener" data-es="Perfil en Apify">Apify profile</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="x-foot__base">
+          <p data-es="© 2026 Minvaro. Todos los derechos reservados.">© 2026 Minvaro. All rights reserved.</p>
+          <p data-es="Datos web para equipos y agentes de IA.">Web data for teams and AI agents.</p>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var doc = document;
+        var META = {
+          en: {
+            title: "Minvaro: Data that works. Web data tools for teams and AI agents",
+            desc: "Minvaro builds reliable web data tools: job and hiring intelligence, app review insights, brand and domain research. Ready-to-use data for teams and AI agents.",
+            copy: "Copy", copied: "Copied", status: "Command copied to clipboard",
+            open: "Open menu", close: "Close menu"
+          },
+          es: {
+            title: "Minvaro: Datos que trabajan por vos. Herramientas de datos web para equipos y agentes de IA",
+            desc: "Minvaro crea herramientas de datos web confiables: inteligencia de empleos y contratación, insights de reseñas de apps, investigación de marcas y dominios. Datos listos para equipos y agentes de IA.",
+            copy: "Copiar", copied: "Copiado", status: "Comando copiado al portapapeles",
+            open: "Abrir menú", close: "Cerrar menú"
+          }
+        };
+        var textEls = [].slice.call(doc.querySelectorAll("[data-es]"));
+        textEls.forEach(function (el) { el._en = el.innerHTML; });
+        var ariaEls = [].slice.call(doc.querySelectorAll("[data-es-aria-label]"));
+        ariaEls.forEach(function (el) { el._en = el.getAttribute("aria-label"); });
+        var desc = doc.querySelector('meta[name="description"]');
+        var lang = "en";
+        var burger = doc.querySelector(".x-burger");
+        var header = doc.querySelector(".x-header");
+
+        function setLang(l) {
+          lang = l === "es" ? "es" : "en";
+          var es = lang === "es";
+          textEls.forEach(function (el) { el.innerHTML = es ? el.getAttribute("data-es") : el._en; });
+          ariaEls.forEach(function (el) { el.setAttribute("aria-label", es ? el.getAttribute("data-es-aria-label") : el._en); });
+          doc.documentElement.lang = lang;
+          doc.title = META[lang].title;
+          if (desc) desc.setAttribute("content", META[lang].desc);
+          [].forEach.call(doc.querySelectorAll(".x-lang button"), function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang)); });
+          burger.setAttribute("aria-label", header.classList.contains("is-open") ? META[lang].close : META[lang].open);
+        }
+
+        var hash = (location.hash || "").toLowerCase();
+        var initial = hash === "#es" ? "es" : hash === "#en" ? "en" : /^es\b/i.test(navigator.language || "") ? "es" : "en";
+        if (initial !== "en") setLang(initial);
+        window.addEventListener("hashchange", function () {
+          var h = location.hash.toLowerCase();
+          if (h === "#es" || h === "#en") setLang(h.slice(1));
+        });
+        [].forEach.call(doc.querySelectorAll(".x-lang button"), function (b) {
+          b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+        });
+
+        // sticky header
+        function onScroll() { header.classList.toggle("is-scrolled", window.scrollY > 12); }
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+
+        // mobile menu
+        function setMenu(open) {
+          header.classList.toggle("is-open", open);
+          burger.setAttribute("aria-expanded", String(open));
+          burger.setAttribute("aria-label", open ? META[lang].close : META[lang].open);
+        }
+        burger.addEventListener("click", function () {
+          var open = !header.classList.contains("is-open");
+          setMenu(open);
+          if (open) { var first = doc.querySelector("#x-menu a"); if (first) first.focus(); }
+        });
+        [].forEach.call(doc.querySelectorAll("#x-menu a"), function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+        doc.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && header.classList.contains("is-open")) { setMenu(false); burger.focus(); }
+        });
+        window.addEventListener("resize", function () { if (window.innerWidth > 860) setMenu(false); });
+
+        // copy button
+        var copyBtn = doc.querySelector(".x-copy");
+        var status = doc.getElementById("x-copy-status");
+        copyBtn.addEventListener("click", function () {
+          var text = doc.getElementById(copyBtn.getAttribute("data-copy")).textContent;
+          var label = copyBtn.querySelector(".x-copy__label");
+          function done() {
+            label.textContent = META[lang].copied;
+            status.textContent = META[lang].status;
+            setTimeout(function () { label.textContent = META[lang].copy; status.textContent = ""; }, 1800);
+          }
+          function fallback() {
+            var ta = doc.createElement("textarea");
+            ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+            doc.body.appendChild(ta); ta.select();
+            try { doc.execCommand("copy"); } catch (err) {}
+            doc.body.removeChild(ta); done();
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+          else fallback();
+        });
+      })();
+    </script>
+  </body>
+</html>
