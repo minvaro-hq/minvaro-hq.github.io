@@ -16,7 +16,7 @@ Important notes for agents:
 
 ### Which tool to pick
 
-- Need new or open jobs at specific companies (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters)? Use `minvaro/ats-jobs-radar`. Input: `companies` (names, domains or careers URLs). Set `onlyNewJobs: true` and a fixed `monitorId` on a schedule to get only jobs not seen before.
+- Need new or open jobs at specific companies (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters, Rippling)? Use `minvaro/ats-jobs-radar`. Input: `companies` (names, domains or careers URLs). Set `onlyNewJobs: true` and a fixed `monitorId` on a schedule to get only jobs not seen before.
 - Need a per-company hiring score for an account list (open jobs, new jobs in 7 and 30 days, momentum, functions, seniority)? Use `minvaro/company-hiring-signals`. Input: `companies`.
 - Need products, variants, prices, discounts and stock of a Shopify store, or only what changed since the last run? Use `minvaro/shopify-price-monitor`. Input: `stores` (domains or URLs). `monitorMode: true` returns only changes.
 - Need public emails (with the page each was found on), phones, social profiles and tech stack for a list of company websites? Use `minvaro/website-contact-enrichment`. Input: `domains`.
@@ -26,7 +26,7 @@ Important notes for agents:
 
 ## Tools
 
-- [ATS Jobs Radar](https://apify.com/minvaro/ats-jobs-radar.md): open jobs from six ATS platforms, salary and remote filters, source URL per job, new-jobs-only monitor
+- [ATS Jobs Radar](https://apify.com/minvaro/ats-jobs-radar.md): open jobs from seven ATS platforms, salary and remote filters, source URL per job, new-jobs-only monitor
 - [Company Hiring Signals](https://apify.com/minvaro/company-hiring-signals.md): hiring momentum per company from its public careers board
 - [Shopify Product and Price Monitor](https://apify.com/minvaro/shopify-price-monitor.md): catalog, prices and stock of any Shopify store, with change detection
 - [Website Contact and Tech Stack Enrichment](https://apify.com/minvaro/website-contact-enrichment.md): one enriched record per domain, with the source page of every email
@@ -42,6 +42,13 @@ Important notes for agents:
 - [n8n workflow templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/n8n/README.md)
 - [Make scenario blueprints](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/make/README.md)
 - [Activepieces flow templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/activepieces/README.md)
+- [Agent skills for Claude Code, Codex and other agents](https://github.com/minvaro-hq/minvaro-examples/tree/main/skills): SKILL.md packages for website-contact-enrichment, shopify-price-monitor and ats-jobs-radar, each with a standard-library Python runner
+- [Postman public workspace](https://www.postman.com/minvaro-2165654/minvaro-web-data-apis/overview): ready-to-run collections for the contact enrichment, Shopify monitor and ATS jobs tools
+
+## Sample datasets
+
+- [ATS jobs sample on Hugging Face](https://huggingface.co/datasets/minvaro/ats-jobs-sample): 100 job rows from ats-jobs-radar (CSV and JSONL)
+- [Shopify products sample on Hugging Face](https://huggingface.co/datasets/minvaro/shopify-products-sample): 100 product rows from shopify-price-monitor (CSV and JSONL)
 
 ## Use cases
 
