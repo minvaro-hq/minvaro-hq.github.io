@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Minvaro MCP Tools: Jobs, Hiring Signals, Shopify Prices and Contacts for AI Agents | Minvaro</title>
+<meta name="description" content="Connect Claude, Cursor, VS Code or any MCP client to Minvaro web data tools through the hosted Apify MCP server. Setup, tool list and example prompts." />
+<link rel="canonical" href="https://minvaro-hq.github.io/mcp/" />
+<link rel="describedby" href="/llms.txt" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Minvaro" />
+<meta property="og:title" content="Minvaro MCP Tools: Jobs, Hiring Signals, Shopify Prices and Contacts for AI Agents" />
+<meta property="og:description" content="Connect Claude, Cursor, VS Code or any MCP client to Minvaro web data tools through the hosted Apify MCP server. Setup, tool list and example prompts." />
+<meta property="og:url" content="https://minvaro-hq.github.io/mcp/" />
+<meta property="og:image" content="https://minvaro-hq.github.io/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Minvaro MCP Tools: Jobs, Hiring Signals, Shopify Prices and Contacts for AI Agents" />
+<meta name="twitter:description" content="Connect Claude, Cursor, VS Code or any MCP client to Minvaro web data tools through the hosted Apify MCP server. Setup, tool list and example prompts." />
+<meta name="twitter:image" content="https://minvaro-hq.github.io/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>:root{--ink:#0B1220;--teal:#14B8A6;--amber:#F59E0B;--paper:#F8FAFC;--muted:#475569;--line:#E2E8F0}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:#0F766E}header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.brand span{color:var(--teal)}nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.2}h1{font-size:clamp(30px,5vw,44px);margin:24px 0 12px}
+h2{font-size:24px;margin-top:44px}.lead{font-size:18px;color:var(--muted);max-width:760px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:16px 12px 0 0}
+.cta.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:14px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;word-break:break-word}
+th{background:#F1F5F9;font-weight:600}.note{font-size:13px;color:var(--muted)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}pre{background:var(--ink);color:#E2E8F0;padding:14px;border-radius:10px;overflow-x:auto}
+.tag{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+ol li,ul li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Minvaro MCP Tools: Jobs, Hiring Signals, Shopify Prices and Contacts for AI Agents", "url": "https://minvaro-hq.github.io/mcp/", "description": "Connect Claude, Cursor, VS Code or any MCP client to Minvaro web data tools through the hosted Apify MCP server. Setup, tool list and example prompts.", "isPartOf": {"@type": "WebSite", "name": "Minvaro", "url": "https://minvaro-hq.github.io/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Minvaro", "item": "https://minvaro-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "MCP", "item": "https://minvaro-hq.github.io/mcp/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Minvaro run its own MCP server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tools are Apify Actors exposed by the hosted Apify MCP server at mcp.apify.com. The Minvaro entry in the official MCP Registry points at that server with the Minvaro tools pinned in the URL."}}, {"@type": "Question", "name": "Who pays for a run?", "acceptedAnswer": {"@type": "Answer", "text": "Runs are billed to the Apify account you connect with, under the pricing on each tool's Store page. During launch the tools are free and you pay only Apify platform usage; planned pay-per-event prices are listed on each Store page."}}, {"@type": "Question", "name": "Do the tools need a login to the sites they read?", "acceptedAnswer": {"@type": "Answer", "text": "No. They read public careers boards, public Shopify product feeds, public company web pages and public app store review feeds."}}, {"@type": "Question", "name": "Why does my client show fewer than seven tools?", "acceptedAnswer": {"@type": "Answer", "text": "A tool that is not public on Apify Store yet is skipped by the Apify MCP server. Each Store page shows whether a tool is live."}}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/">min<span>varo</span></a><nav><a href="/use-cases/">Use cases</a><a href="/mcp/">MCP</a><a href="https://apify.com/minvaro">All tools</a></nav></header>
+<main>
+<h1>Minvaro tools for AI agents (MCP)</h1>
+<p class="lead">Give Claude, Cursor, VS Code or any MCP client seven web data tools: new jobs from company ATS boards, hiring signals, Shopify prices and stock, website contacts and tech stack, app reviews and domain checks. The tools run on Apify under your own account.</p>
+<a class="cta" href="#connect">Connect a client</a><a class="cta alt" href="#prompts">See example prompts</a>
+
+<h2 id="how">How it works</h2>
+<div class="box"><ol>
+<li>Minvaro is listed in the official MCP Registry as <code>io.github.minvaro-hq/minvaro-web-data</code>.</li>
+<li>The entry points at the hosted Apify MCP server, with the Minvaro tools pinned in the URL. There is no separate Minvaro server to trust or keep online.</li>
+<li>You sign in with Apify (OAuth) or send your Apify API token. Each run is billed to your Apify account under the tool's pricing. During launch the tools are free and you pay only Apify platform usage.</li>
+</ol></div>
+
+<h2 id="connect">Connect a client</h2>
+<p>Endpoint (Streamable HTTP):</p>
+<pre>https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment</pre>
+<p>Clients that support OAuth for remote MCP servers only need the URL. Your browser opens once to approve access in Apify:</p>
+<pre>{
+  &quot;mcpServers&quot;: {
+    &quot;minvaro&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment&quot;
+    }
+  }
+}</pre>
+<p>Or send an Apify API token as a header. Create one in Apify Console under Settings, API and Integrations:</p>
+<pre>{
+  &quot;mcpServers&quot;: {
+    &quot;minvaro&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer &lt;APIFY_TOKEN&gt;&quot;
+      }
+    }
+  }
+}</pre>
+<p class="note">The Apify CLI can also write a client configuration for you (<code>apify mcp install &lt;client&gt;</code>), and the configurator at <a href="https://mcp.apify.com/">mcp.apify.com</a> builds one visually. See the <a href="https://docs.apify.com/platform/integrations/mcp">Apify MCP server documentation</a>.</p>
+
+<h2 id="tools">Tools</h2>
+<div class="tbl"><table><thead><tr><th>Tool name in your client</th><th>Use it when you need</th><th>Main input</th><th>What it returns</th></tr></thead><tbody><tr><td><code>minvaro--ats-jobs-radar</code><br><a href="https://apify.com/minvaro/ats-jobs-radar">Store page</a></td><td>Open or new jobs at named companies on Greenhouse, Lever, Ashby, Workable, Recruitee and SmartRecruiters.</td><td>companies (names, domains or careers URLs); onlyNewJobs + monitorId for a feed of jobs not seen before</td><td>One row per job: title, location, remote flag, salary when published, posting date, source URL</td></tr><tr><td><code>minvaro--company-hiring-signals</code><br><a href="https://apify.com/minvaro/company-hiring-signals">Store page</a></td><td>Hiring momentum for an account list before outreach or prioritisation.</td><td>companies; signalKeywords to count roles in the function you sell into</td><td>One row per company: open jobs, new jobs in 7 and 30 days, momentum score, top functions, seniority, salary range, source board</td></tr><tr><td><code>minvaro--shopify-price-monitor</code><br><a href="https://apify.com/minvaro/shopify-price-monitor">Store page</a></td><td>Catalog, prices and stock of a Shopify store, or only what changed since the last run.</td><td>stores (domains or URLs); monitorMode for changes only</td><td>Variant or product rows with price, compare-at price, discount, stock, product URL; optional summary per store</td></tr><tr><td><code>minvaro--website-contact-enrichment</code><br><a href="https://apify.com/minvaro/website-contact-enrichment">Store page</a></td><td>Public contact details and tech stack for a list of company websites.</td><td>domains</td><td>One record per domain: emails with the page each was found on, phones, social profiles, detected technologies</td></tr><tr><td><code>minvaro--app-store-review-insights</code><br><a href="https://apify.com/minvaro/app-store-review-insights">Store page</a></td><td>iOS reviews by country and a summary of complaints per app.</td><td>apps (URLs, ids or names), countries</td><td>Reviews plus one insight report per app; Apple exposes at most the newest 500 reviews per country</td></tr><tr><td><code>minvaro--google-play-review-insights</code><br><a href="https://apify.com/minvaro/google-play-review-insights">Store page</a></td><td>Android reviews with developer replies and a summary per app.</td><td>appIds, countries, languages</td><td>Reviews plus one insight report per app</td></tr><tr><td><code>minvaro--brand-name-domain-finder</code><br><a href="https://apify.com/minvaro/brand-name-domain-finder">Store page</a></td><td>Check whether domains are available, or generate brandable names first.</td><td>domains, names or keywords; tlds</td><td>One row per domain: available or registered, registrar, creation and expiry dates when registered</td></tr></tbody></table></div>
+<p class="note">Every call starts an Apify run and returns a dataset id; your client reads the rows with <code>get-dataset-items</code>, which the Apify MCP server adds automatically. If a tool's Store page returns 404, that tool is not public yet and your client will not list it.</p>
+
+<h2 id="prompts">Example prompts</h2>
+<div class="box"><ul><li><strong>ATS Jobs Radar:</strong> "List the jobs posted in the last 7 days at Stripe, Figma and Ramp that mention data engineer, with the link to each posting."</li><li><strong>ATS Jobs Radar:</strong> "Every weekday, give me only the new remote sales jobs at the companies in this list: notion.so, linear.app, vercel.com."</li><li><strong>Company Hiring Signals:</strong> "Rank these 20 SaaS companies by hiring momentum and tell me which ones opened security roles this month."</li><li><strong>Shopify Product and Price Monitor:</strong> "Which products on allbirds.com are discounted by at least 20 percent right now?"</li><li><strong>Shopify Product and Price Monitor:</strong> "Compare today&#x27;s prices on these two Shopify stores with yesterday&#x27;s run and list only price drops and restocks."</li><li><strong>Website Contact and Tech Stack Enrichment:</strong> "For these 50 company websites, find the public contact email, the page it was found on, the LinkedIn page and whether the site runs Shopify or WordPress."</li><li><strong>App Store Review Insights:</strong> "Summarise the top complaints in US and UK App Store reviews of the Notion app over the last 30 days."</li><li><strong>Google Play Review Insights:</strong> "How often does Duolingo reply to negative Google Play reviews, and what do those reviews complain about?"</li><li><strong>Bulk Domain Availability Checker:</strong> "Generate 30 short brand names around data and value and tell me which .com and .ai domains are free."</li></ul></div>
+
+<h2 id="faq">Questions</h2>
+<div class="box"><h3>Does Minvaro run its own MCP server?</h3><p>No. The tools are Apify Actors exposed by the hosted Apify MCP server at mcp.apify.com. The Minvaro entry in the official MCP Registry points at that server with the Minvaro tools pinned in the URL.</p><h3>Who pays for a run?</h3><p>Runs are billed to the Apify account you connect with, under the pricing on each tool&#x27;s Store page. During launch the tools are free and you pay only Apify platform usage; planned pay-per-event prices are listed on each Store page.</p><h3>Do the tools need a login to the sites they read?</h3><p>No. They read public careers boards, public Shopify product feeds, public company web pages and public app store review feeds.</p><h3>Why does my client show fewer than seven tools?</h3><p>A tool that is not public on Apify Store yet is skipped by the Apify MCP server. Each Store page shows whether a tool is live.</p></div>
+
+<h2>More</h2>
+<ul>
+<li><a href="/llms.txt">llms.txt</a>: a plain-text map of these tools for AI agents</li>
+<li><a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=minvaro">MCP Registry record</a></li>
+<li><a href="https://github.com/minvaro-hq/minvaro-examples">Code examples and n8n, Make and Activepieces templates</a></li>
+<li><a href="/use-cases/">Use cases</a></li>
+</ul>
+</main>
+<footer>Minvaro builds web data tools for teams and AI agents. Data that works. <a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="/mcp/">MCP</a> · <a href="https://apify.com/minvaro">Minvaro on Apify Store</a> · <a href="https://github.com/minvaro-hq/minvaro-examples">Code examples</a></footer>
+</body></html>

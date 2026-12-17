@@ -1,0 +1,57 @@
+# Minvaro
+
+> Minvaro publishes small, focused web data tools (Apify Actors) for teams and AI agents: new job postings from company ATS boards, company hiring signals, Shopify product and price monitoring, website contact and tech stack enrichment, App Store and Google Play review insights, and bulk domain availability checks. Every tool runs on Apify and can be called from the Apify API, from n8n, Make and Activepieces, and from MCP clients through the hosted Apify MCP server.
+
+Base URL: https://minvaro-hq.github.io/
+
+Important notes for agents:
+
+- Minvaro does not host its own API. Each tool is an Apify Actor at https://apify.com/minvaro/<tool-name>. Runs are billed to the caller's own Apify account (API token or OAuth with Apify), under the pricing shown on each tool's Apify Store page.
+- Pricing today: free during launch, the caller pays only Apify platform usage. Planned pay-per-event prices are stated on each Store page and are not active yet.
+- MCP: the official MCP Registry entry is `io.github.minvaro-hq/minvaro-web-data`. Its remote endpoint is the hosted Apify MCP server with the Minvaro tools pinned: https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment . Each tool is exposed as `minvaro--<tool-name>`. Authenticate with OAuth or `Authorization: Bearer <APIFY_TOKEN>`.
+- All tools read public pages or public feeds only and need no login to the target site. The permission level of each tool is shown on its Store page (the public tools use Apify limited permissions, which the Apify MCP server requires).
+- If a tool's Store page returns 404, that tool is not public yet; an MCP client then receives only the public tools.
+- Every Apify Store page has a markdown version: append `.md` to the page URL.
+
+### Which tool to pick
+
+- Need new or open jobs at specific companies (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters)? Use `minvaro/ats-jobs-radar`. Input: `companies` (names, domains or careers URLs). Set `onlyNewJobs: true` and a fixed `monitorId` on a schedule to get only jobs not seen before.
+- Need a per-company hiring score for an account list (open jobs, new jobs in 7 and 30 days, momentum, functions, seniority)? Use `minvaro/company-hiring-signals`. Input: `companies`.
+- Need products, variants, prices, discounts and stock of a Shopify store, or only what changed since the last run? Use `minvaro/shopify-price-monitor`. Input: `stores` (domains or URLs). `monitorMode: true` returns only changes.
+- Need public emails (with the page each was found on), phones, social profiles and tech stack for a list of company websites? Use `minvaro/website-contact-enrichment`. Input: `domains`.
+- Need App Store reviews by country plus an insight report per app? Use `minvaro/app-store-review-insights`. Input: `apps` (URLs, ids or names), `countries`. Apple exposes at most the newest 500 reviews per country.
+- Need Google Play reviews with developer replies plus an insight report? Use `minvaro/google-play-review-insights`. Input: `appIds`, `countries`, `languages`.
+- Need to check if domains are available or generate brandable names? Use `minvaro/brand-name-domain-finder`. Input: `domains`, `names` or `keywords`, plus `tlds`.
+
+## Tools
+
+- [ATS Jobs Radar](https://apify.com/minvaro/ats-jobs-radar.md): open jobs from six ATS platforms, salary and remote filters, source URL per job, new-jobs-only monitor
+- [Company Hiring Signals](https://apify.com/minvaro/company-hiring-signals.md): hiring momentum per company from its public careers board
+- [Shopify Product and Price Monitor](https://apify.com/minvaro/shopify-price-monitor.md): catalog, prices and stock of any Shopify store, with change detection
+- [Website Contact and Tech Stack Enrichment](https://apify.com/minvaro/website-contact-enrichment.md): one enriched record per domain, with the source page of every email
+- [App Store Review Insights](https://apify.com/minvaro/app-store-review-insights.md): iOS reviews from up to 175 countries plus an insight report
+- [Google Play Review Insights](https://apify.com/minvaro/google-play-review-insights.md): Android reviews with developer replies plus an insight report
+- [Bulk Domain Availability Checker and Brand Name Generator](https://apify.com/minvaro/brand-name-domain-finder.md): registry RDAP checks with DNS fallback
+
+## Using the tools
+
+- [MCP setup and example prompts](mcp/): client configuration for the hosted Apify MCP server and prompts that map to each tool
+- [Code examples and no-code templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/README.md): API, Python, Node.js, n8n, Make and Activepieces
+- [n8n workflow templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/n8n/README.md)
+- [Make scenario blueprints](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/make/README.md)
+- [Activepieces flow templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/activepieces/README.md)
+
+## Use cases
+
+- [Find company emails from a list of websites](find-company-emails-from-website-list/)
+- [Shopify competitor price tracking](shopify-competitor-price-tracking/)
+- [New job postings API for Greenhouse, Lever and Ashby](greenhouse-lever-ashby-jobs-api/)
+- [Company hiring signals data](company-hiring-signals-data/)
+- [Export App Store reviews by country](app-store-reviews-export/)
+- [Export Google Play reviews](google-play-reviews-export/)
+
+## Optional
+
+- [Apify MCP server documentation](https://docs.apify.com/platform/integrations/mcp): how the hosted server exposes Actors as tools
+- [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers?search=minvaro): the published server.json
+- [Minvaro on Apify Store](https://apify.com/minvaro)
