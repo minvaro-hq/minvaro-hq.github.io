@@ -1,2 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://minvaro-hq.github.io/</loc><lastmod>2026-12-16</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://minvaro-hq.github.io/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/use-cases/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/find-company-emails-from-website-list/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/shopify-competitor-price-tracking/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/greenhouse-lever-ashby-jobs-api/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/company-hiring-signals-data/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/app-store-reviews-export/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/google-play-reviews-export/</loc><lastmod>2026-12-17</lastmod></url>
+</urlset>
