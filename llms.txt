@@ -36,6 +36,7 @@ Important notes for agents:
 ## Using the tools
 
 - [MCP setup and example prompts](mcp/): client configuration for the hosted Apify MCP server and prompts that map to each tool
+- [API reference with OpenAPI 3.1 specs](api/): curl, Python and JavaScript calls through the Apify run-sync-get-dataset-items endpoint; specs at api/website-contact-enrichment.openapi.json, api/shopify-price-monitor.openapi.json and api/ats-jobs-radar.openapi.json (contact enrichment and Shopify monitor available from 2026-12-17)
 - [Code examples and no-code templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/README.md): API, Python, Node.js, n8n, Make and Activepieces
 - [n8n workflow templates](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/n8n/README.md)
 - [Make scenario blueprints](https://raw.githubusercontent.com/minvaro-hq/minvaro-examples/main/make/README.md)

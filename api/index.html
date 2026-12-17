@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Minvaro API: OpenAPI Specs and Code Examples | Minvaro</title>
+<meta name="description" content="OpenAPI 3.1 specs, curl, Python and JavaScript examples to call Minvaro web data tools (contact enrichment, Shopify price monitor, ATS jobs) through the Apify API." />
+<link rel="canonical" href="https://minvaro-hq.github.io/api/" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Minvaro" />
+<meta property="og:title" content="Minvaro API: OpenAPI Specs and Code Examples" />
+<meta property="og:description" content="OpenAPI 3.1 specs, curl, Python and JavaScript examples to call Minvaro web data tools (contact enrichment, Shopify price monitor, ATS jobs) through the Apify API." />
+<meta property="og:url" content="https://minvaro-hq.github.io/api/" />
+<meta property="og:image" content="https://minvaro-hq.github.io/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Minvaro API: OpenAPI Specs and Code Examples" />
+<meta name="twitter:description" content="OpenAPI 3.1 specs, curl, Python and JavaScript examples to call Minvaro web data tools (contact enrichment, Shopify price monitor, ATS jobs) through the Apify API." />
+<meta name="twitter:image" content="https://minvaro-hq.github.io/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>:root{--ink:#0B1220;--teal:#14B8A6;--amber:#F59E0B;--paper:#F8FAFC;--muted:#475569;--line:#E2E8F0}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:#0F766E}header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.brand span{color:var(--teal)}nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.2}h1{font-size:clamp(30px,5vw,44px);margin:24px 0 12px}
+h2{font-size:24px;margin-top:44px}.lead{font-size:18px;color:var(--muted);max-width:760px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:16px 12px 0 0}
+.cta.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:14px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;word-break:break-word}
+th{background:#F1F5F9;font-weight:600}.note{font-size:13px;color:var(--muted)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}pre{background:var(--ink);color:#E2E8F0;padding:14px;border-radius:10px;overflow-x:auto}
+.tag{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+ol li,ul li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "Minvaro web data tools on the Apify API", "url": "https://minvaro-hq.github.io/api/", "description": "OpenAPI 3.1 specs, curl, Python and JavaScript examples to call Minvaro web data tools (contact enrichment, Shopify price monitor, ATS jobs) through the Apify API.", "documentation": "https://minvaro-hq.github.io/api/", "provider": {"@type": "Organization", "name": "Minvaro", "url": "https://minvaro-hq.github.io/"}}</script>
+</head>
+<body>
+<header><a class="brand" href="/">min<span>varo</span></a><nav><a href="/use-cases/">Use cases</a><a href="https://apify.com/minvaro">All tools</a></nav></header>
+<main>
+<h1>Minvaro API</h1>
+<p class="lead">Every Minvaro tool is an Apify Actor. Call it with one HTTP POST to the Apify API: it starts a run, waits for it to finish (up to 300 seconds) and returns the rows as JSON, CSV or Excel. Authenticate with your own Apify API token as a Bearer header; runs are billed to your Apify account under the pricing on each Store page.</p>
+<div class="box"><strong>Pricing today:</strong> free during launch, you pay only your Apify platform usage. Planned pay-per-event prices are listed on each Store page and are not active yet. Add <code>maxTotalChargeUsd</code> to any call to cap the cost of a run once pay-per-event pricing is on.</div>
+<ul><li><a href="#website-contact-enrichment">Website Contact &amp; Tech Stack Enrichment</a></li><li><a href="#shopify-price-monitor">Shopify Product &amp; Price Monitor</a></li><li><a href="#ats-jobs-radar">ATS Jobs Radar</a></li></ul>
+<h2>Authentication</h2><p>Create a token at <a href="https://console.apify.com/settings/integrations">console.apify.com/settings/integrations</a> and send <code>Authorization: Bearer $APIFY_TOKEN</code>. Never put the token in client-side code.</p>
+<h2>Limits</h2><ul><li>Sync calls return 408 after 300 seconds. For large inputs use <code>POST /v2/acts/minvaro~&lt;tool&gt;/runs</code> and read the dataset when the run finishes.</li><li>Errors return JSON <code>{"error": {"type", "message"}}</code>; rows that fail for one input carry <code>status</code> and <code>error</code> fields instead of failing the whole run.</li></ul>
+<h2 id="website-contact-enrichment">Website Contact &amp; Tech Stack Enrichment <span class="tag">available from 2026-12-17</span></h2>
+<p>Enrich company domains with public emails (with source page), phones, social profiles and tech stack.</p>
+<ul><li>OpenAPI 3.1 (this site): <a href="/api/website-contact-enrichment.openapi.json">/api/website-contact-enrichment.openapi.json</a> (also in <a href="https://github.com/minvaro-hq/minvaro-examples/tree/main/openapi">minvaro-examples/openapi</a>)</li>
+<li>Apify generated OpenAPI 3.0: <a href="https://api.apify.com/v2/acts/minvaro~website-contact-enrichment/builds/default/openapi.json">https://api.apify.com/v2/acts/minvaro~website-contact-enrichment/builds/default/openapi.json</a></li>
+<li>Store page: <a href="https://apify.com/minvaro/website-contact-enrichment">apify.com/minvaro/website-contact-enrichment</a> · MCP: <code>https://mcp.apify.com?tools=minvaro/website-contact-enrichment</code></li></ul>
+<h3>curl</h3><pre>curl -s -X POST &quot;https://api.apify.com/v2/acts/minvaro~website-contact-enrichment/run-sync-get-dataset-items?timeout=120&quot; \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;domains&quot;: [&quot;apify.com&quot;, &quot;basecamp.com&quot;], &quot;maxPagesPerDomain&quot;: 3}&#x27;
+</pre>
+<h3>Python</h3><pre>import os, requests
+
+resp = requests.post(
+    &quot;https://api.apify.com/v2/acts/minvaro~website-contact-enrichment/run-sync-get-dataset-items?timeout=120&quot;,
+    headers={&quot;Authorization&quot;: f&quot;Bearer {os.environ[&#x27;APIFY_TOKEN&#x27;]}&quot;},
+    json={&quot;domains&quot;: [&quot;apify.com&quot;, &quot;basecamp.com&quot;], &quot;maxPagesPerDomain&quot;: 3},
+    timeout=320,
+)
+resp.raise_for_status()
+for row in resp.json():
+    print(row)
+</pre>
+<h3>JavaScript (Node 18+)</h3><pre>const res = await fetch(&quot;https://api.apify.com/v2/acts/minvaro~website-contact-enrichment/run-sync-get-dataset-items?timeout=120&quot;, {
+  method: &quot;POST&quot;,
+  headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, &quot;Content-Type&quot;: &quot;application/json&quot; },
+  body: JSON.stringify({&quot;domains&quot;: [&quot;apify.com&quot;, &quot;basecamp.com&quot;], &quot;maxPagesPerDomain&quot;: 3}),
+});
+if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
+const rows = await res.json();
+console.log(rows.length, rows[0]);
+</pre>
+<h3>Input</h3><div class="tbl"><table><thead><tr><th>Field</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td><code>domains</code></td><td>array</td><td></td><td>Company domains or URLs, one per line (stripe.com, https://www.shopify.com). Returns one enriched record per domain. Empty input runs two demo domains.</td></tr><tr><td><code>maxPagesPerDomain</code></td><td>integer</td><td>5</td><td>Homepage plus the most relevant pages found on it (contact, about, team, imprint, legal, support). More pages find more contacts but take longer.</td></tr><tr><td><code>detectTechStack</code></td><td>boolean</td><td>true</td><td>Detects CMS, ecommerce platform, analytics, tag managers, marketing and chat tools, payments, CDN and hosting from the homepage HTML and headers.</td></tr><tr><td><code>includeGenericEmails</code></td><td>boolean</td><td>true</td><td>Keep role addresses such as info@, sales@ and support@. Turn off to keep only personal-looking addresses.</td></tr><tr><td><code>onlySameDomainEmails</code></td><td>boolean</td><td>false</td><td>Drop emails whose domain differs from the website, such as an agency, host or press contact. Leave off to keep every public email found.</td></tr><tr><td><code>respectRobotsTxt</code></td><td>boolean</td><td>true</td><td>Skip pages that the site&#x27;s robots.txt disallows for all crawlers.</td></tr><tr><td><code>maxConcurrency</code></td><td>integer</td><td>8</td><td>How many domains are processed at the same time.</td></tr><tr><td><code>maxItems</code></td><td>integer</td><td>0</td><td>Stop after this many domains in this run, to cap cost. 0 = no total limit (the per-input limits above still apply).</td></tr></tbody></table></div><h2 id="shopify-price-monitor">Shopify Product &amp; Price Monitor <span class="tag">available from 2026-12-17</span></h2>
+<p>Products, variants, prices, discounts and stock of any Shopify store, or only what changed since the last run.</p>
+<ul><li>OpenAPI 3.1 (this site): <a href="/api/shopify-price-monitor.openapi.json">/api/shopify-price-monitor.openapi.json</a> (also in <a href="https://github.com/minvaro-hq/minvaro-examples/tree/main/openapi">minvaro-examples/openapi</a>)</li>
+<li>Apify generated OpenAPI 3.0: <a href="https://api.apify.com/v2/acts/minvaro~shopify-price-monitor/builds/default/openapi.json">https://api.apify.com/v2/acts/minvaro~shopify-price-monitor/builds/default/openapi.json</a></li>
+<li>Store page: <a href="https://apify.com/minvaro/shopify-price-monitor">apify.com/minvaro/shopify-price-monitor</a> · MCP: <code>https://mcp.apify.com?tools=minvaro/shopify-price-monitor</code></li></ul>
+<h3>curl</h3><pre>curl -s -X POST &quot;https://api.apify.com/v2/acts/minvaro~shopify-price-monitor/run-sync-get-dataset-items?timeout=120&quot; \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;stores&quot;: [&quot;https://www.allbirds.com&quot;], &quot;maxProductsPerStore&quot;: 20, &quot;outputLevel&quot;: &quot;product&quot;}&#x27;
+</pre>
+<h3>Python</h3><pre>import os, requests
+
+resp = requests.post(
+    &quot;https://api.apify.com/v2/acts/minvaro~shopify-price-monitor/run-sync-get-dataset-items?timeout=120&quot;,
+    headers={&quot;Authorization&quot;: f&quot;Bearer {os.environ[&#x27;APIFY_TOKEN&#x27;]}&quot;},
+    json={&quot;stores&quot;: [&quot;https://www.allbirds.com&quot;], &quot;maxProductsPerStore&quot;: 20, &quot;outputLevel&quot;: &quot;product&quot;},
+    timeout=320,
+)
+resp.raise_for_status()
+for row in resp.json():
+    print(row)
+</pre>
+<h3>JavaScript (Node 18+)</h3><pre>const res = await fetch(&quot;https://api.apify.com/v2/acts/minvaro~shopify-price-monitor/run-sync-get-dataset-items?timeout=120&quot;, {
+  method: &quot;POST&quot;,
+  headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, &quot;Content-Type&quot;: &quot;application/json&quot; },
+  body: JSON.stringify({&quot;stores&quot;: [&quot;https://www.allbirds.com&quot;], &quot;maxProductsPerStore&quot;: 20, &quot;outputLevel&quot;: &quot;product&quot;}),
+});
+if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
+const rows = await res.json();
+console.log(rows.length, rows[0]);
+</pre>
+<h3>Input</h3><div class="tbl"><table><thead><tr><th>Field</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td><code>stores</code></td><td>array</td><td></td><td>Shopify store domains or URLs, one per line (allbirds.com, https://colourpop.com). A collection URL (https://store.com/collections/sale) limits the run to that collection. Empty input runs one demo store.</td></tr><tr><td><code>maxProductsPerStore</code></td><td>integer</td><td>500</td><td>Maximum products read per store (each product can have several variants).</td></tr><tr><td><code>outputLevel</code></td><td>string</td><td>&quot;variant&quot;</td><td>Variant rows are best for price and stock tracking; product rows give a compact catalog.</td></tr><tr><td><code>monitorMode</code></td><td>boolean</td><td>false</td><td>Return only what changed since the last run on your Apify account: new products, removed products, price drops and increases, out of stock, back in stock. The first run returns the full catalog and saves it as the baseline; later runs return only changes.</td></tr><tr><td><code>minDiscountPercent</code></td><td>integer</td><td>0</td><td>Keep only items whose price is at least this % below the compare-at price. 0 keeps everything.</td></tr><tr><td><code>includeSummary</code></td><td>boolean</td><td>true</td><td>Adds one summary item per store: product and variant counts, price range, average discount, in-stock share, top vendors and product types, and change counts in monitor mode.</td></tr><tr><td><code>monitorId</code></td><td>string</td><td>&quot;default&quot;</td><td>Name for this watchlist when monitor mode is on (keep it the same between scheduled runs; use different IDs for different tasks).</td></tr><tr><td><code>maxItems</code></td><td>integer</td><td>0</td><td>Stop after this many product rows in this run, to cap cost. 0 = no total limit (the per-input limits above still apply).</td></tr></tbody></table></div><h2 id="ats-jobs-radar">ATS Jobs Radar</h2>
+<p>Open jobs from company career boards (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters, Rippling), with a new-jobs-only monitor.</p>
+<ul><li>OpenAPI 3.1 (this site): <a href="/api/ats-jobs-radar.openapi.json">/api/ats-jobs-radar.openapi.json</a> (also in <a href="https://github.com/minvaro-hq/minvaro-examples/tree/main/openapi">minvaro-examples/openapi</a>)</li>
+<li>Apify generated OpenAPI 3.0: <a href="https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/builds/default/openapi.json">https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/builds/default/openapi.json</a></li>
+<li>Store page: <a href="https://apify.com/minvaro/ats-jobs-radar">apify.com/minvaro/ats-jobs-radar</a> · MCP: <code>https://mcp.apify.com?tools=minvaro/ats-jobs-radar</code></li></ul>
+<h3>curl</h3><pre>curl -s -X POST &quot;https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/run-sync-get-dataset-items?timeout=120&quot; \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;companies&quot;: [&quot;stripe&quot;, &quot;jobs.ashbyhq.com/ramp&quot;], &quot;keywords&quot;: [&quot;engineer&quot;], &quot;maxJobsPerCompany&quot;: 20}&#x27;
+</pre>
+<h3>Python</h3><pre>import os, requests
+
+resp = requests.post(
+    &quot;https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/run-sync-get-dataset-items?timeout=120&quot;,
+    headers={&quot;Authorization&quot;: f&quot;Bearer {os.environ[&#x27;APIFY_TOKEN&#x27;]}&quot;},
+    json={&quot;companies&quot;: [&quot;stripe&quot;, &quot;jobs.ashbyhq.com/ramp&quot;], &quot;keywords&quot;: [&quot;engineer&quot;], &quot;maxJobsPerCompany&quot;: 20},
+    timeout=320,
+)
+resp.raise_for_status()
+for row in resp.json():
+    print(row)
+</pre>
+<h3>JavaScript (Node 18+)</h3><pre>const res = await fetch(&quot;https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/run-sync-get-dataset-items?timeout=120&quot;, {
+  method: &quot;POST&quot;,
+  headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, &quot;Content-Type&quot;: &quot;application/json&quot; },
+  body: JSON.stringify({&quot;companies&quot;: [&quot;stripe&quot;, &quot;jobs.ashbyhq.com/ramp&quot;], &quot;keywords&quot;: [&quot;engineer&quot;], &quot;maxJobsPerCompany&quot;: 20}),
+});
+if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
+const rows = await res.json();
+console.log(rows.length, rows[0]);
+</pre>
+<h3>Input</h3><div class="tbl"><table><thead><tr><th>Field</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td><code>companies</code></td><td>array</td><td></td><td>Companies to check, one per line: a careers URL (jobs.lever.co/palantir), a website domain (figma.com) or a name (stripe). The ATS board is detected automatically. Empty input runs a small demo list.</td></tr><tr><td><code>keywords</code></td><td>array</td><td></td><td>Keep jobs whose title contains any of these words (case-insensitive). Only the role part of the title counts: a team suffix after a comma or dash is ignored, except after a bare leadership title such as &quot;Director, Engineering&quot;. Department and team names are not searched unless you turn on the option below. Leave empty for all jobs.</td></tr><tr><td><code>excludeKeywords</code></td><td>array</td><td></td><td>Drop jobs whose title contains any of these words (e.g. intern, senior). Also checks department and team when that option is on.</td></tr><tr><td><code>locations</code></td><td>array</td><td></td><td>Keep jobs whose location contains any of these (e.g. London, Germany, Remote).</td></tr><tr><td><code>remoteOnly</code></td><td>boolean</td><td>false</td><td>Only jobs flagged or described as remote.</td></tr><tr><td><code>postedWithinDays</code></td><td>integer</td><td>0</td><td>Only jobs first published in the last N days. 0 returns jobs of any age. Jobs whose board gives no publish date are kept.</td></tr><tr><td><code>minSalary</code></td><td>integer</td><td>0</td><td>Only jobs with a published salary whose top of range is at least this number (any currency). 0 = no salary filter.</td></tr><tr><td><code>includeDescription</code></td><td>boolean</td><td>true</td><td>Adds the plain-text job description (also enables salary parsing from text).</td></tr><tr><td><code>searchInDescription</code></td><td>boolean</td><td>false</td><td>Also match keywords inside the job description, not only the title.</td></tr><tr><td><code>matchKeywordsInDepartment</code></td><td>boolean</td><td>false</td><td>Also match keywords against the job&#x27;s department and team names. Off by default, because a broad department such as &quot;Engineering &amp; Product&quot; also contains operations, sales and support roles.</td></tr><tr><td><code>onlyNewJobs</code></td><td>boolean</td><td>false</td><td>Return only jobs not returned in earlier runs that used the same monitorId. Use with a daily schedule for a feed of new postings. Leave off for a full snapshot of open jobs.</td></tr><tr><td><code>monitorId</code></td><td>string</td><td>&quot;default&quot;</td><td>Name of this watchlist for monitor mode, for example ai-startups-sales. Use the same value on every scheduled run; a new value starts a new history.</td></tr><tr><td><code>maxJobsPerCompany</code></td><td>integer</td><td>2000</td><td>Upper limit of jobs read per board.</td></tr><tr><td><code>maxResults</code></td><td>integer</td><td>0</td><td>Stop after this many jobs. 0 = no limit.</td></tr></tbody></table></div>
+<h2>Other tools</h2><p>Company Hiring Signals, App Store Review Insights, Google Play Review Insights and Brand Name Domain Finder use the same endpoint pattern; Apify serves an OpenAPI file for each at <code>https://api.apify.com/v2/acts/minvaro~&lt;tool&gt;/builds/default/openapi.json</code>. See <a href="/mcp/">MCP setup</a> for AI agents and <a href="https://github.com/minvaro-hq/minvaro-examples">code examples</a> for n8n, Make and Activepieces.</p>
+</main>
+<footer>Minvaro builds web data tools for teams and AI agents. Data that works. <a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="/mcp/">MCP</a> · <a href="/api/">API</a> · <a href="https://apify.com/minvaro">Minvaro on Apify Store</a> · <a href="https://github.com/minvaro-hq/minvaro-examples">Code examples</a></footer>
+</body></html>
