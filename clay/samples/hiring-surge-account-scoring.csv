@@ -1,0 +1,46 @@
+input_domain_or_name,status,company,ats,openJobs,newJobsLast7Days,newJobsLast30Days,hiringMomentumScore,signalKeywordMatches,careersBoardUrl,minvaro_charge_usd,tier_by_recipe_rule,apify_run_id,run_finished
+gitlab,ok,GitLab,greenhouse,227,32,101,100,sales: 18; marketing: 4; finance: 0; operations: 3,https://boards.greenhouse.io/gitlab,0.01,tier 1,UjVWtRdyHSmny5zic,2026-12-18T22:31:38.531Z
+dropbox,ok,Dropbox,greenhouse,80,8,59,94,sales: 2; marketing: 8; finance: 4; operations: 2,https://boards.greenhouse.io/dropbox,0.01,tier 2,UjVWtRdyHSmny5zic,2026-12-18T22:31:38.531Z
+asana,ok,Asana,greenhouse,116,11,46,100,sales: 3; marketing: 2; finance: 1; operations: 4,https://boards.greenhouse.io/asana,0.01,tier 1,UjVWtRdyHSmny5zic,2026-12-18T22:31:38.531Z
+databricks,ok,Databricks,greenhouse,749,31,132,100,sales: 37; marketing: 15; finance: 5; operations: 9,https://boards.greenhouse.io/databricks,0.01,tier 1,UjVWtRdyHSmny5zic,2026-12-18T22:31:38.531Z
+duolingo,ok,Duolingo,greenhouse,61,3,19,61,sales: 1; marketing: 5; finance: 1; operations: 1,https://boards.greenhouse.io/duolingo,0.01,tier 2,UjVWtRdyHSmny5zic,2026-12-18T22:31:38.531Z
+deel,no_supported_job_board_found,,,,,,,,,0,needs another source,F9svOrrf2dnFSVsDe,2026-12-18T22:31:29.076Z
+mercury,ok,Mercury,greenhouse,61,5,18,64,account executive: 1; sales development: 2; revops: 0,https://boards.greenhouse.io/mercury,0.01,tier 2,F9svOrrf2dnFSVsDe,2026-12-18T22:31:29.076Z
+brex,ok,Brex,greenhouse,278,13,111,100,account executive: 12; sales development: 4; revops: 0,https://boards.greenhouse.io/brex,0.01,tier 1,F9svOrrf2dnFSVsDe,2026-12-18T22:31:29.076Z
+rippling,ok,Rippling,rippling,429,0,0,53,account executive: 36; sales development: 17; revops: 1,https://ats.rippling.com/rippling/jobs,0.01,tier 2,F9svOrrf2dnFSVsDe,2026-12-18T22:31:29.076Z
+gusto,ok,"Gusto, Inc.",greenhouse,82,15,37,95,account executive: 5; sales development: 0; revops: 0,https://boards.greenhouse.io/gusto,0.01,tier 1,F9svOrrf2dnFSVsDe,2026-12-18T22:31:29.076Z
+qonto,ok,Qonto,ashby,58,11,30,85,sales: 5; account executive: 1; business developer: 4,https://jobs.ashbyhq.com/qonto,0.01,tier 1,7qeM4pHIsPTrTKAZa,2026-12-18T22:31:49.341Z
+contentsquare,ok,Contentsquare,lever,19,0,5,31,sales: 1; account executive: 6; business developer: 0,https://jobs.lever.co/contentsquare,0.01,tier 2,7qeM4pHIsPTrTKAZa,2026-12-18T22:31:49.341Z
+doctolib,ok,Doctolib,ashby,122,16,48,100,sales: 12; account executive: 11; business developer: 4,https://jobs.ashbyhq.com/doctolib,0.01,tier 1,7qeM4pHIsPTrTKAZa,2026-12-18T22:31:49.341Z
+alan,ok,Alan,ashby,121,32,67,100,sales: 10; account executive: 12; business developer: 0,https://jobs.ashbyhq.com/alan,0.01,tier 1,7qeM4pHIsPTrTKAZa,2026-12-18T22:31:49.341Z
+mirakl,ok,Mirakl,greenhouse,24,5,16,54,sales: 1; account executive: 2; business developer: 0,https://boards.greenhouse.io/mirakl,0.01,tier 2,7qeM4pHIsPTrTKAZa,2026-12-18T22:31:49.341Z
+gocardless,ok,GoCardless,greenhouse,27,2,11,44,engineer: 11; sales: 0; recruiter: 0,https://boards.greenhouse.io/gocardless,0.01,tier 2,jFgZn2cprMv4lA311,2026-12-18T22:31:48.846Z
+paddle,ok,Paddle,ashby,8,0,4,23,engineer: 2; sales: 0; recruiter: 0,https://jobs.ashbyhq.com/paddle,0.01,tier 2,jFgZn2cprMv4lA311,2026-12-18T22:31:48.846Z
+deliveroo,ok,Deliveroo,greenhouse,188,25,80,100,engineer: 43; sales: 13; recruiter: 0,https://boards.greenhouse.io/deliveroo,0.01,tier 1,jFgZn2cprMv4lA311,2026-12-18T22:31:48.846Z
+wise,ok,Wise,smartrecruiters,321,58,172,100,engineer: 61; sales: 8; recruiter: 2,https://careers.smartrecruiters.com/wise,0.01,tier 1,jFgZn2cprMv4lA311,2026-12-18T22:31:48.846Z
+starlingbank,no_supported_job_board_found,,,,,,,,,0,needs another source,jFgZn2cprMv4lA311,2026-12-18T22:31:48.846Z
+drata,ok,Drata,ashby,5,0,4,20,sdr: 0; bdr: 0; revops: 0; demand gen: 0,https://jobs.ashbyhq.com/drata,0.01,nurture,ntccYDD0Ii9aIiqA3,2026-12-18T22:31:50.590Z
+chilipiper,ok,Chilipiper,ashby,3,0,1,13,sdr: 0; bdr: 0; revops: 0; demand gen: 0,https://jobs.ashbyhq.com/chilipiper,0.01,nurture,ntccYDD0Ii9aIiqA3,2026-12-18T22:31:50.590Z
+rootly,no_supported_job_board_found,,,,,,,,,0,needs another source,ntccYDD0Ii9aIiqA3,2026-12-18T22:31:50.590Z
+clari,no_supported_job_board_found,,,,,,,,,0,needs another source,ntccYDD0Ii9aIiqA3,2026-12-18T22:31:50.590Z
+lattice,ok,Lattice,greenhouse,9,2,8,32,sdr: 0; bdr: 0; revops: 0; demand gen: 0,https://boards.greenhouse.io/lattice,0.01,nurture,ntccYDD0Ii9aIiqA3,2026-12-18T22:31:50.590Z
+browserstack,no_supported_job_board_found,,,,,,,,,0,needs another source,nNJ4leIJxa61SvkA0,2026-12-18T22:31:48.131Z
+clevertap,no_supported_job_board_found,,,,,,,,,0,needs another source,nNJ4leIJxa61SvkA0,2026-12-18T22:31:48.131Z
+postman,no_supported_job_board_found,,,,,,,,,0,needs another source,nNJ4leIJxa61SvkA0,2026-12-18T22:31:48.131Z
+freshworks,ok,Freshworks,smartrecruiters,116,15,41,100,marketing: 4; demand gen: 2; revops: 0; abm: 0,https://careers.smartrecruiters.com/freshworks,0.01,tier 1,nNJ4leIJxa61SvkA0,2026-12-18T22:31:48.131Z
+chargebee,no_supported_job_board_found,,,,,,,,,0,needs another source,nNJ4leIJxa61SvkA0,2026-12-18T22:31:48.131Z
+highspot,no_supported_job_board_found,,,,,,,,,0,needs another source,9uiVikRwSSzj5wUWi,2026-12-18T22:31:27.950Z
+seismic,no_supported_job_board_found,,,,,,,,,0,needs another source,9uiVikRwSSzj5wUWi,2026-12-18T22:31:27.950Z
+apollo,ok,Apollo,ashby,29,6,12,54,account executive: 1; sdr: 0; sales development: 0,https://jobs.ashbyhq.com/apollo,0.01,tier 2,9uiVikRwSSzj5wUWi,2026-12-18T22:31:27.950Z
+outreach,ok,Outreach,lever,15,2,6,34,account executive: 2; sdr: 0; sales development: 0,https://jobs.lever.co/outreach,0.01,tier 2,9uiVikRwSSzj5wUWi,2026-12-18T22:31:27.950Z
+salesloft,ok,Salesloft,greenhouse,19,2,4,34,account executive: 0; sdr: 0; sales development: 0,https://boards.greenhouse.io/salesloft,0.01,nurture,9uiVikRwSSzj5wUWi,2026-12-18T22:31:27.950Z
+attio,ok,Attio,ashby,23,0,6,34,sdr: 0; sales development: 2; account executive: 2; revops: 0,https://jobs.ashbyhq.com/attio,0.01,tier 2,NLeKbfbHXPPexcci6,2026-12-18T22:31:28.153Z
+hightouch,ok,Hightouch,ashby,1,0,0,6,sdr: 0; sales development: 0; account executive: 0; revops: 0,https://jobs.ashbyhq.com/hightouch,0.01,nurture,NLeKbfbHXPPexcci6,2026-12-18T22:31:28.153Z
+usergems,ok,UserGems,greenhouse,5,0,1,17,sdr: 0; sales development: 0; account executive: 1; revops: 0,https://boards.greenhouse.io/usergems,0.01,tier 2,NLeKbfbHXPPexcci6,2026-12-18T22:31:28.153Z
+census,no_supported_job_board_found,,,,,,,,,0,needs another source,NLeKbfbHXPPexcci6,2026-12-18T22:31:28.153Z
+mutiny,ok,Mutiny,ashby,7,0,0,18,sdr: 0; sales development: 0; account executive: 1; revops: 0,https://jobs.ashbyhq.com/mutiny,0.01,tier 2,NLeKbfbHXPPexcci6,2026-12-18T22:31:28.153Z
+loom,no_supported_job_board_found,,,,,,,,,0,needs another source,GpGD9QYR7LLFmOVCa,2026-12-18T22:31:27.958Z
+webflow,ok,Webflow,ashby,19,0,7,33,growth: 2; demand generation: 0; marketing operations: 0; account executive: 4,https://jobs.ashbyhq.com/webflow,0.01,tier 2,GpGD9QYR7LLFmOVCa,2026-12-18T22:31:27.958Z
+amplitude,ok,Amplitude,ashby,49,10,28,82,growth: 1; demand generation: 0; marketing operations: 0; account executive: 10,https://jobs.ashbyhq.com/amplitude,0.01,tier 1,GpGD9QYR7LLFmOVCa,2026-12-18T22:31:27.958Z
+calendly,ok,Calendly,greenhouse,2,1,1,13,growth: 0; demand generation: 0; marketing operations: 0; account executive: 0,https://boards.greenhouse.io/calendly,0.01,nurture,GpGD9QYR7LLFmOVCa,2026-12-18T22:31:27.958Z
+pagerduty,ok,PagerDuty,greenhouse,43,3,16,55,growth: 0; demand generation: 0; marketing operations: 0; account executive: 3,https://boards.greenhouse.io/pagerduty,0.01,tier 2,GpGD9QYR7LLFmOVCa,2026-12-18T22:31:27.958Z

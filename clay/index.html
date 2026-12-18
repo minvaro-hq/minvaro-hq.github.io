@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Minvaro for Clay: Run Apify Actor Guide, Input JSON, Costs per Row and Table Recipes | Minvaro</title>
+<meta name="description" content="Run Minvaro hiring signals, ATS jobs, domain checks and app review insights inside Clay with the native Run Apify Actor enrichment: Actor IDs, input JSON with column tokens, fields to map, cost per row, budget caps and 3 table recipes with real sample CSVs." />
+<link rel="canonical" href="https://minvaro-hq.github.io/clay/" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Minvaro" />
+<meta property="og:title" content="Minvaro for Clay: Run Apify Actor Guide, Input JSON, Costs per Row and Table Recipes" />
+<meta property="og:description" content="Run Minvaro hiring signals, ATS jobs, domain checks and app review insights inside Clay with the native Run Apify Actor enrichment: Actor IDs, input JSON with column tokens, fields to map, cost per row, budget caps and 3 table recipes with real sample CSVs." />
+<meta property="og:url" content="https://minvaro-hq.github.io/clay/" />
+<meta property="og:image" content="https://minvaro-hq.github.io/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Minvaro for Clay: Run Apify Actor Guide, Input JSON, Costs per Row and Table Recipes" />
+<meta name="twitter:description" content="Run Minvaro hiring signals, ATS jobs, domain checks and app review insights inside Clay with the native Run Apify Actor enrichment: Actor IDs, input JSON with column tokens, fields to map, cost per row, budget caps and 3 table recipes with real sample CSVs." />
+<meta name="twitter:image" content="https://minvaro-hq.github.io/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>:root{--ink:#0B1220;--teal:#14B8A6;--amber:#F59E0B;--paper:#F8FAFC;--muted:#475569;--line:#E2E8F0}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:#0F766E}header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.brand span{color:var(--teal)}nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.2}h1{font-size:clamp(30px,5vw,44px);margin:24px 0 12px}
+h2{font-size:24px;margin-top:44px}.lead{font-size:18px;color:var(--muted);max-width:760px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:16px 12px 0 0}
+.cta.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:14px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;word-break:break-word}
+th{background:#F1F5F9;font-weight:600}.note{font-size:13px;color:var(--muted)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}pre{background:var(--ink);color:#E2E8F0;padding:14px;border-radius:10px;overflow-x:auto}
+.tag{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+ol li,ul li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Company Hiring Signals", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://apify.com/minvaro/company-hiring-signals", "description": "Run Minvaro hiring signals, ATS jobs, domain checks and app review insights inside Clay with the native Run Apify Actor enrichment: Actor IDs, input JSON with column tokens, fields to map, cost per row, budget caps and 3 table recipes with real sample CSVs.", "publisher": {"@type": "Organization", "name": "Minvaro", "url": "https://minvaro-hq.github.io/"}}, {"@type": "WebPage", "@id": "https://minvaro-hq.github.io/clay/", "url": "https://minvaro-hq.github.io/clay/", "name": "Minvaro for Clay: Run Apify Actor Guide, Input JSON, Costs per Row and Table Recipes", "description": "Run Minvaro hiring signals, ATS jobs, domain checks and app review insights inside Clay with the native Run Apify Actor enrichment: Actor IDs, input JSON with column tokens, fields to map, cost per row, budget caps and 3 table recipes with real sample CSVs.", "dateModified": "2026-12-18"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Minvaro", "item": "https://minvaro-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Use cases", "item": "https://minvaro-hq.github.io/use-cases/"}, {"@type": "ListItem", "position": 3, "name": "Minvaro for Clay", "item": "https://minvaro-hq.github.io/clay/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a Clay API key or a paid Clay plan?", "acceptedAnswer": {"@type": "Answer", "text": "No Clay key is needed. Clay lists Run Apify Actor on all plans with your own Apify key; each enrichment that returns data uses 1 Clay Action."}}, {"@type": "Question", "name": "Who charges me for Minvaro?", "acceptedAnswer": {"@type": "Answer", "text": "Apify, on the Apify account whose token you connected in Clay, at the per-event price of each Actor. Minvaro has no separate subscription."}}, {"@type": "Question", "name": "Why is a row empty?", "acceptedAnswer": {"@type": "Answer", "text": "For Company Hiring Signals check status: no_supported_job_board_found means the company uses a board we do not read yet (Workday, iCIMS or a custom site). Those rows are not charged."}}, {"@type": "Question", "name": "Can I use the Import data from Apify Actor source instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for scheduled runs over a whole list: import the dataset of a scheduled Apify task into a Clay table. Leave the run unspecified so future runs keep updating the table."}}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/">min<span>varo</span></a><nav><a href="/solutions/">Solutions</a><a href="/clay/">Clay</a><a href="/use-cases/">Use cases</a><a href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">All tools</a></nav></header>
+<main>
+<h1>Minvaro for Clay</h1>
+<p class="lead">Run Minvaro inside Clay with Clay's native <strong>Run Apify Actor</strong> enrichment: one Actor run per table row, results back in the row, billed per delivered row on your own Apify account. Below: exact Actor IDs, copy-paste input JSON with Clay column tokens, the fields to map, the cost per row and three table recipes with real sample data.</p>
+<a class="cta" href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">Open Minvaro on Apify Store</a><a class="cta alt" href="#recipes">Jump to the recipes</a>
+<h2>Before you start</h2>
+<ul>
+<li><strong>An Apify account and API token.</strong> The token is on the Integrations page of Apify Console. Minvaro's per-event price is charged there, on your Apify account.</li>
+<li><strong>Connect Apify in Clay</strong>, either from the enrichment panel (<strong>Add account</strong>, paste the key, name it) or in <strong>Settings &gt; Connections &gt; Add Connection &gt; Apify</strong> (<a href="https://university.clay.com/docs/apify-integration-overview">Clay docs</a>).</li>
+<li><strong>Clay plan.</strong> Clay lists Run Apify Actor as a Clay-built integration on all plans, billed with your own key (<a href="https://www.clay.com/integrations/action/run-apify-actor-apify">Clay integration page</a>).</li>
+<li><strong>Clay usage.</strong> With your own API key there are no Clay Data Credits; each enrichment that returns data uses 1 Clay Action, and an enrichment that returns no data or errors uses neither (<a href="https://university.clay.com/docs/actions-data-credits">Actions and Data Credits</a>, <a href="https://www.clay.com/faq/do-unsuccessful-searches-consume-data-credits-what-about-actions">Clay FAQ</a>). Clay's doc lists 3,000 Actions a month on Flex, 15,000 on Launch and 40,000 on Growth.</li>
+</ul>
+<h2>How the Run Apify Actor enrichment works</h2>
+<ol>
+<li>In your table, <strong>Add enrichment</strong>, search <strong>Apify</strong>, choose <strong>Run Apify Actor</strong>.</li>
+<li>Select your Apify account, then the Actor (for example <code>minvaro/company-hiring-signals</code>). Clay's guide suggests saving the Actor as a task in Apify first so it is in your library.</li>
+<li>In <strong>Input Data</strong>, paste the JSON from the guide below. Clay's rule for column tokens: keep the key in quotes and do not put quotes around the token (<a href="https://university.clay.com/docs/apify-integration-overview">Clay docs</a>). If Clay marks the JSON invalid for a text column, wrap that token in quotes.</li>
+<li>Run settings: turn off auto-update while testing, and add a conditional run such as "Domain is not empty" so blank rows never start a run.</li>
+<li>Run 1 to 5 rows, open the result cell, and create columns from the fields you need (the tables below list them).</li>
+</ol>
+<p class="note">We wrote these steps from Clay's and Apify's public documentation, read on 2026-12-18, and from our own Actor input schemas. We could not open a Clay workspace ourselves to capture screenshots, so menu names may differ slightly in your workspace. Tell us at minvaro.global@gmail.com if a step has changed.</p>
+<h2>Cap what a table can spend</h2>
+<ul>
+<li><strong>Inside the input (works today in the native action):</strong> <code>maxItems</code> (or <code>maxResults</code> for ATS Jobs Radar) stops each row's run after that many billable rows, and the Actor never delivers a row it did not charge. In Clay every row is its own run, so the cap is per row.</li>
+<li><strong>Maximum cost per run:</strong> <code>maxTotalChargeUsd</code> is an Apify run option, not an input field. You can store it on a saved Apify task (<a href="https://docs.apify.com/api/v2/actor-tasks-post">task options</a>); we have not verified in a Clay workspace that the native action applies a task's run options, so check the first run's options in Apify Console. Through Clay's HTTP API column you can pass it directly: <code>POST https://api.apify.com/v2/acts/minvaro~company-hiring-signals/run-sync-get-dataset-items?maxTotalChargeUsd=0.05</code> with your token in the Authorization header (<a href="https://docs.apify.com/api/v2/actor-run-sync-get-dataset-items-post">Apify API</a>). The platform stops charging at the limit (<a href="https://docs.apify.com/actors/monetize/pay-per-event">pay per event</a>).</li>
+<li><strong>Whole account backstop:</strong> set a monthly usage limit in Apify Console under Billing, Limits (<code>maxMonthlyUsageUsd</code>, <a href="https://docs.apify.com/api/v2/users-me-limits-put">API</a>).</li>
+<li><strong>Clay side:</strong> keep auto-update off until the first rows look right, and filter the table before enriching.</li>
+</ul>
+<h2>Cost per row at a glance</h2>
+<div class="tbl"><table><thead><tr><th>Actor ID</th><th>One Clay row</th><th>Minvaro charge per row (USD)</th><th>Not charged</th></tr></thead><tbody><tr><td><code>minvaro/company-hiring-signals</code></td><td>one account</td><td>0.01</td><td>no supported or unreachable board</td></tr><tr><td><code>minvaro/ats-jobs-radar</code></td><td>one company, up to 20 jobs</td><td>0.0015 per job, max 0.03</td><td>no matching job</td></tr><tr><td><code>minvaro/brand-name-domain-finder</code></td><td>one domain, or one idea across 4 extensions</td><td>0.002 per domain, max 0.008</td><td>status unknown</td></tr><tr><td><code>minvaro/app-store-review-insights</code></td><td>one iOS app, report only</td><td>0.02</td><td>reviews when outputReviews is false</td></tr><tr><td><code>minvaro/google-play-review-insights</code></td><td>one Android app, report only</td><td>0.02</td><td>reviews when outputReviews is false</td></tr></tbody></table></div>
+<p class="note">Prices read from the Apify Store API on 2026-12-18; the same price applies on every Apify plan. The event price includes the Apify platform usage of the run; Minvaro does not charge it separately. Clay counts 1 Action per enrichment that returns data.</p>
+<h2>Step by step, per Actor</h2>
+<div class="box"><h3 id="company-hiring-signals">Company Hiring Signals</h3>
+<p><strong>Actor ID:</strong> <code>minvaro/company-hiring-signals</code> (Store: <a href="https://apify.com/minvaro/company-hiring-signals?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">apify.com/minvaro/company-hiring-signals</a>). <strong>One Clay row:</strong> one target account (a domain such as <code>figma.com</code>).</p>
+<p><strong>Input data</strong> (replace each <code>/Column</code> with your own column token, typed with <code>/</code>):</p>
+<pre>{
+  &quot;companies&quot;: [/Domain],
+  &quot;signalKeywords&quot;: [&quot;account executive&quot;, &quot;sales development&quot;, &quot;revops&quot;],
+  &quot;includeJobTitles&quot;: false,
+  &quot;maxItems&quot;: 1
+}</pre>
+<div class="tbl"><table><thead><tr><th>Output field</th><th>Map it to a column for</th></tr></thead><tbody><tr><td><code>status</code></td><td><code>ok</code>, <code>no_supported_job_board_found</code> or <code>board_unreachable</code>; filter on it before scoring</td></tr><tr><td><code>openJobs</code>, <code>newJobsLast7Days</code>, <code>newJobsLast30Days</code></td><td>hiring volume and surge</td></tr><tr><td><code>hiringMomentumScore</code></td><td>0 to 100 score to sort accounts</td></tr><tr><td><code>signalKeywordMatches</code></td><td>open roles per keyword (the function you sell into)</td></tr><tr><td><code>topFunctions</code>, <code>seniorityMix</code>, <code>topLocations</code></td><td>where the hiring is</td></tr><tr><td><code>newestJobTitles</code></td><td>the 5 newest jobs with title, location, postedAt and url: proof for the first message</td></tr><tr><td><code>careersBoardUrl</code>, <code>ats</code></td><td>the public board every number came from</td></tr></tbody></table></div>
+<p><strong>Cost per Clay row:</strong> <strong>USD 0.01</strong> when <code>status</code> is <code>ok</code>; USD 0 for a company with no supported board or an unreachable board (status row only). <code>maxItems: 1</code> caps the run at one company.</p></div><div class="box"><h3 id="ats-jobs-radar">ATS Jobs Radar</h3>
+<p><strong>Actor ID:</strong> <code>minvaro/ats-jobs-radar</code> (Store: <a href="https://apify.com/minvaro/ats-jobs-radar?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">apify.com/minvaro/ats-jobs-radar</a>). <strong>One Clay row:</strong> one company; the run returns up to <code>maxResults</code> job items into the row.</p>
+<p><strong>Input data</strong> (replace each <code>/Column</code> with your own column token, typed with <code>/</code>):</p>
+<pre>{
+  &quot;companies&quot;: [/Domain],
+  &quot;keywords&quot;: [&quot;account executive&quot;, &quot;sales development&quot;, &quot;sdr&quot;, &quot;bdr&quot;],
+  &quot;postedWithinDays&quot;: 14,
+  &quot;includeDescription&quot;: false,
+  &quot;maxResults&quot;: 20
+}</pre>
+<div class="tbl"><table><thead><tr><th>Output field</th><th>Map it to a column for</th></tr></thead><tbody><tr><td><code>title</code>, <code>department</code>, <code>team</code></td><td>the role</td></tr><tr><td><code>location</code>, <code>country</code>, <code>remote</code>, <code>workplaceType</code></td><td>territory routing</td></tr><tr><td><code>postedAt</code></td><td>freshness (some boards publish no date; those jobs are kept)</td></tr><tr><td><code>url</code>, <code>applyUrl</code>, <code>ats</code>, <code>companySlug</code></td><td>source link and a stable key for deduplication</td></tr><tr><td><code>salary</code></td><td>published pay range when the board has one</td></tr></tbody></table></div>
+<p><strong>Cost per Clay row:</strong> <strong>USD 0.0015 per job returned</strong>, so at most USD 0.03 with <code>maxResults: 20</code>. A company with no matching job costs nothing.</p><p>To get one Clay row per job, add <strong>Send table data</strong> with <strong>Send row for each item in a list</strong> pointing at the Actor result list, then auto-dedupe the destination table on <code>url</code> (pattern documented in <a href="https://university.clay.com/docs/send-table-data">Clay's Send table data doc</a> and tested end to end in <a href="https://trycurly.xyz/guides/clay-apify-integration">this third-party guide</a>).</p></div><div class="box"><h3 id="brand-name-domain-finder">Brand Name and Domain Finder</h3>
+<p><strong>Actor ID:</strong> <code>minvaro/brand-name-domain-finder</code> (Store: <a href="https://apify.com/minvaro/brand-name-domain-finder?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">apify.com/minvaro/brand-name-domain-finder</a>). <strong>One Clay row:</strong> one domain to check, or one brand idea checked across a few extensions.</p>
+<p><strong>Input data</strong> (replace each <code>/Column</code> with your own column token, typed with <code>/</code>):</p>
+<pre>{
+  &quot;domains&quot;: [/Domain],
+  &quot;maxItems&quot;: 1
+}</pre>
+<div class="tbl"><table><thead><tr><th>Output field</th><th>Map it to a column for</th></tr></thead><tbody><tr><td><code>domain</code>, <code>tld</code></td><td>the exact domain checked</td></tr><tr><td><code>status</code></td><td><code>available</code>, <code>registered</code> or <code>unknown</code></td></tr><tr><td><code>method</code>, <code>sourceUrl</code></td><td>how it was checked (RDAP or DNS) and the exact lookup URL</td></tr><tr><td><code>registrar</code>, <code>createdAt</code>, <code>expiresAt</code></td><td>registration details when the registry publishes them</td></tr><tr><td><code>note</code></td><td>caveats, for example premium or reserved names</td></tr></tbody></table></div>
+<p><strong>Cost per Clay row:</strong> <strong>USD 0.002 per domain</strong> with status <code>available</code> or <code>registered</code>; <code>unknown</code> results are not charged. A brand idea across 4 extensions costs at most USD 0.008.</p><p>For a column of brand ideas instead of domains, use:</p><pre>{
+  &quot;names&quot;: [/Brand Idea],
+  &quot;tlds&quot;: [&quot;com&quot;, &quot;io&quot;, &quot;ai&quot;, &quot;co&quot;],
+  &quot;maxItems&quot;: 4
+}</pre></div><div class="box"><h3 id="app-store-review-insights">App Store Review Insights</h3>
+<p><strong>Actor ID:</strong> <code>minvaro/app-store-review-insights</code> (Store: <a href="https://apify.com/minvaro/app-store-review-insights?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">apify.com/minvaro/app-store-review-insights</a>). <strong>One Clay row:</strong> one app (App Store URL, numeric id or name).</p>
+<p><strong>Input data</strong> (replace each <code>/Column</code> with your own column token, typed with <code>/</code>):</p>
+<pre>{
+  &quot;apps&quot;: [/App Store URL],
+  &quot;countries&quot;: [&quot;us&quot;, &quot;gb&quot;],
+  &quot;maxReviewsPerCountry&quot;: 200,
+  &quot;outputReviews&quot;: false,
+  &quot;insightReport&quot;: true
+}</pre>
+<div class="tbl"><table><thead><tr><th>Output field</th><th>Map it to a column for</th></tr></thead><tbody><tr><td><code>storeAverageRating</code>, <code>storeRatingCount</code></td><td>the public rating</td></tr><tr><td><code>averageRecentRating</code>, <code>last30Days</code>, <code>negativeShare</code></td><td>how recent users feel</td></tr><tr><td><code>ratingByVersion</code>, <code>ratingByCountry</code></td><td>a bad release or a weak market</td></tr><tr><td><code>topComplaintTerms</code>, <code>sampleComplaints</code></td><td>talking points for outreach or product research</td></tr><tr><td><code>appStoreUrl</code></td><td>source link</td></tr></tbody></table></div>
+<p><strong>Cost per Clay row:</strong> <strong>USD 0.02 per app</strong> (one insight report; with <code>outputReviews: false</code> individual reviews are not returned or charged). With reviews on, add USD 0.0001 per review.</p></div><div class="box"><h3 id="google-play-review-insights">Google Play Review Insights</h3>
+<p><strong>Actor ID:</strong> <code>minvaro/google-play-review-insights</code> (Store: <a href="https://apify.com/minvaro/google-play-review-insights?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">apify.com/minvaro/google-play-review-insights</a>). <strong>One Clay row:</strong> one Android app (package id such as <code>com.duolingo</code> or the Play URL).</p>
+<p><strong>Input data</strong> (replace each <code>/Column</code> with your own column token, typed with <code>/</code>):</p>
+<pre>{
+  &quot;appIds&quot;: [/Package ID],
+  &quot;countries&quot;: [&quot;us&quot;],
+  &quot;languages&quot;: [&quot;en&quot;],
+  &quot;maxReviewsPerApp&quot;: 200,
+  &quot;outputReviews&quot;: false,
+  &quot;includeReport&quot;: true
+}</pre>
+<div class="tbl"><table><thead><tr><th>Output field</th><th>Map it to a column for</th></tr></thead><tbody><tr><td><code>storeAverageRating</code>, <code>storeRatingCount</code></td><td>the public rating</td></tr><tr><td><code>averageRating</code>, <code>last30Days</code>, <code>negativeShare</code></td><td>recent sentiment</td></tr><tr><td><code>developerReplyRate</code></td><td>how much the team answers reviews</td></tr><tr><td><code>ratingByVersion</code>, <code>reviewVolumeByWeek</code></td><td>release impact</td></tr><tr><td><code>topComplaintTerms</code>, <code>topPraiseTerms</code></td><td>themes</td></tr><tr><td><code>playStoreUrl</code></td><td>source link</td></tr></tbody></table></div>
+<p><strong>Cost per Clay row:</strong> <strong>USD 0.02 per app</strong> (insight report only); add USD 0.0001 per review if you turn <code>outputReviews</code> on.</p></div>
+<h2 id="recipes">Three Clay table recipes</h2>
+<div class="box"><h3>1. Hiring surge account scoring</h3>
+<p><strong>Table:</strong> your target accounts, one domain per row. <strong>Enrichment:</strong> Company Hiring Signals with the input above and the function keywords you sell into. <strong>Scoring (a Clay formula column, which uses no Actions):</strong> tier 1 when <code>newJobsLast7Days</code> is 10 or more and at least one keyword has open roles; tier 2 when a keyword has open roles; nurture otherwise; "needs another source" when <code>status</code> is not ok. Re-run weekly and keep last week's values in a second column to see the jump.</p>
+<p><strong>Sample:</strong> 45 accounts from 9 real Company Hiring Signals runs on 2026-12-18; 33 returned a board (USD 0.01 each), the rest were not charged; 12 land in tier 1 by the rule above. <a href="/clay/samples/hiring-surge-account-scoring.csv" download>Download hiring-surge-account-scoring.csv</a></p></div>
+<div class="box"><h3>2. New sales roles alert</h3>
+<p><strong>Table:</strong> accounts you sell to. <strong>Enrichment:</strong> ATS Jobs Radar with sales keywords and <code>postedWithinDays: 14</code>. <strong>Routing:</strong> Send table data, one row per job, into a "Sales roles" table auto-deduped on <code>url</code>; schedule the enrichment column weekly so only new URLs add rows, then push new rows to Slack or your sequencer. A new account executive or SDR opening usually means a new team or territory to equip.</p>
+<p><strong>Sample:</strong> 39 sales job rows (titles matching account executive, sales, SDR, BDR or business development) from 4 real ATS Jobs Radar runs on 2026-12-17, USD 0.0015 each. <a href="/clay/samples/new-sales-roles-alert.csv" download>Download new-sales-roles-alert.csv</a></p></div>
+<div class="box"><h3>3. Recruiting agency lead list</h3>
+<p><strong>Table:</strong> companies in the niches you place for. <strong>Enrichment:</strong> Company Hiring Signals. <strong>Filter:</strong> <code>openJobs</code> of 10 or more and a top function you recruit for. <strong>Personalize:</strong> use the newest job title and its URL in the first line, and <code>topLocations</code> to route to the right recruiter.</p>
+<p><strong>Sample:</strong> 25 companies with 10 or more open jobs from 6 real Company Hiring Signals runs on 2026-12-17, sorted by open jobs. <a href="/clay/samples/recruiting-agency-lead-list.csv" download>Download recruiting-agency-lead-list.csv</a></p></div>
+<p class="note">Sample CSVs contain only rows returned by the runs named in their <code>apify_run_id</code> and <code>run_finished</code> columns (run_finished is in UTC for the 2026-12-17 runs, which ended about 22:17 in UTC-04:00, and in UTC-04:00 for the 2026-12-18 runs); the tier column applies recipe 1's rule. Job boards change daily, so your numbers will differ. Long dashes in job titles were replaced with hyphens.</p>
+<h2 id="agencies">Clay agencies: running Minvaro in client tables</h2>
+<ul>
+<li><strong>Cleanest setup: the client's own Apify account.</strong> Connect the client's Apify token in the client's Clay workspace. The client is then the Apify user, runs are billed to the client, and the outputs belong to the client.</li>
+<li><strong>Agency account, one org per agency.</strong> Apify organization accounts give shared Actors, roles and central billing (<a href="https://docs.apify.com/account/collaboration/organization">docs</a>). Use one Clay connection per client and a separate token you can rotate, so a client's spend can be traced and capped.</li>
+<li><strong>What the default terms say.</strong> Minvaro Actors are offered under Apify's Standard Actor Contract: a right to use the Actor "for your own internal business purposes" (1.1), which does not include the right to "sublicense, resell, or redistribute access to the Actor to third parties" (1.2); you keep the rights in your inputs and outputs (4.2) (<a href="https://docs.apify.com/legal/standard-actor-contract">contract</a>). Minvaro does not grant resale or white-label rights today. If you want to offer Minvaro data inside your own product or resell access, write to minvaro.global@gmail.com before you build it; Apify's technical pattern for that is documented under <a href="https://docs.apify.com/integrations/whitelabel">white-label access</a>.</li>
+<li><strong>Per client cost control:</strong> a per-row cap in the input, a task with a maximum cost per run, and an Apify monthly limit, as above. Every row carries its source URL, so you can show the client where each number came from.</li>
+</ul>
+<h2>FAQ</h2><h3>Do I need a Clay API key or a paid Clay plan?</h3><p>No Clay key is needed. Clay lists Run Apify Actor on all plans with your own Apify key; each enrichment that returns data uses 1 Clay Action.</p><h3>Who charges me for Minvaro?</h3><p>Apify, on the Apify account whose token you connected in Clay, at the per-event price of each Actor. Minvaro has no separate subscription.</p><h3>Why is a row empty?</h3><p>For Company Hiring Signals check status: no_supported_job_board_found means the company uses a board we do not read yet (Workday, iCIMS or a custom site). Those rows are not charged.</p><h3>Can I use the Import data from Apify Actor source instead?</h3><p>Yes, for scheduled runs over a whole list: import the dataset of a scheduled Apify task into a Clay table. Leave the run unspecified so future runs keep updating the table.</p>
+<p><a class="cta alt" href="/use-cases/">More use cases</a></p>
+</main>
+<footer>Minvaro builds web data tools for teams and AI agents. Data that works. <a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="/mcp/">MCP</a> · <a href="/api/">API</a> · <a href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=clay">Minvaro on Apify Store</a> · <a href="https://github.com/minvaro-hq/minvaro-examples">Code examples</a></footer>
+</body></html>

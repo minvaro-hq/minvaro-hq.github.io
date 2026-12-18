@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Data Infrastructure: Minvaro Tools over MCP, HTTP, OpenAPI and Agent Payments | Minvaro</title>
+<meta name="description" content="Call Minvaro web data tools from AI agents and software: hosted MCP server, HTTP run-sync API with OpenAPI, agents.md and llms.txt, and pay per run through Apify AGI." />
+<link rel="canonical" href="https://minvaro-hq.github.io/solutions/ai-data-infrastructure/" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Minvaro" />
+<meta property="og:title" content="AI Data Infrastructure: Minvaro Tools over MCP, HTTP, OpenAPI and Agent Payments" />
+<meta property="og:description" content="Call Minvaro web data tools from AI agents and software: hosted MCP server, HTTP run-sync API with OpenAPI, agents.md and llms.txt, and pay per run through Apify AGI." />
+<meta property="og:url" content="https://minvaro-hq.github.io/solutions/ai-data-infrastructure/" />
+<meta property="og:image" content="https://minvaro-hq.github.io/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI Data Infrastructure: Minvaro Tools over MCP, HTTP, OpenAPI and Agent Payments" />
+<meta name="twitter:description" content="Call Minvaro web data tools from AI agents and software: hosted MCP server, HTTP run-sync API with OpenAPI, agents.md and llms.txt, and pay per run through Apify AGI." />
+<meta name="twitter:image" content="https://minvaro-hq.github.io/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>:root{--ink:#0B1220;--teal:#14B8A6;--amber:#F59E0B;--paper:#F8FAFC;--muted:#475569;--line:#E2E8F0}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:#0F766E}header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.brand span{color:var(--teal)}nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.2}h1{font-size:clamp(30px,5vw,44px);margin:24px 0 12px}
+h2{font-size:24px;margin-top:44px}.lead{font-size:18px;color:var(--muted);max-width:760px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:16px 12px 0 0}
+.cta.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:14px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;word-break:break-word}
+th{background:#F1F5F9;font-weight:600}.note{font-size:13px;color:var(--muted)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}pre{background:var(--ink);color:#E2E8F0;padding:14px;border-radius:10px;overflow-x:auto}
+.tag{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+ol li,ul li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://minvaro-hq.github.io/solutions/ai-data-infrastructure/", "url": "https://minvaro-hq.github.io/solutions/ai-data-infrastructure/", "name": "AI Data Infrastructure: Minvaro Tools over MCP, HTTP, OpenAPI and Agent Payments", "description": "Call Minvaro web data tools from AI agents and software: hosted MCP server, HTTP run-sync API with OpenAPI, agents.md and llms.txt, and pay per run through Apify AGI.", "dateModified": "2026-12-18"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Minvaro", "item": "https://minvaro-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://minvaro-hq.github.io/solutions/"}, {"@type": "ListItem", "position": 3, "name": "AI data infrastructure", "item": "https://minvaro-hq.github.io/solutions/ai-data-infrastructure/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which tools are public?", "acceptedAnswer": {"@type": "Answer", "text": "Five: ats-jobs-radar, company-hiring-signals, brand-name-domain-finder, app-store-review-insights and google-play-review-insights."}}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/">min<span>varo</span></a><nav><a href="/solutions/">Solutions</a><a href="/clay/">Clay</a><a href="/use-cases/">Use cases</a><a href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=solutions/ai-data-infrastructure">All tools</a></nav></header>
+<main>
+<h1>Web data infrastructure for AI agents</h1>
+<p class="lead">Give agents and pipelines structured, sourced web data with a published price per row and a hard cost cap.</p>
+<a class="cta" href="/mcp/">MCP setup</a><a class="cta alt" href="/agents.md">agents.md</a>
+<h2>Four ways for software and agents to call Minvaro</h2>
+<div class="tbl"><table><thead><tr><th>Route</th><th>How</th><th>Docs</th></tr></thead><tbody><tr><td>MCP</td><td>Hosted Apify MCP server with the 5 public Minvaro tools pinned: <code>https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights</code>; OAuth or <code>Authorization: Bearer</code> token</td><td><a href="/mcp/">/mcp/</a></td></tr><tr><td>HTTP</td><td><code>POST https://api.apify.com/v2/acts/minvaro~&lt;tool&gt;/run-sync-get-dataset-items</code> with the input as JSON body; optional <code>maxTotalChargeUsd</code></td><td><a href="/api/">/api/</a>, <a href="/api/ats-jobs-radar.openapi.json">ATS Jobs Radar OpenAPI</a></td></tr><tr><td>Pay per run without an Apify account</td><td>A prepaid, spend-capped Apify token from Apify AGI (x402, MPP, card via Stripe or Skyfire; minimum USD 1); works for pay per event Actors such as ours</td><td><a href="https://docs.apify.com/agents/payments">Apify agent payments</a></td></tr><tr><td>Machine-readable discovery</td><td><code>/agents.md</code>, <code>/llms.txt</code>, <code>/.well-known/ai-catalog.json</code>, <code>/.well-known/api-catalog</code></td><td><a href="/llms.txt">llms.txt</a></td></tr></tbody></table></div>
+<h2>Why agents choose it</h2>
+<ul><li>Every input and output field is described, so the model can build the input once and read the result without guessing.</li><li>Prices are per event and published, so an agent can estimate cost before it calls (<code>maxTotalChargeUsd</code> caps it).</li><li>Each row carries a source URL the agent can cite.</li></ul>
+<p>Code examples, a Claude Code plugin and a Gemini CLI extension: <a href="https://github.com/minvaro-hq/minvaro-examples">github.com/minvaro-hq/minvaro-examples</a>.</p>
+<h2>What you get with every Minvaro tool</h2>
+<ul>
+<li><strong>Source URL on every row.</strong> Each row links to the public page or lookup it came from (job board, App Store or Google Play page, RDAP or DNS lookup).</li>
+<li><strong>Charged events equal delivered rows.</strong> One charge per billable row, deduplicated within a run; in our live billing check on 2026-12-17 the charged event count matched the dataset row count on every run tested. Status rows (no board found, unknown domain) are free.</li>
+<li><strong>Budget cap.</strong> <code>maxItems</code> or <code>maxResults</code> in the input, and <code>maxTotalChargeUsd</code> as a run option; the Actor stops cleanly at the cap.</li>
+<li><strong>No login to sources.</strong> Only public endpoints are read; you need nothing but an Apify account.</li>
+<li><strong>Agent-ready schemas.</strong> Every input and output field has a description, so tools like the Apify MCP server can explain them to an AI agent.</li>
+<li><strong>Low cost, no subscription.</strong> Pay per event on Apify, same price on every plan.</li>
+</ul>
+<p><a class="cta alt" href="/solutions/">All solutions</a></p>
+<h2>FAQ</h2><h3>Which tools are public?</h3><p>Five: ats-jobs-radar, company-hiring-signals, brand-name-domain-finder, app-store-review-insights and google-play-review-insights.</p>
+<p><a class="cta alt" href="/use-cases/">More use cases</a></p>
+</main>
+<footer>Minvaro builds web data tools for teams and AI agents. Data that works. <a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="/mcp/">MCP</a> · <a href="/api/">API</a> · <a href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=solutions/ai-data-infrastructure">Minvaro on Apify Store</a> · <a href="https://github.com/minvaro-hq/minvaro-examples">Code examples</a></footer>
+</body></html>
