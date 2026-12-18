@@ -1,0 +1,28 @@
+company,ats,openJobs,engineerTitleRoles,has_20_plus_engineering_roles,newJobsLast7Days,newJobsLast30Days,hiringMomentumScore,careersBoardUrl,minvaro_charge_usd,example_task,apify_run_id,run_date
+Databricks,greenhouse,748,283,yes,30,130,100,https://boards.greenhouse.io/databricks,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Anthropic,greenhouse,727,236,yes,60,234,100,https://boards.greenhouse.io/anthropic,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Stripe,greenhouse,742,160,yes,52,171,100,https://boards.greenhouse.io/stripe,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Clickhouse,ashby,227,125,yes,27,80,100,https://jobs.ashbyhq.com/clickhouse,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+GitLab,greenhouse,227,66,yes,32,101,100,https://boards.greenhouse.io/gitlab,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Grafana Labs,greenhouse,111,52,yes,14,40,100,https://boards.greenhouse.io/grafanalabs,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Supabase,ashby,82,47,yes,4,20,66,https://jobs.ashbyhq.com/supabase,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Deliveroo,greenhouse,188,43,yes,25,80,100,https://boards.greenhouse.io/deliveroo,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Asana,greenhouse,116,40,yes,11,46,100,https://boards.greenhouse.io/asana,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Temporal,ashby,103,37,yes,6,37,89,https://jobs.ashbyhq.com/temporal,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Dropbox,greenhouse,80,33,yes,8,59,94,https://boards.greenhouse.io/dropbox,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Figma,greenhouse,152,31,yes,15,43,100,https://boards.greenhouse.io/figma,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Sentry,ashby,38,30,yes,0,3,35,https://jobs.ashbyhq.com/sentry,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Monzo,greenhouse,58,12,no,11,20,75,https://boards.greenhouse.io/monzo,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+GoCardless,greenhouse,27,11,no,2,11,44,https://boards.greenhouse.io/gocardless,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Vanta,ashby,37,10,no,1,8,42,https://jobs.ashbyhq.com/vanta,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Linear,ashby,32,8,no,2,5,39,https://jobs.ashbyhq.com/linear,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+PagerDuty,greenhouse,43,8,no,3,16,55,https://boards.greenhouse.io/pagerduty,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Salesloft,greenhouse,19,6,no,2,4,34,https://boards.greenhouse.io/salesloft,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Mirakl,greenhouse,24,4,no,5,16,54,https://boards.greenhouse.io/mirakl,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Posthog,ashby,6,3,no,1,4,23,https://jobs.ashbyhq.com/posthog,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+LaunchDarkly,greenhouse,32,3,no,3,11,47,https://boards.greenhouse.io/launchdarkly,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Lattice,greenhouse,9,2,no,2,8,32,https://boards.greenhouse.io/lattice,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Cockroach Labs,greenhouse,7,1,no,0,1,19,https://boards.greenhouse.io/cockroachlabs,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Airtable,greenhouse,11,0,no,1,2,26,https://boards.greenhouse.io/airtable,0.01,staffing-engineering-role-count,vKL4i1Q7NYLGBdcRb,2026-12-18
+Netlify,greenhouse,3,0,no,0,0,12,https://boards.greenhouse.io/netlify,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
+Calendly,greenhouse,2,0,no,1,1,13,https://boards.greenhouse.io/calendly,0.01,staffing-hiring-surge-mid-market,ABfsdk9ReZ5B6hJhP,2026-12-18
