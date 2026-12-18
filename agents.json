@@ -1,0 +1,26 @@
+{
+  "name": "Minvaro Web Data APIs",
+  "description": "Public web data APIs for AI agents and automation, run on Apify. Bring your own Apify token.",
+  "llms_txt": "https://minvaro-hq.github.io/llms.txt",
+  "mcp": {
+    "server_card": "https://minvaro-hq.github.io/.well-known/mcp/server-card.json",
+    "registry_id": "io.github.minvaro-hq/minvaro-web-data"
+  },
+  "apis": [
+    {
+      "name": "ATS Jobs Radar",
+      "openapi": "https://minvaro-hq.github.io/api/ats-jobs-radar.openapi.json",
+      "apify": "https://apify.com/minvaro/ats-jobs-radar"
+    },
+    {
+      "name": "Shopify Product and Price Monitor",
+      "openapi": "https://minvaro-hq.github.io/api/shopify-price-monitor.openapi.json",
+      "apify": "https://apify.com/minvaro/shopify-price-monitor"
+    },
+    {
+      "name": "Website Contact and Tech Stack Enrichment",
+      "openapi": "https://minvaro-hq.github.io/api/website-contact-enrichment.openapi.json",
+      "apify": "https://apify.com/minvaro/website-contact-enrichment"
+    }
+  ]
+}
