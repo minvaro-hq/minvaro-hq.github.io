@@ -1,0 +1,77 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Minvaro",
+    "identifier": "minvaro-hq.github.io",
+    "documentationUrl": "https://minvaro-hq.github.io/llms.txt",
+    "logoUrl": "https://minvaro-hq.github.io/favicon.svg"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:minvaro-hq.github.io:mcp/minvaro-web-data",
+      "displayName": "Minvaro Web Data Tools (MCP)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://minvaro-hq.github.io/.well-known/mcp/server-card.json",
+      "description": "Public web data tools for AI agents, served by the hosted Apify MCP server: new jobs from company ATS boards (Greenhouse, Lever, Ashby and more), company hiring signals, brand name and domain checks, App Store and Google Play review insights.",
+      "tags": [
+        "mcp",
+        "jobs",
+        "hiring-signals",
+        "app-reviews",
+        "domains",
+        "web-data",
+        "apify"
+      ],
+      "capabilities": [
+        "minvaro--ats-jobs-radar",
+        "minvaro--company-hiring-signals",
+        "minvaro--brand-name-domain-finder",
+        "minvaro--app-store-review-insights",
+        "minvaro--google-play-review-insights"
+      ],
+      "representativeQueries": [
+        "list new jobs at Stripe, Figma and Ramp from their ATS boards",
+        "rank these companies by hiring momentum",
+        "which .com and .ai domains are free for these brand names",
+        "summarise the top complaints in App Store reviews of an app"
+      ],
+      "metadata": {
+        "registryName": "io.github.minvaro-hq/minvaro-web-data",
+        "agenticPayments": "https://agi.apify.com/AGENTS.md",
+        "pricing": "pay-per-event, prices on each Apify Store page"
+      }
+    },
+    {
+      "identifier": "urn:air:minvaro-hq.github.io:doc/agents-md",
+      "displayName": "Minvaro instructions for agents",
+      "type": "text/markdown",
+      "url": "https://minvaro-hq.github.io/agents.md",
+      "description": "How to call Minvaro tools over MCP, HTTP or with an agent-paid prepaid token, which tool to pick, and input rules that avoid wrong results.",
+      "tags": [
+        "agents-md",
+        "instructions"
+      ]
+    },
+    {
+      "identifier": "urn:air:minvaro-hq.github.io:doc/llms-txt",
+      "displayName": "Minvaro llms.txt",
+      "type": "text/plain",
+      "url": "https://minvaro-hq.github.io/llms.txt",
+      "description": "llms.txt index of the Minvaro tools and documentation.",
+      "tags": [
+        "llms-txt"
+      ]
+    },
+    {
+      "identifier": "urn:air:minvaro-hq.github.io:catalog/apis",
+      "displayName": "Minvaro OpenAPI specs",
+      "type": "application/json",
+      "url": "https://minvaro-hq.github.io/agents.json",
+      "description": "OpenAPI 3.1 specs for calling Minvaro tools through the Apify run-sync endpoint.",
+      "tags": [
+        "openapi",
+        "api"
+      ]
+    }
+  ]
+}

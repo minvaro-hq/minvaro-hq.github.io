@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Sitemap: https://minvaro-hq.github.io/sitemap.xml
+Agentmap: https://minvaro-hq.github.io/.well-known/ai-catalog.json

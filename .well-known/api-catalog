@@ -1,0 +1,37 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://minvaro-hq.github.io/.well-known/api-catalog",
+      "profile": [
+        {
+          "href": "https://www.rfc-editor.org/info/rfc9727"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/run-sync-get-dataset-items",
+          "title": "ats-jobs-radar (Apify run-sync endpoint)"
+        },
+        {
+          "href": "https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment",
+          "title": "Minvaro tools on the hosted Apify MCP server"
+        }
+      ]
+    },
+    {
+      "anchor": "https://api.apify.com/v2/acts/minvaro~ats-jobs-radar/run-sync-get-dataset-items",
+      "service-desc": [
+        {
+          "href": "https://minvaro-hq.github.io/api/ats-jobs-radar.openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://minvaro-hq.github.io/api/",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}
