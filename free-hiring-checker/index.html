@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Free hiring checker: open jobs on Greenhouse, Lever, Ashby, SmartRecruiters | Minvaro</title>
+<meta name="description" content="Free tool: see how many roles a company has open, what it posted in the last 7 and 30 days and which teams are hiring. Reads Greenhouse, Lever, Ashby and SmartRecruiters job boards in your browser." />
+<link rel="canonical" href="https://minvaro-hq.github.io/free-hiring-checker/" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Minvaro" />
+<meta property="og:title" content="Free hiring checker: open jobs on Greenhouse, Lever, Ashby, SmartRecruiters" />
+<meta property="og:description" content="Free tool: see how many roles a company has open, what it posted in the last 7 and 30 days and which teams are hiring. Reads Greenhouse, Lever, Ashby and SmartRecruiters job boards in your browser." />
+<meta property="og:url" content="https://minvaro-hq.github.io/free-hiring-checker/" />
+<meta property="og:image" content="https://minvaro-hq.github.io/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Free hiring checker: open jobs on Greenhouse, Lever, Ashby, SmartRecruiters" />
+<meta name="twitter:description" content="Free tool: see how many roles a company has open, what it posted in the last 7 and 30 days and which teams are hiring. Reads Greenhouse, Lever, Ashby and SmartRecruiters job boards in your browser." />
+<meta name="twitter:image" content="https://minvaro-hq.github.io/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>:root{--ink:#0B1220;--teal:#14B8A6;--amber:#F59E0B;--paper:#F8FAFC;--muted:#475569;--line:#E2E8F0}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:#0F766E}header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.brand span{color:var(--teal)}nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.2}h1{font-size:clamp(30px,5vw,44px);margin:24px 0 12px}
+h2{font-size:24px;margin-top:44px}.lead{font-size:18px;color:var(--muted);max-width:760px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:16px 12px 0 0}
+.cta.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:14px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;word-break:break-word}
+th{background:#F1F5F9;font-weight:600}.note{font-size:13px;color:var(--muted)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}pre{background:var(--ink);color:#E2E8F0;padding:14px;border-radius:10px;overflow-x:auto}
+.tag{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+ol li,ul li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Minvaro Free Hiring Checker", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://minvaro-hq.github.io/free-hiring-checker/", "description": "Free tool: see how many roles a company has open, what it posted in the last 7 and 30 days and which teams are hiring. Reads Greenhouse, Lever, Ashby and SmartRecruiters job boards in your browser.", "publisher": {"@type": "Organization", "name": "Minvaro", "url": "https://minvaro-hq.github.io/"}}, {"@type": "WebPage", "@id": "https://minvaro-hq.github.io/free-hiring-checker/", "url": "https://minvaro-hq.github.io/free-hiring-checker/", "name": "Free hiring checker: open jobs on Greenhouse, Lever, Ashby, SmartRecruiters", "description": "Free tool: see how many roles a company has open, what it posted in the last 7 and 30 days and which teams are hiring. Reads Greenhouse, Lever, Ashby and SmartRecruiters job boards in your browser.", "dateModified": "2026-12-18"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Minvaro", "item": "https://minvaro-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://minvaro-hq.github.io/free-hiring-checker/"}, {"@type": "ListItem", "position": 3, "name": "Free hiring checker", "item": "https://minvaro-hq.github.io/free-hiring-checker/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the hiring checker free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs in your browser against public job board APIs, needs no account and has no usage limit from Minvaro."}}, {"@type": "Question", "name": "Which applicant tracking systems does it read?", "acceptedAnswer": {"@type": "Answer", "text": "Greenhouse, Lever, Ashby and SmartRecruiters. ATS Jobs Radar on Apify also reads Workable, Recruitee and Rippling."}}, {"@type": "Question", "name": "Does Minvaro store what I search?", "acceptedAnswer": {"@type": "Answer", "text": "No. The page has no backend; your browser talks to the job board directly."}}, {"@type": "Question", "name": "How do I check hundreds of companies?", "acceptedAnswer": {"@type": "Answer", "text": "Use ATS Jobs Radar or Company Hiring Signals on Apify with a list of domains or slugs, on a daily schedule if you want only new roles."}}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/">min<span>varo</span></a><nav><a href="/solutions/">Solutions</a><a href="/clay/">Clay</a><a href="/use-cases/">Use cases</a><a href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=free-hiring-checker">All tools</a></nav></header>
+<main>
+<h1>Free hiring checker</h1>
+<style>
+.chk{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.chk input{flex:1 1 320px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:16px}
+.chk button{padding:12px 20px;border-radius:10px;border:0;background:var(--teal);color:#04201c;font-weight:700;font-size:16px;cursor:pointer}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:150px}
+.kpi b{display:block;font-family:'Space Grotesk',Inter,sans-serif;font-size:26px}.err{color:#B91C1C}
+.bar{height:8px;background:var(--teal);border-radius:4px;display:inline-block;vertical-align:middle;margin-right:8px}
+</style>
+<p class="lead">Type a company and see in seconds how many roles it has open, what it posted this week and which teams it is hiring for. Free, no sign up. It reads the company's public job board on Greenhouse, Lever, Ashby or SmartRecruiters directly from your browser.</p>
+<form id="hc-form" class="chk" autocomplete="off"><input id="hc-in" aria-label="Company slug or job board URL" placeholder="stripe, ramp, palantir, Wise or a job board URL" /><button type="submit">Check hiring</button></form>
+<p class="note">Examples: <a href="?company=stripe">stripe</a> · <a href="?company=ramp">ramp</a> · <a href="?company=palantir">palantir</a> · <a href="?company=Wise">Wise</a> · or paste <code>https://jobs.lever.co/palantir</code></p>
+<div id="hc-out" aria-live="polite"></div>
+<h2>How it works</h2>
+<ol><li>Your browser calls the company's public job board API (the same feed its careers page uses). Minvaro has no server here and sees nothing you type.</li>
+<li>Counts use each board's own dates: Greenhouse first published, Lever created, Ashby published, SmartRecruiters released.</li>
+<li>Functions are a simple keyword match on job titles, so treat them as a rough split.</li></ol>
+<h2>When you need more than one company</h2>
+<div class="box"><p><b>Watch a list of target accounts every day.</b> <a href="https://apify.com/minvaro/ats-jobs-radar?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=free-hiring-checker">ATS Jobs Radar</a> reads 7 ATS (adds Workable, Recruitee and Rippling) in one schema and, in monitor mode, returns only jobs it has not seen before. USD 0.0015 per job, pay per result on Apify.</p>
+<p><b>Score accounts by hiring activity.</b> <a href="https://apify.com/minvaro/company-hiring-signals?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=free-hiring-checker">Company Hiring Signals</a> returns one row per company with open roles, new roles in the last 7 days and a hiring score. USD 0.01 per company analyzed.</p>
+<p>Both run from Clay, n8n, Make, the Apify API or an AI agent over MCP. See <a href="/hiring-signals-for-abm/">hiring signals for ABM</a> and <a href="/solutions/staffing-signals/">staffing signals</a>.</p></div>
+<h2>Limits</h2><p>This page does not read Workday, iCIMS, LinkedIn or Indeed. Some companies use a custom slug (for example a board name different from the domain); paste the job board URL in that case.</p>
+<script>
+(function(){var CTA='https://apify.com/minvaro/ats-jobs-radar?utm_source=minvaro-hq.github.io&utm_medium=website&utm_campaign=free-hiring-checker',CTA2='https://apify.com/minvaro/company-hiring-signals?utm_source=minvaro-hq.github.io&utm_medium=website&utm_campaign=free-hiring-checker';
+var F=document.getElementById('hc-form'),I=document.getElementById('hc-in'),O=document.getElementById('hc-out');
+var FN=[['Engineering','engineer|developer|software|devops|sre|data scien|machine learning|ml |security|platform|backend|frontend|full.?stack|infrastructure|qa |architect'],
+['Sales','account executive|sales|\\bsdr\\b|\\bbdr\\b|business develop|account manager|partnership'],
+['Marketing','marketing|growth|content|brand|seo|communications|pr '],
+['Customer','customer|support|success|implementation|onboarding|solutions'],
+['Product and design','product|design|ux|ui |research'],
+['Finance and legal','finance|accounting|accountant|tax|legal|counsel|controller|payroll|treasury'],
+['People and ops','recruit|talent|people|hr |operations|office|workplace|administrative']];
+function fn(t){t=' '+t.toLowerCase()+' ';for(var i=0;i<FN.length;i++){if(new RegExp(FN[i][1]).test(t))return FN[i][0];}return 'Other';}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function parse(v){v=v.trim();var m,r={slug:null,ats:null};
+ var pats=[['greenhouse',/greenhouse\.io\/(?:embed\/job_board\?for=)?([A-Za-z0-9_-]+)/],['lever',/lever\.co\/([A-Za-z0-9_.-]+)/],
+ ['ashby',/ashbyhq\.com\/([A-Za-z0-9_.%-]+)/],['smartrecruiters',/smartrecruiters\.com\/([A-Za-z0-9_-]+)/]];
+ for(var i=0;i<pats.length;i++){m=v.match(pats[i][1]);if(m){r.ats=pats[i][0];r.slug=m[1];return r;}}
+ m=v.match(/^(greenhouse|lever|ashby|smartrecruiters):([A-Za-z0-9_.-]+)$/i);if(m){r.ats=m[1].toLowerCase();r.slug=m[2];return r;}
+ v=v.replace(/^https?:\/\//,'').replace(/^www\./,'').split(/[\/?#]/)[0];
+ if(v.indexOf('.')>0)v=v.split('.')[0];r.slug=v.replace(/[^A-Za-z0-9_-]/g,'');return r;}
+function J(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+var SRC={
+ greenhouse:function(s){return J('https://boards-api.greenhouse.io/v1/boards/'+encodeURIComponent(s)+'/jobs').then(function(d){
+  if(!d.jobs||!d.jobs.length)throw new Error('empty');return {total:d.jobs.length,board:'https://boards.greenhouse.io/'+s,jobs:d.jobs.map(function(j){
+  return {t:j.title,loc:j.location&&j.location.name,d:j.first_published||j.updated_at,u:j.absolute_url};})};});},
+ lever:function(s){return J('https://api.lever.co/v0/postings/'+encodeURIComponent(s)+'?mode=json').then(function(d){
+  if(!d.length)throw new Error('empty');return {total:d.length,board:'https://jobs.lever.co/'+s,jobs:d.map(function(j){var c=j.categories||{};
+  return {t:j.text,loc:c.location,d:j.createdAt,u:j.hostedUrl};})};});},
+ ashby:function(s){return J('https://api.ashbyhq.com/posting-api/job-board/'+encodeURIComponent(s)).then(function(d){
+  var js=(d.jobs||[]).filter(function(j){return j.isListed!==false;});if(!js.length)throw new Error('empty');
+  return {total:js.length,board:'https://jobs.ashbyhq.com/'+s,jobs:js.map(function(j){return {t:j.title,loc:j.location,d:j.publishedAt,u:j.jobUrl};})};});},
+ smartrecruiters:function(s){return J('https://api.smartrecruiters.com/v1/companies/'+encodeURIComponent(s)+'/postings?limit=100').then(function(d){
+  if(!d.totalFound)throw new Error('empty');return {total:d.totalFound,partial:d.totalFound>(d.content||[]).length,board:'https://careers.smartrecruiters.com/'+s,
+  jobs:(d.content||[]).map(function(j){var l=j.location||{};return {t:j.name,loc:[l.city,l.country&&l.country.toUpperCase()].filter(Boolean).join(', '),
+  d:j.releasedDate,u:'https://jobs.smartrecruiters.com/'+s+'/'+j.id};})};});}};
+function ts(x){if(x==null)return NaN;return typeof x==='number'?x:Date.parse(x);}
+function render(ats,s,r){var now=Date.now(),d7=0,d30=0,fc={};
+ r.jobs.forEach(function(j){j.ms=ts(j.d);var age=(now-j.ms)/864e5;if(age<=7)d7++;if(age<=30)d30++;var f=fn(j.t||'');fc[f]=(fc[f]||0)+1;});
+ var dated=r.jobs.filter(function(j){return !isNaN(j.ms);}).sort(function(a,b){return b.ms-a.ms;});
+ var fs=Object.keys(fc).sort(function(a,b){return fc[b]-fc[a];}),mx=fc[fs[0]]||1;
+ var h='<div class="box"><p><b>'+esc(s)+'</b> uses <b>'+esc(ats)+'</b>. <a href="'+esc(r.board)+'" rel="nofollow noopener" target="_blank">Open the job board</a></p>';
+ h+='<div class="kpis"><div class="kpi"><b>'+r.total+'</b>open roles</div><div class="kpi"><b>'+d7+'</b>posted in the last 7 days'+(r.partial?'*':'')+'</div><div class="kpi"><b>'+d30+'</b>posted in the last 30 days'+(r.partial?'*':'')+'</div></div>';
+ if(r.partial)h+='<p class="note">* Counted on the first 100 roles the API returns.</p>';
+ h+='<h3>Roles by function (from job titles)</h3>';fs.forEach(function(f){h+='<div><span class="bar" style="width:'+Math.max(4,Math.round(220*fc[f]/mx))+'px"></span>'+esc(f)+': '+fc[f]+'</div>';});
+ h+='<h3>Newest roles</h3><div class="tbl"><table><tr><th>Title</th><th>Location</th><th>Posted</th></tr>';
+ dated.slice(0,10).forEach(function(j){h+='<tr><td><a href="'+esc(j.u)+'" rel="nofollow noopener" target="_blank">'+esc(j.t)+'</a></td><td>'+esc(j.loc)+'</td><td>'+new Date(j.ms).toISOString().slice(0,10)+'</td></tr>';});
+ h+='</table></div><p><button id="hc-csv" class="cta alt" type="button">Download all '+r.jobs.length+' roles as CSV</button></p>';
+ h+='<p class="lead">Want this every morning for 50 or 5,000 companies, with only the new roles? <a href="'+CTA+'">Run ATS Jobs Radar on Apify</a> (monitor mode, 7 ATS, USD 0.0015 per job) or score whole account lists with <a href="'+CTA2+'">Company Hiring Signals</a>.</p></div>';
+ O.innerHTML=h;document.getElementById('hc-csv').onclick=function(){var rows=[['title','location','posted','url']].concat(r.jobs.map(function(j){return [j.t,j.loc,isNaN(j.ms)?'':new Date(j.ms).toISOString().slice(0,10),j.u];}));
+  var csv=rows.map(function(x){return x.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"';}).join(',');}).join('\n');
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=s+'-open-roles.csv';a.click();};}
+F.addEventListener('submit',function(e){e.preventDefault();var p=parse(I.value);if(!p.slug){O.innerHTML='<p class="err">Type a company slug or a job board URL.</p>';return;}
+ O.innerHTML='<p>Checking '+esc(p.slug)+'...</p>';var order=p.ats?[p.ats]:['greenhouse','ashby','lever','smartrecruiters'];
+ Promise.all(order.map(function(a){return SRC[a](p.slug).then(function(r){return {a:a,r:r};},function(){return null;});})).then(function(res){
+  res=res.filter(Boolean).sort(function(x,y){return y.r.total-x.r.total;});
+  if(!res.length){O.innerHTML='<div class="box"><p class="err">No public job board found for <b>'+esc(p.slug)+'</b> on Greenhouse, Lever, Ashby or SmartRecruiters.</p><p>Paste the careers page URL instead, or let <a href="'+CTA+'">ATS Jobs Radar</a> find the board from a domain (it also reads Workable, Recruitee and Rippling).</p></div>';return;}
+  render(res[0].a,p.slug,res[0].r);if(res.length>1){O.innerHTML+='<p class="note">Also found: '+res.slice(1).map(function(x){return esc(x.a)+' ('+x.r.total+' roles)';}).join(', ')+'. Showing the largest board; paste a board URL to pick another.</p>';}});});
+var q=new URLSearchParams(location.search).get('company');if(q){I.value=q;F.dispatchEvent(new Event('submit'));}
+})();
+</script>
+<h2>FAQ</h2><h3>Is the hiring checker free?</h3><p>Yes. It runs in your browser against public job board APIs, needs no account and has no usage limit from Minvaro.</p><h3>Which applicant tracking systems does it read?</h3><p>Greenhouse, Lever, Ashby and SmartRecruiters. ATS Jobs Radar on Apify also reads Workable, Recruitee and Rippling.</p><h3>Does Minvaro store what I search?</h3><p>No. The page has no backend; your browser talks to the job board directly.</p><h3>How do I check hundreds of companies?</h3><p>Use ATS Jobs Radar or Company Hiring Signals on Apify with a list of domains or slugs, on a daily schedule if you want only new roles.</p>
+<p><a class="cta alt" href="/use-cases/">More use cases</a></p>
+</main>
+<footer>Minvaro builds web data tools for teams and AI agents. Data that works. <a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="/mcp/">MCP</a> · <a href="/api/">API</a> · <a href="https://apify.com/minvaro?utm_source=minvaro-hq.github.io&amp;utm_medium=website&amp;utm_campaign=free-hiring-checker">Minvaro on Apify Store</a> · <a href="https://github.com/minvaro-hq/minvaro-examples">Code examples</a></footer>
+</body></html>

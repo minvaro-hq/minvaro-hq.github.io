@@ -67,3 +67,7 @@ Important notes for agents:
 - [Apify MCP server documentation](https://docs.apify.com/platform/integrations/mcp): how the hosted server exposes Actors as tools
 - [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers?search=minvaro): the published server.json
 - [Minvaro on Apify Store](https://apify.com/minvaro)
+
+## Free tools and updates
+- [Free hiring checker](https://minvaro-hq.github.io/free-hiring-checker/): browser only check of open roles on Greenhouse, Lever, Ashby, SmartRecruiters; ?company=<slug> works as a URL parameter
+- [Changelog](https://minvaro-hq.github.io/changelog/): dated features, fixes and prices; RSS at https://minvaro-hq.github.io/changelog/feed.xml
