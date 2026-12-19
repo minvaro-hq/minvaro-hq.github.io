@@ -20,7 +20,7 @@ Important notes for agents:
 ### Which tool to pick
 
 - Need new or open jobs at specific companies (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters, Rippling)? Use `minvaro/ats-jobs-radar`. Input: `companies` (names, domains or careers URLs). Set `onlyNewJobs: true` and a fixed `monitorId` on a schedule to get only jobs not seen before.
-- Need a per-company hiring score for an account list (open jobs, new jobs in 7 and 30 days, momentum, functions, seniority)? Use `minvaro/company-hiring-signals`. Input: `companies`.
+- Need a per-company hiring score for an account list (open jobs, new jobs in 7 and 30 days, momentum, functions, seniority)? Use `minvaro/company-hiring-signals`. Input: `companies`. Billing: USD 0.01 per company whose job board is found and read (`status: ok`, including 0 open jobs); `no_supported_job_board_found`, `ambiguous_match` and `board_unreachable` rows are returned free.
 - Need products, variants, prices, discounts and stock of a Shopify store, or only what changed since the last run? Use `minvaro/shopify-price-monitor`. Input: `stores` (domains or URLs). `monitorMode: true` returns only changes.
 - Need public emails (with the page each was found on), phones, social profiles and tech stack for a list of company websites? Use `minvaro/website-contact-enrichment`. Input: `domains`.
 - Need App Store reviews by country plus an insight report per app? Use `minvaro/app-store-review-insights`. Input: `apps` (URLs, ids or names), `countries`. Apple exposes at most the newest 500 reviews per country.

@@ -15,7 +15,7 @@
 | Need | Tool | Main input | Priced event (USD) |
 |---|---|---|---|
 | Open or new jobs at named companies (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters, Rippling) | minvaro/ats-jobs-radar | `companies` | job 0.0015 |
-| Hiring intent score per company for an account list | minvaro/company-hiring-signals | `companies` | company-analyzed 0.01 |
+| Hiring intent score per company for an account list | minvaro/company-hiring-signals | `companies` | company-analyzed 0.01, only for a company whose job board is found and read (no board, ambiguous match or unreachable board: free) |
 | Brand name ideas and domain availability | minvaro/brand-name-domain-finder | `keywords` or `domains` | domain-checked 0.002 |
 | App Store reviews and an insight report | minvaro/app-store-review-insights | `apps` | review 0.0001, insight-report 0.02 |
 | Google Play reviews and an insight report | minvaro/google-play-review-insights | `appIds` | review 0.0001, insight-report 0.02 |
