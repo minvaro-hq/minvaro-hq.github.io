@@ -90,3 +90,134 @@ Important notes for agents:
 
 ## Workflow templates
 - [Hiring surge account scoring for n8n, Make and Activepieces](https://minvaro-hq.github.io/templates/hiring-surge-scoring/): weekly 0 to 100 score per account vs its own baseline, Slack alerts for new hot accounts, Google Sheets log; download links, setup and real sample output (2026-12-21). Cost: USD 0.01 per company whose job board was read.
+
+<!-- company-pages -->
+## Is it hiring? Company pages (latest data 2026-12-21)
+- [All company hiring pages](https://minvaro-hq.github.io/hiring-signals/company/): 126 companies, open roles, new in 7 and 30 days, momentum
+- [Is SpaceX hiring?](https://minvaro-hq.github.io/hiring-signals/company/spacex/): 3610 open roles on 2026-12-21
+- [Is OpenAI hiring?](https://minvaro-hq.github.io/hiring-signals/company/openai/): 905 open roles on 2026-12-21
+- [Is Databricks hiring?](https://minvaro-hq.github.io/hiring-signals/company/databricks/): 745 open roles on 2026-12-21
+- [Is Stripe hiring?](https://minvaro-hq.github.io/hiring-signals/company/stripe/): 739 open roles on 2026-12-21
+- [Is Anthropic hiring?](https://minvaro-hq.github.io/hiring-signals/company/anthropic/): 724 open roles on 2026-12-21
+- [Is Fever hiring?](https://minvaro-hq.github.io/hiring-signals/company/fever/): 582 open roles on 2026-12-21
+- [Is Cloudflare hiring?](https://minvaro-hq.github.io/hiring-signals/company/cloudflare/): 560 open roles on 2026-12-21
+- [Is MongoDB hiring?](https://minvaro-hq.github.io/hiring-signals/company/mongodb/): 449 open roles on 2026-12-21
+- [Is Rippling hiring?](https://minvaro-hq.github.io/hiring-signals/company/rippling/): 423 open roles on 2026-12-21
+- [Is Lyra Health hiring?](https://minvaro-hq.github.io/hiring-signals/company/lyra-health/): 414 open roles on 2026-12-21
+- [Is Datadog hiring?](https://minvaro-hq.github.io/hiring-signals/company/datadog/): 393 open roles on 2026-12-21
+- [Is Elastic hiring?](https://minvaro-hq.github.io/hiring-signals/company/elastic/): 331 open roles on 2026-12-21
+- [Is Okta hiring?](https://minvaro-hq.github.io/hiring-signals/company/okta/): 330 open roles on 2026-12-21
+- [Is Harvey hiring?](https://minvaro-hq.github.io/hiring-signals/company/harvey/): 321 open roles on 2026-12-21
+- [Is Palantir hiring?](https://minvaro-hq.github.io/hiring-signals/company/palantir/): 315 open roles on 2026-12-21
+- [Is Samsara hiring?](https://minvaro-hq.github.io/hiring-signals/company/samsara/): 314 open roles on 2026-12-21
+- [Is Wise hiring?](https://minvaro-hq.github.io/hiring-signals/company/wise/): 304 open roles on 2026-12-21
+- [Is Mistral AI hiring?](https://minvaro-hq.github.io/hiring-signals/company/mistral-ai/): 294 open roles on 2026-12-21
+- [Is Brex hiring?](https://minvaro-hq.github.io/hiring-signals/company/brex/): 278 open roles on 2026-12-21
+- [Is Roblox hiring?](https://minvaro-hq.github.io/hiring-signals/company/roblox/): 257 open roles on 2026-12-21
+- [Is GitLab hiring?](https://minvaro-hq.github.io/hiring-signals/company/gitlab/): 229 open roles on 2026-12-21
+- [Is Flexport hiring?](https://minvaro-hq.github.io/hiring-signals/company/flexport/): 227 open roles on 2026-12-21
+- [Is Coinbase hiring?](https://minvaro-hq.github.io/hiring-signals/company/coinbase/): 219 open roles on 2026-12-21
+- [Is Affirm hiring?](https://minvaro-hq.github.io/hiring-signals/company/affirm/): 218 open roles on 2026-12-21
+- [Is Deel hiring?](https://minvaro-hq.github.io/hiring-signals/company/deel/): 218 open roles on 2026-12-21
+- [Is Robinhood hiring?](https://minvaro-hq.github.io/hiring-signals/company/robinhood/): 214 open roles on 2026-12-21
+- [Is Stone hiring?](https://minvaro-hq.github.io/hiring-signals/company/stone/): 208 open roles on 2026-12-21
+- [Is Airbnb hiring?](https://minvaro-hq.github.io/hiring-signals/company/airbnb/): 193 open roles on 2026-12-21
+- [Is Ramp hiring?](https://minvaro-hq.github.io/hiring-signals/company/ramp/): 183 open roles on 2026-12-21
+- [Is Deliveroo hiring?](https://minvaro-hq.github.io/hiring-signals/company/deliveroo/): 180 open roles on 2026-12-21
+- [Is MaintainX hiring?](https://minvaro-hq.github.io/hiring-signals/company/maintainx/): 177 open roles on 2026-12-21
+- [Is Reddit hiring?](https://minvaro-hq.github.io/hiring-signals/company/reddit/): 174 open roles on 2026-12-21
+- [Is Notion hiring?](https://minvaro-hq.github.io/hiring-signals/company/notion/): 174 open roles on 2026-12-21
+- [Is C6 Bank hiring?](https://minvaro-hq.github.io/hiring-signals/company/c6-bank/): 168 open roles on 2026-12-21
+- [Is Lightspeed hiring?](https://minvaro-hq.github.io/hiring-signals/company/lightspeed/): 164 open roles on 2026-12-21
+- [Is Intercom hiring?](https://minvaro-hq.github.io/hiring-signals/company/intercom/): 158 open roles on 2026-12-21
+- [Is Scale AI hiring?](https://minvaro-hq.github.io/hiring-signals/company/scale-ai/): 152 open roles on 2026-12-21
+- [Is Perplexity hiring?](https://minvaro-hq.github.io/hiring-signals/company/perplexity/): 152 open roles on 2026-12-21
+- [Is Figma hiring?](https://minvaro-hq.github.io/hiring-signals/company/figma/): 152 open roles on 2026-12-21
+- [Is Lyft hiring?](https://minvaro-hq.github.io/hiring-signals/company/lyft/): 142 open roles on 2026-12-21
+- [Is Cohere hiring?](https://minvaro-hq.github.io/hiring-signals/company/cohere/): 139 open roles on 2026-12-21
+- [Is Tenstorrent hiring?](https://minvaro-hq.github.io/hiring-signals/company/tenstorrent/): 139 open roles on 2026-12-21
+- [Is Checkout.com hiring?](https://minvaro-hq.github.io/hiring-signals/company/checkout-com/): 139 open roles on 2026-12-21
+- [Is Wayve hiring?](https://minvaro-hq.github.io/hiring-signals/company/wayve/): 135 open roles on 2026-12-21
+- [Is Klaviyo hiring?](https://minvaro-hq.github.io/hiring-signals/company/klaviyo/): 131 open roles on 2026-12-21
+- [Is Plaid hiring?](https://minvaro-hq.github.io/hiring-signals/company/plaid/): 129 open roles on 2026-12-21
+- [Is Pinterest hiring?](https://minvaro-hq.github.io/hiring-signals/company/pinterest/): 127 open roles on 2026-12-21
+- [Is Asana hiring?](https://minvaro-hq.github.io/hiring-signals/company/asana/): 117 open roles on 2026-12-21
+- [Is Twilio hiring?](https://minvaro-hq.github.io/hiring-signals/company/twilio/): 106 open roles on 2026-12-21
+- [Is Ripple hiring?](https://minvaro-hq.github.io/hiring-signals/company/ripple/): 97 open roles on 2026-12-21
+- [Is Nubank hiring?](https://minvaro-hq.github.io/hiring-signals/company/nubank/): 92 open roles on 2026-12-21
+- [Is ElevenLabs hiring?](https://minvaro-hq.github.io/hiring-signals/company/elevenlabs/): 86 open roles on 2026-12-21
+- [Is Supabase hiring?](https://minvaro-hq.github.io/hiring-signals/company/supabase/): 84 open roles on 2026-12-21
+- [Is Gusto hiring?](https://minvaro-hq.github.io/hiring-signals/company/gusto/): 84 open roles on 2026-12-21
+- [Is Wiz hiring?](https://minvaro-hq.github.io/hiring-signals/company/wiz/): 83 open roles on 2026-12-21
+- [Is Instacart hiring?](https://minvaro-hq.github.io/hiring-signals/company/instacart/): 82 open roles on 2026-12-21
+- [Is Vercel hiring?](https://minvaro-hq.github.io/hiring-signals/company/vercel/): 81 open roles on 2026-12-21
+- [Is Inter hiring?](https://minvaro-hq.github.io/hiring-signals/company/inter/): 80 open roles on 2026-12-21
+- [Is Dropbox hiring?](https://minvaro-hq.github.io/hiring-signals/company/dropbox/): 78 open roles on 2026-12-21
+- [Is Hinge Health hiring?](https://minvaro-hq.github.io/hiring-signals/company/hinge-health/): 77 open roles on 2026-12-21
+- [Is Chime hiring?](https://minvaro-hq.github.io/hiring-signals/company/chime/): 76 open roles on 2026-12-21
+- [Is Headway hiring?](https://minvaro-hq.github.io/hiring-signals/company/headway/): 74 open roles on 2026-12-21
+- [Is Faire hiring?](https://minvaro-hq.github.io/hiring-signals/company/faire/): 69 open roles on 2026-12-21
+- [Is Waabi hiring?](https://minvaro-hq.github.io/hiring-signals/company/waabi/): 67 open roles on 2026-12-21
+- [Is Tanium hiring?](https://minvaro-hq.github.io/hiring-signals/company/tanium/): 66 open roles on 2026-12-21
+- [Is Monzo hiring?](https://minvaro-hq.github.io/hiring-signals/company/monzo/): 64 open roles on 2026-12-21
+- [Is Carta hiring?](https://minvaro-hq.github.io/hiring-signals/company/carta/): 62 open roles on 2026-12-21
+- [Is 1Password hiring?](https://minvaro-hq.github.io/hiring-signals/company/1password/): 61 open roles on 2026-12-21
+- [Is Duolingo hiring?](https://minvaro-hq.github.io/hiring-signals/company/duolingo/): 61 open roles on 2026-12-21
+- [Is Mercury hiring?](https://minvaro-hq.github.io/hiring-signals/company/mercury/): 60 open roles on 2026-12-21
+- [Is Zocdoc hiring?](https://minvaro-hq.github.io/hiring-signals/company/zocdoc/): 59 open roles on 2026-12-21
+- [Is Benchling hiring?](https://minvaro-hq.github.io/hiring-signals/company/benchling/): 57 open roles on 2026-12-21
+- [Is Huntress hiring?](https://minvaro-hq.github.io/hiring-signals/company/huntress/): 52 open roles on 2026-12-21
+- [Is Ro hiring?](https://minvaro-hq.github.io/hiring-signals/company/ro/): 52 open roles on 2026-12-21
+- [Is Amplitude hiring?](https://minvaro-hq.github.io/hiring-signals/company/amplitude/): 47 open roles on 2026-12-21
+- [Is EBANX hiring?](https://minvaro-hq.github.io/hiring-signals/company/ebanx/): 46 open roles on 2026-12-21
+- [Is PagerDuty hiring?](https://minvaro-hq.github.io/hiring-signals/company/pagerduty/): 44 open roles on 2026-12-21
+- [Is Exoticca hiring?](https://minvaro-hq.github.io/hiring-signals/company/exoticca/): 39 open roles on 2026-12-21
+- [Is Isomorphic Labs hiring?](https://minvaro-hq.github.io/hiring-signals/company/isomorphic-labs/): 39 open roles on 2026-12-21
+- [Is Canva hiring?](https://minvaro-hq.github.io/hiring-signals/company/canva/): 39 open roles on 2026-12-21
+- [Is Vanta hiring?](https://minvaro-hq.github.io/hiring-signals/company/vanta/): 37 open roles on 2026-12-21
+- [Is Snyk hiring?](https://minvaro-hq.github.io/hiring-signals/company/snyk/): 37 open roles on 2026-12-21
+- [Is Mixpanel hiring?](https://minvaro-hq.github.io/hiring-signals/company/mixpanel/): 37 open roles on 2026-12-21
+- [Is Abridge hiring?](https://minvaro-hq.github.io/hiring-signals/company/abridge/): 36 open roles on 2026-12-21
+- [Is Attentive hiring?](https://minvaro-hq.github.io/hiring-signals/company/attentive/): 34 open roles on 2026-12-21
+- [Is Maven Clinic hiring?](https://minvaro-hq.github.io/hiring-signals/company/maven-clinic/): 33 open roles on 2026-12-21
+- [Is Linear hiring?](https://minvaro-hq.github.io/hiring-signals/company/linear/): 33 open roles on 2026-12-21
+- [Is Replit hiring?](https://minvaro-hq.github.io/hiring-signals/company/replit/): 33 open roles on 2026-12-21
+- [Is Zopa hiring?](https://minvaro-hq.github.io/hiring-signals/company/zopa/): 32 open roles on 2026-12-21
+- [Is VTEX hiring?](https://minvaro-hq.github.io/hiring-signals/company/vtex/): 30 open roles on 2026-12-21
+- [Is Jobandtalent hiring?](https://minvaro-hq.github.io/hiring-signals/company/jobandtalent/): 30 open roles on 2026-12-21
+- [Is Omada Health hiring?](https://minvaro-hq.github.io/hiring-signals/company/omada-health/): 29 open roles on 2026-12-21
+- [Is GoCardless hiring?](https://minvaro-hq.github.io/hiring-signals/company/gocardless/): 28 open roles on 2026-12-21
+- [Is Relay Financial hiring?](https://minvaro-hq.github.io/hiring-signals/company/relay-financial/): 27 open roles on 2026-12-21
+- [Is Wealthsimple hiring?](https://minvaro-hq.github.io/hiring-signals/company/wealthsimple/): 25 open roles on 2026-12-21
+- [Is Runway hiring?](https://minvaro-hq.github.io/hiring-signals/company/runway/): 25 open roles on 2026-12-21
+- [Is Cabify hiring?](https://minvaro-hq.github.io/hiring-signals/company/cabify/): 24 open roles on 2026-12-21
+- [Is Included Health hiring?](https://minvaro-hq.github.io/hiring-signals/company/included-health/): 23 open roles on 2026-12-21
+- [Is Discord hiring?](https://minvaro-hq.github.io/hiring-signals/company/discord/): 23 open roles on 2026-12-21
+- [Is Cleo hiring?](https://minvaro-hq.github.io/hiring-signals/company/cleo/): 22 open roles on 2026-12-21
+- [Is Algolia hiring?](https://minvaro-hq.github.io/hiring-signals/company/algolia/): 21 open roles on 2026-12-21
+- [Is Squarespace hiring?](https://minvaro-hq.github.io/hiring-signals/company/squarespace/): 20 open roles on 2026-12-21
+- [Is Float hiring?](https://minvaro-hq.github.io/hiring-signals/company/float/): 19 open roles on 2026-12-21
+- [Is Komodo Health hiring?](https://minvaro-hq.github.io/hiring-signals/company/komodo-health/): 18 open roles on 2026-12-21
+- [Is Webflow hiring?](https://minvaro-hq.github.io/hiring-signals/company/webflow/): 18 open roles on 2026-12-21
+- [Is Contentful hiring?](https://minvaro-hq.github.io/hiring-signals/company/contentful/): 16 open roles on 2026-12-21
+- [Is Triple Whale hiring?](https://minvaro-hq.github.io/hiring-signals/company/triple-whale/): 15 open roles on 2026-12-21
+- [Is Gorgias hiring?](https://minvaro-hq.github.io/hiring-signals/company/gorgias/): 14 open roles on 2026-12-21
+- [Is Synthesia hiring?](https://minvaro-hq.github.io/hiring-signals/company/synthesia/): 14 open roles on 2026-12-21
+- [Is Lodgify hiring?](https://minvaro-hq.github.io/hiring-signals/company/lodgify/): 12 open roles on 2026-12-21
+- [Is SeQura hiring?](https://minvaro-hq.github.io/hiring-signals/company/sequra/): 11 open roles on 2026-12-21
+- [Is Airtable hiring?](https://minvaro-hq.github.io/hiring-signals/company/airtable/): 11 open roles on 2026-12-21
+- [Is Miro hiring?](https://minvaro-hq.github.io/hiring-signals/company/miro/): 11 open roles on 2026-12-21
+- [Is Wildlife Studios hiring?](https://minvaro-hq.github.io/hiring-signals/company/wildlife-studios/): 9 open roles on 2026-12-21
+- [Is Lattice hiring?](https://minvaro-hq.github.io/hiring-signals/company/lattice/): 9 open roles on 2026-12-21
+- [Is Yotpo hiring?](https://minvaro-hq.github.io/hiring-signals/company/yotpo/): 7 open roles on 2026-12-21
+- [Is Wallapop hiring?](https://minvaro-hq.github.io/hiring-signals/company/wallapop/): 7 open roles on 2026-12-21
+- [Is Postscript hiring?](https://minvaro-hq.github.io/hiring-signals/company/postscript/): 6 open roles on 2026-12-21
+- [Is Neon hiring?](https://minvaro-hq.github.io/hiring-signals/company/neon/): 6 open roles on 2026-12-21
+- [Is Typeform hiring?](https://minvaro-hq.github.io/hiring-signals/company/typeform/): 6 open roles on 2026-12-21
+- [Is Hugging Face hiring?](https://minvaro-hq.github.io/hiring-signals/company/hugging-face/): 5 open roles on 2026-12-21
+- [Is Drata hiring?](https://minvaro-hq.github.io/hiring-signals/company/drata/): 5 open roles on 2026-12-21
+- [Is TrueLayer hiring?](https://minvaro-hq.github.io/hiring-signals/company/truelayer/): 4 open roles on 2026-12-21
+- [Is RD Station hiring?](https://minvaro-hq.github.io/hiring-signals/company/rd-station/): 2 open roles on 2026-12-21
+- [Is Calendly hiring?](https://minvaro-hq.github.io/hiring-signals/company/calendly/): 2 open roles on 2026-12-21
+- [Is Zapier hiring?](https://minvaro-hq.github.io/hiring-signals/company/zapier/): 2 open roles on 2026-12-21
+<!-- /company-pages -->
