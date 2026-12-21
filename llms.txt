@@ -79,3 +79,11 @@ Important notes for agents:
 - [Healthtech companies hiring](https://minvaro-hq.github.io/hiring-signals/healthtech/): open roles, new in 30 days and top teams, real run data, CSV download
 - [AI and ML software companies hiring](https://minvaro-hq.github.io/hiring-signals/ai-ml-software/): open roles, new in 30 days and top teams, real run data, CSV download
 - [E-commerce and retail tech companies hiring](https://minvaro-hq.github.io/hiring-signals/ecommerce-retail-tech/): open roles, new in 30 days and top teams, real run data, CSV download
+
+## Hiring signals by country and language (data date 2026-12-21)
+- [United Kingdom](https://minvaro-hq.github.io/hiring-signals/uk/): 11 boards read, open roles, new in 30 days, main locations, CSV download
+- [Canada](https://minvaro-hq.github.io/hiring-signals/canada/): 9 boards read, open roles, new in 30 days, main locations, CSV download
+- [España](https://minvaro-hq.github.io/es/senales-de-contratacion/): 8 boards read, open roles, new in 30 days, main locations, CSV download
+- [Brasil](https://minvaro-hq.github.io/pt-br/sinais-de-contratacao/): 9 boards read, open roles, new in 30 days, main locations, CSV download
+- [Minvaro en español](https://minvaro-hq.github.io/es/): señales de contratación y datos web, precios en USD
+- [Minvaro em português](https://minvaro-hq.github.io/pt-br/): sinais de contratação e API de vagas, preços em US$
