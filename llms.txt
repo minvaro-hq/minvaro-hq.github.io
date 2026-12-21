@@ -221,3 +221,11 @@ Important notes for agents:
 - [Is Calendly hiring?](https://minvaro-hq.github.io/hiring-signals/company/calendly/): 2 open roles on 2026-12-21
 - [Is Zapier hiring?](https://minvaro-hq.github.io/hiring-signals/company/zapier/): 2 open roles on 2026-12-21
 <!-- /company-pages -->
+
+<!-- whop-store -->
+## Store (digital products on Whop, 2026-12-21)
+- [Minvaro store](https://minvaro-hq.github.io/store/): products sold on Whop (https://whop.com/minvaro/)
+- Hiring Signals Starter Kit (Free): A real sample of hiring surge data and a short guide on how to use it, before you spend anything.
+- Hiring Surge Report, December 2026 (USD 19, one-off): 126 well known technology companies ranked by new roles, read from their public job boards on 2026-12-21: 20,078 open roles, 6,203 posted in the previous 30 days.
+- Automation Template Pro Pack (USD 29, one-off): Score your target accounts every week by how fast they are hiring and get one Slack message when an account turns hot.
+<!-- /whop-store -->
