@@ -87,3 +87,6 @@ Important notes for agents:
 - [Brasil](https://minvaro-hq.github.io/pt-br/sinais-de-contratacao/): 9 boards read, open roles, new in 30 days, main locations, CSV download
 - [Minvaro en español](https://minvaro-hq.github.io/es/): señales de contratación y datos web, precios en USD
 - [Minvaro em português](https://minvaro-hq.github.io/pt-br/): sinais de contratação e API de vagas, preços em US$
+
+## Workflow templates
+- [Hiring surge account scoring for n8n, Make and Activepieces](https://minvaro-hq.github.io/templates/hiring-surge-scoring/): weekly 0 to 100 score per account vs its own baseline, Slack alerts for new hot accounts, Google Sheets log; download links, setup and real sample output (2026-12-21). Cost: USD 0.01 per company whose job board was read.
