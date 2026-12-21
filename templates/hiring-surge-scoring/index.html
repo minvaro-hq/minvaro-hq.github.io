@@ -67,6 +67,7 @@ ol li,ul li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:56px
 <li>Open <strong>Workflow settings</strong>: companies, target teams, keywords, scores, sheet URL, Slack channel, max cost per run.</li>
 <li>Create a <strong>Scores</strong> tab with <a href="https://minvaro-hq.github.io/templates/hiring-surge-scoring/scores-header.csv">this header row</a>, run a test, then activate. Baselines are kept in workflow static data, which n8n saves only for active (not manual) runs.</li></ol>
 <h3>Make</h3>
+<p>Preview it on Make first: <a href="https://us2.make.com/public/shared-scenario/R0OcnamHzxE/hiring-surge-account-scoring-minvaro-te">public Make scenario page</a> (view only; connections are not shared).</p>
 <ol><li>Create a scenario, open the <strong>...</strong> menu, choose <strong>Import Blueprint</strong> and pick the <a href="https://minvaro-hq.github.io/templates/hiring-surge-scoring/hiring-surge-account-scoring-slack.make-blueprint.json" download>Make blueprint</a>.</li>
 <li>Create the Apify, Google and Slack connections, then pick the spreadsheet in the three Google Sheets modules and the channel in the two Slack modules (left empty on purpose).</li>
 <li>Edit the first module (<strong>Settings</strong>): companies and keywords as JSON lists, target teams and seniority levels as comma lists without spaces after commas (they must match the Actor's names, such as <code>Engineering,Sales</code>), scores, cooldown, max cost.</li>
