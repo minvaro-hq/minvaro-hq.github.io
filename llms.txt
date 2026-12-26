@@ -223,12 +223,11 @@ Important notes for agents:
 <!-- /company-pages -->
 
 <!-- whop-store -->
-## Store (digital products on Whop, 2026-12-21)
+## Store: CRM-ready hiring signals (2026-12-26)
 - [Minvaro store](https://minvaro-hq.github.io/store/): products sold on Whop (https://whop.com/minvaro/)
-- Hiring Signals Starter Kit (Free): A real sample of hiring surge data and a short guide on how to use it, before you spend anything.
-- Hiring Surge Report, December 2026 (USD 19, one-off): 126 well known technology companies ranked by new roles, read from their public job boards on 2026-12-21: 20,078 open roles, 6,203 posted in the previous 30 days.
-- Automation Template Pro Pack (USD 29, one-off): Score your target accounts every week by how fast they are hiring and get one Slack message when an account turns hot.
-- Hiring Surge Weekly (USD 49 per month, 7 day free trial): Every Monday: the companies hiring fastest across 10 industries in the US, Canada, the UK, Spain and Brazil, ranked by new roles and posted in your members forum on Whop with a notification.
+- Free Weekly Hiring Spikes (Free): Every week, the 10 companies whose hiring jumped the most, in a CSV you can import into HubSpot or join with your contacts in Instantly or Smartlead.
+- Hiring Surge Weekly (USD 49 per month, 7 day free trial): CRM-ready hiring signals every Monday: the companies that opened the most new roles across 10 industries in the US, Canada, the UK, Spain and Brazil, as a CSV ready for HubSpot, Instantly or Smartlead, posted in your members forum on Whop.
 - Agency Watchlist (USD 149 per month): Send us your account list once (up to 1,000 company domains). Every week you get only the accounts that opened new roles, with counts, teams and job board links. Built for GTM agencies and staffing firms.
-- [Affiliate program](https://minvaro-hq.github.io/affiliates/): 30% recurring on Hiring Surge Weekly, 20% recurring on Agency Watchlist, 30% on one-off products (https://whop.com/minvaro/affiliates)
+- Custom Radar (USD 299 to 499 per month, invoiced by PayPal, contact minvaro.global@gmail.com): A hiring monitoring and alerts service built around your markets: we watch the companies, countries, industries and teams you choose and alert you when hiring moves.
+- [Affiliate program](https://minvaro-hq.github.io/affiliates/): 40% recurring on Hiring Surge Weekly and Agency Watchlist, first 25 partners (https://whop.com/minvaro/affiliates)
 <!-- /whop-store -->
