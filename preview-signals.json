@@ -1,9 +1,10 @@
 {
- "generated_at": "2026-12-27T00:32:53Z",
+ "generated_at": "2026-12-27T00:51:08Z",
  "window_days": 7,
  "min_new_roles": 3,
  "method": "Roles first published in the last 7 days on each company's public ATS job board (exact counts). growth_pct = new_roles_7d / total_open. employees_estimate is an approximate public figure (employees_source); companies over about 1,000 staff are excluded.",
- "count": 18,
+ "min_new_roles_note": "Brazil rows (holiday week, from 2026-12-26) are shown at any count; rows under min_new_roles carry metric holiday_low_volume and show total open roles.",
+ "count": 25,
  "companies": [
   {
    "company": "Thought Machine",
@@ -25,7 +26,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/thought-machine",
    "employees_estimate": "about 550",
    "employees_source": "Enrich Layer, Dec 2026: https://enrichlayer.com/company/thought-machine",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Render",
@@ -47,7 +48,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/render",
    "employees_estimate": "about 250",
    "employees_source": "Tracxn 2026-10-31 (233) and LinkedIn snippet (251): https://tracxn.com/d/companies/render/__areTKBDx6cbsqhJUgtno9iiOHYv6sR5gLA4saBr4k3k",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "OakNorth",
@@ -69,7 +70,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/oaknorth",
    "employees_estimate": "about 670",
    "employees_source": "LinkedIn public page, Nov 2026 (665) and Tracxn Oct 2026 (681): https://linkedin.com/company/oaknorth-bank",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Baseten",
@@ -91,7 +92,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/baseten",
    "employees_estimate": "about 660",
    "employees_source": "TipRanks, 2026-12-21 (663): https://www.tipranks.com/private-companies/baseten",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Benevity",
@@ -113,7 +114,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/benevity",
    "employees_estimate": "about 715",
    "employees_source": "Tracxn, 2026-11-30 (714): https://tracxn.com/d/companies/benevity/__wjzkQ3Sc5jxroDcwp3T5QMNNxBfF32mPxTgw6UAtx9w",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Motorway",
@@ -135,7 +136,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/motorway",
    "employees_estimate": "about 480",
    "employees_source": "LinkedIn snippet / TipRanks, 2026-12-21 (482): https://www.tipranks.com/private-companies/motorway",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Socure",
@@ -157,7 +158,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/socure",
    "employees_estimate": "about 700",
    "employees_source": "Dealroom, Oct 2026 (690): https://dealroom.co/companies/socure",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Isomorphic Labs",
@@ -179,7 +180,7 @@
    "jobs_url": "https://job-boards.greenhouse.io/isomorphiclabs",
    "employees_estimate": "about 515",
    "employees_source": "TipRanks, 2026-12-21 (516; Alphabet-owned): https://www.tipranks.com/private-companies/isomorphic-labs",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Quantexa",
@@ -201,7 +202,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/quantexa",
    "employees_estimate": "about 890",
    "employees_source": "Tracxn 2026-11-30 (886) and LinkedIn snippet (888): https://tracxn.com/d/companies/quantexa/__r62ZeHP1_-LYRyTZG1OOenF_ZdCaFRt2v-mlcVTqYb0",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Zenvia",
@@ -223,7 +224,7 @@
    "jobs_url": "https://zenvia.gupy.io/",
    "employees_estimate": "about 750",
    "employees_source": "LinkedIn public page, Nov 2026 (746): https://linkedin.com/company/zenvia-inc",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Paddle",
@@ -245,7 +246,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/paddle",
    "employees_estimate": "about 440",
    "employees_source": "Enrich Layer, Dec 2026 (438): https://enrichlayer.com/company/paddle",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Flagstone",
@@ -267,7 +268,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/flagstone",
    "employees_estimate": "about 390",
    "employees_source": "LinkedIn public page, Dec 2026 (392): https://linkedin.com/company/flagstone-group-ltd",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Synthesia",
@@ -289,7 +290,29 @@
    "jobs_url": "https://jobs.ashbyhq.com/synthesia",
    "employees_estimate": "850 to 950",
    "employees_source": "Revelio Labs Jun 2026 (844) and LinkedIn Nov 2026 (939): https://www.reveliolabs.com/companies/synthesia/employees",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
+  },
+  {
+   "company": "Inmetrics",
+   "website": "https://inmetrics.com",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 2,
+    "Product": 0,
+    "Other": 1
+   },
+   "new_roles_7d": 3,
+   "total_open": 16,
+   "growth_pct": 18.8,
+   "ats": "Gupy",
+   "suggested_angle": "2 new sales roles: pitch sales tooling, outsourced SDRs or sales recruiting.",
+   "suggested_angle_es": "2 vacantes nuevas de ventas: ofrecé herramientas comerciales, SDR tercerizados o reclutamiento de ventas.",
+   "suggested_angle_pt": "2 vagas novas de vendas: ofereça ferramentas comerciais, SDRs terceirizados ou recrutamento de vendas.",
+   "jobs_url": "https://inmetrics.gupy.io/",
+   "employees_estimate": "about 540 to 600",
+   "employees_source": "TI Inside, Jan 2026 (around 600: https://tiinside.com.br/en/21/01/2026/Inmetrics-repositions-its-role-as-a-provider-of-AI-solutions./); PitchBook 542",
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Float",
@@ -311,7 +334,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/float",
    "employees_estimate": "about 225",
    "employees_source": "Tracxn, 2026-11-30 (223): https://tracxn.com/d/companies/float/__b85JXPuk7vSXLQwCttAAsi7GW_0UjQ50cYdxOAf2nPs",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Granola",
@@ -333,7 +356,7 @@
    "jobs_url": "https://jobs.ashbyhq.com/granola",
    "employees_estimate": "about 185",
    "employees_source": "LinkedIn snippet, Dec 2026 (185): https://linkedin.com/company/meetgranola",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "PhysicsX",
@@ -355,7 +378,7 @@
    "jobs_url": "https://job-boards.greenhouse.io/physicsx",
    "employees_estimate": "about 360",
    "employees_source": "Tracxn, 2026-11-30 (358): https://tracxn.com/d/companies/physicsx/__hok5fdWTydefwCO1e175XVPJRWdbtq9y2OjcJDzTacs",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Butternut Box",
@@ -377,7 +400,7 @@
    "jobs_url": "https://job-boards.greenhouse.io/butternutbox",
    "employees_estimate": "about 575",
    "employees_source": "LinkedIn snippet, Dec 2026 (576): https://linkedin.com/company/butternut-box",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
   },
   {
    "company": "Kaluza",
@@ -399,7 +422,151 @@
    "jobs_url": "https://jobs.ashbyhq.com/kaluza",
    "employees_estimate": "about 640 to 690",
    "employees_source": "LinkedIn snippet Dec 2026 (631) and Tracxn Oct 2026 (687): https://tracxn.com/d/companies/kaluza/__teM__YYDoUhtWZxbPhwswk0hPP05u6XRwu3ZLBNRmDw",
-   "read_at": "2026-12-27T00:32:53Z"
+   "read_at": "2026-12-27T00:51:08Z"
+  },
+  {
+   "company": "Ploomes",
+   "website": "https://ploomes.com",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 2,
+    "Product": 0,
+    "Other": 0
+   },
+   "new_roles_7d": 2,
+   "total_open": 6,
+   "growth_pct": 33.3,
+   "ats": "Gupy",
+   "suggested_angle": "2 new sales roles: pitch sales tooling, outsourced SDRs or sales recruiting.",
+   "suggested_angle_es": "2 vacantes nuevas de ventas: ofrecé herramientas comerciales, SDR tercerizados o reclutamiento de ventas.",
+   "suggested_angle_pt": "2 vagas novas de vendas: ofereça ferramentas comerciais, SDRs terceirizados ou recrutamento de vendas.",
+   "jobs_url": "https://ploomes.gupy.io/",
+   "employees_estimate": "about 250",
+   "employees_source": "Ploomes own site (+250 colaboradores: https://www.ploomes.com/quem-somos); LinkedIn 255, Dec 2026",
+   "read_at": "2026-12-27T00:51:08Z",
+   "metric": "holiday_low_volume",
+   "metric_note": "Holiday week: 2 roles first published in the last 7 days (exact count, below the 3 threshold); 6 open roles in total."
+  },
+  {
+   "company": "Intelipost",
+   "website": "https://intelipost.com.br",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 0,
+    "Product": 0,
+    "Other": 2
+   },
+   "new_roles_7d": 2,
+   "total_open": 7,
+   "growth_pct": 28.6,
+   "ats": "Gupy",
+   "suggested_angle": "2 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
+   "suggested_angle_es": "2 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
+   "suggested_angle_pt": "2 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
+   "jobs_url": "https://intelipost.gupy.io/",
+   "employees_estimate": "about 250",
+   "employees_source": "Intelipost careers page (mais de 250 colaboradores: https://intelipost.gupy.io/); Tracxn 227, Aug 2026",
+   "read_at": "2026-12-27T00:51:08Z",
+   "metric": "holiday_low_volume",
+   "metric_note": "Holiday week: 2 roles first published in the last 7 days (exact count, below the 3 threshold); 7 open roles in total."
+  },
+  {
+   "company": "Zallpy Digital",
+   "website": "https://zallpy.com",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 1,
+    "Sales": 0,
+    "Product": 0,
+    "Other": 1
+   },
+   "new_roles_7d": 2,
+   "total_open": 18,
+   "growth_pct": 11.1,
+   "ats": "InHire",
+   "suggested_angle": "1 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
+   "suggested_angle_es": "1 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
+   "suggested_angle_pt": "1 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
+   "jobs_url": "https://zallpy.inhire.app/vagas",
+   "employees_estimate": "about 450 to 550",
+   "employees_source": "LinkedIn public page, Dec 2026 (454: https://linkedin.com/company/zallpy-digital); PitchBook 546, Sep 2025",
+   "read_at": "2026-12-27T00:51:08Z",
+   "metric": "holiday_low_volume",
+   "metric_note": "Holiday week: 2 roles first published in the last 7 days (exact count, below the 3 threshold); 18 open roles in total."
+  },
+  {
+   "company": "Saipos",
+   "website": "https://saipos.com",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 1,
+    "Product": 0,
+    "Other": 1
+   },
+   "new_roles_7d": 2,
+   "total_open": 19,
+   "growth_pct": 10.5,
+   "ats": "Gupy",
+   "suggested_angle": "1 new sales roles: pitch sales tooling, outsourced SDRs or sales recruiting.",
+   "suggested_angle_es": "1 vacantes nuevas de ventas: ofrecé herramientas comerciales, SDR tercerizados o reclutamiento de ventas.",
+   "suggested_angle_pt": "1 vagas novas de vendas: ofereça ferramentas comerciais, SDRs terceirizados ou recrutamento de vendas.",
+   "jobs_url": "https://saipos.gupy.io/",
+   "employees_estimate": "about 400 to 570",
+   "employees_source": "Saipos own site (more than 400 colaboradores, 2026: https://saipos.com/sobre-a-saipos) and Tracxn (572, May 2026)",
+   "read_at": "2026-12-27T00:51:08Z",
+   "metric": "holiday_low_volume",
+   "metric_note": "Holiday week: 2 roles first published in the last 7 days (exact count, below the 3 threshold); 19 open roles in total."
+  },
+  {
+   "company": "Turbi",
+   "website": "https://turbi.com.br",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 0,
+    "Product": 0,
+    "Other": 2
+   },
+   "new_roles_7d": 2,
+   "total_open": 19,
+   "growth_pct": 10.5,
+   "ats": "InHire",
+   "suggested_angle": "2 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
+   "suggested_angle_es": "2 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
+   "suggested_angle_pt": "2 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
+   "jobs_url": "https://turbi.inhire.app/vagas",
+   "employees_estimate": "about 320 to 360",
+   "employees_source": "Times Brasil/CNBC, Jul 2026 (cerca de 320: https://timesbrasil.com.br/empresas-e-negocios/entrelinhas-de-mercado-turbi-mira-500-pontos-de-retirada-em-sp-e-aposta-em-ia-para-aluguel-de-carros-diz-ceo-daniel-prado/); PitchBook 358",
+   "read_at": "2026-12-27T00:51:08Z",
+   "metric": "holiday_low_volume",
+   "metric_note": "Holiday week: 2 roles first published in the last 7 days (exact count, below the 3 threshold); 19 open roles in total."
+  },
+  {
+   "company": "Solfácil",
+   "website": "https://solfacil.com.br",
+   "country": "Brazil",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 1,
+    "Product": 0,
+    "Other": 1
+   },
+   "new_roles_7d": 2,
+   "total_open": 25,
+   "growth_pct": 8.0,
+   "ats": "InHire",
+   "suggested_angle": "1 new sales roles: pitch sales tooling, outsourced SDRs or sales recruiting.",
+   "suggested_angle_es": "1 vacantes nuevas de ventas: ofrecé herramientas comerciales, SDR tercerizados o reclutamiento de ventas.",
+   "suggested_angle_pt": "1 vagas novas de vendas: ofereça ferramentas comerciais, SDRs terceirizados ou recrutamento de vendas.",
+   "jobs_url": "https://solfacil.inhire.app/vagas",
+   "employees_estimate": "about 420 to 450",
+   "employees_source": "PitchBook, Dec 2026 (420: https://pitchbook.com/profiles/company/433724-68); LinkedIn about 447",
+   "read_at": "2026-12-27T00:51:08Z",
+   "metric": "holiday_low_volume",
+   "metric_note": "Holiday week: 2 roles first published in the last 7 days (exact count, below the 3 threshold); 25 open roles in total."
   }
  ]
 }
