@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://minvaro-hq.github.io/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://minvaro-hq.github.io/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://minvaro-hq.github.io/use-cases/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://minvaro-hq.github.io/find-company-emails-from-website-list/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://minvaro-hq.github.io/shopify-competitor-price-tracking/</loc><lastmod>2026-12-17</lastmod></url>
@@ -42,8 +42,8 @@
 <url><loc>https://minvaro-hq.github.io/hiring-signals/canada/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/es/senales-de-contratacion/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/pt-br/sinais-de-contratacao/</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://minvaro-hq.github.io/es/</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://minvaro-hq.github.io/pt-br/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://minvaro-hq.github.io/es/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://minvaro-hq.github.io/pt-br/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/templates/hiring-surge-scoring/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/hiring-signals/company/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/hiring-signals/company/spacex/</loc><lastmod>2026-12-21</lastmod></url>
@@ -173,5 +173,7 @@
 <url><loc>https://minvaro-hq.github.io/hiring-signals/company/calendly/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/hiring-signals/company/zapier/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://minvaro-hq.github.io/store/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://minvaro-hq.github.io/affiliates/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://minvaro-hq.github.io/partners/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://minvaro-hq.github.io/es/partners/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://minvaro-hq.github.io/pt-br/partners/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
