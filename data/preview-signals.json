@@ -1,31 +1,10 @@
 {
- "generated_at": "2026-12-27T00:08:38Z",
+ "generated_at": "2026-12-27T00:32:53Z",
  "window_days": 7,
  "min_new_roles": 3,
- "method": "Roles first published in the last 7 days on each company's public ATS job board (exact counts). growth_pct = new_roles_7d / total_open. employees_estimate is an approximate range.",
- "count": 20,
+ "method": "Roles first published in the last 7 days on each company's public ATS job board (exact counts). growth_pct = new_roles_7d / total_open. employees_estimate is an approximate public figure (employees_source); companies over about 1,000 staff are excluded.",
+ "count": 18,
  "companies": [
-  {
-   "company": "Harvey",
-   "website": "https://www.harvey.ai",
-   "country": "US",
-   "department_mix": {
-    "Engineering": 17,
-    "Sales": 3,
-    "Product": 1,
-    "Other": 16
-   },
-   "new_roles_7d": 37,
-   "total_open": 329,
-   "growth_pct": 11.2,
-   "ats": "Ashby",
-   "suggested_angle": "17 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
-   "suggested_angle_es": "17 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
-   "suggested_angle_pt": "17 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
-   "jobs_url": "https://jobs.ashbyhq.com/harvey",
-   "employees_estimate": "400 to 700",
-   "read_at": "2026-12-27T00:08:38Z"
-  },
   {
    "company": "Thought Machine",
    "website": "https://www.thoughtmachine.net",
@@ -44,50 +23,9 @@
    "suggested_angle_es": "14 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
    "suggested_angle_pt": "14 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
    "jobs_url": "https://jobs.ashbyhq.com/thought-machine",
-   "employees_estimate": "500 to 700",
-   "read_at": "2026-12-27T00:08:38Z"
-  },
-  {
-   "company": "Hopper",
-   "website": "https://hopper.com",
-   "country": "Canada",
-   "department_mix": {
-    "Engineering": 9,
-    "Sales": 1,
-    "Product": 1,
-    "Other": 5
-   },
-   "new_roles_7d": 16,
-   "total_open": 65,
-   "growth_pct": 24.6,
-   "ats": "Ashby",
-   "suggested_angle": "9 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
-   "suggested_angle_es": "9 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
-   "suggested_angle_pt": "9 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
-   "jobs_url": "https://jobs.ashbyhq.com/hopper",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
-  },
-  {
-   "company": "Cohere",
-   "website": "https://cohere.com",
-   "country": "Canada",
-   "department_mix": {
-    "Engineering": 4,
-    "Sales": 0,
-    "Product": 0,
-    "Other": 7
-   },
-   "new_roles_7d": 11,
-   "total_open": 141,
-   "growth_pct": 7.8,
-   "ats": "Ashby",
-   "suggested_angle": "7 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
-   "suggested_angle_es": "7 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
-   "suggested_angle_pt": "7 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
-   "jobs_url": "https://jobs.ashbyhq.com/cohere",
-   "employees_estimate": "500 to 900",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 550",
+   "employees_source": "Enrich Layer, Dec 2026: https://enrichlayer.com/company/thought-machine",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Render",
@@ -107,8 +45,9 @@
    "suggested_angle_es": "7 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "7 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
    "jobs_url": "https://jobs.ashbyhq.com/render",
-   "employees_estimate": "150 to 300",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 250",
+   "employees_source": "Tracxn 2026-10-31 (233) and LinkedIn snippet (251): https://tracxn.com/d/companies/render/__areTKBDx6cbsqhJUgtno9iiOHYv6sR5gLA4saBr4k3k",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "OakNorth",
@@ -128,29 +67,9 @@
    "suggested_angle_es": "8 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "8 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
    "jobs_url": "https://jobs.ashbyhq.com/oaknorth",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
-  },
-  {
-   "company": "Writer",
-   "website": "https://writer.com",
-   "country": "US",
-   "department_mix": {
-    "Engineering": 5,
-    "Sales": 2,
-    "Product": 0,
-    "Other": 2
-   },
-   "new_roles_7d": 9,
-   "total_open": 46,
-   "growth_pct": 19.6,
-   "ats": "Ashby",
-   "suggested_angle": "5 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
-   "suggested_angle_es": "5 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
-   "suggested_angle_pt": "5 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
-   "jobs_url": "https://jobs.ashbyhq.com/writer",
-   "employees_estimate": "300 to 500",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 670",
+   "employees_source": "LinkedIn public page, Nov 2026 (665) and Tracxn Oct 2026 (681): https://linkedin.com/company/oaknorth-bank",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Baseten",
@@ -170,8 +89,9 @@
    "suggested_angle_es": "4 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
    "suggested_angle_pt": "4 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
    "jobs_url": "https://jobs.ashbyhq.com/baseten",
-   "employees_estimate": "150 to 300",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 660",
+   "employees_source": "TipRanks, 2026-12-21 (663): https://www.tipranks.com/private-companies/baseten",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Benevity",
@@ -191,8 +111,9 @@
    "suggested_angle_es": "6 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "6 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
    "jobs_url": "https://jobs.ashbyhq.com/benevity",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 715",
+   "employees_source": "Tracxn, 2026-11-30 (714): https://tracxn.com/d/companies/benevity/__wjzkQ3Sc5jxroDcwp3T5QMNNxBfF32mPxTgw6UAtx9w",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Motorway",
@@ -212,8 +133,9 @@
    "suggested_angle_es": "4 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "4 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
    "jobs_url": "https://jobs.ashbyhq.com/motorway",
-   "employees_estimate": "300 to 500",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 480",
+   "employees_source": "LinkedIn snippet / TipRanks, 2026-12-21 (482): https://www.tipranks.com/private-companies/motorway",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Socure",
@@ -233,13 +155,14 @@
    "suggested_angle_es": "3 vacantes nuevas de ventas: ofrecé herramientas comerciales, SDR tercerizados o reclutamiento de ventas.",
    "suggested_angle_pt": "3 vagas novas de vendas: ofereça ferramentas comerciais, SDRs terceirizados ou recrutamento de vendas.",
    "jobs_url": "https://jobs.ashbyhq.com/socure",
-   "employees_estimate": "400 to 600",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 700",
+   "employees_source": "Dealroom, Oct 2026 (690): https://dealroom.co/companies/socure",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
-   "company": "Flash",
-   "website": "https://flashapp.com.br",
-   "country": "Brazil",
+   "company": "Isomorphic Labs",
+   "website": "https://www.isomorphiclabs.com",
+   "country": "UK",
    "department_mix": {
     "Engineering": 1,
     "Sales": 1,
@@ -247,36 +170,16 @@
     "Other": 3
    },
    "new_roles_7d": 5,
-   "total_open": 21,
-   "growth_pct": 23.8,
-   "ats": "Lever",
+   "total_open": 41,
+   "growth_pct": 12.2,
+   "ats": "Greenhouse",
    "suggested_angle": "3 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
    "suggested_angle_es": "3 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "3 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
-   "jobs_url": "https://jobs.lever.co/flashapp",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
-  },
-  {
-   "company": "Contabilizei",
-   "website": "https://www.contabilizei.com.br",
-   "country": "Brazil",
-   "department_mix": {
-    "Engineering": 0,
-    "Sales": 1,
-    "Product": 1,
-    "Other": 3
-   },
-   "new_roles_7d": 5,
-   "total_open": 51,
-   "growth_pct": 9.8,
-   "ats": "InHire",
-   "suggested_angle": "3 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
-   "suggested_angle_es": "3 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
-   "suggested_angle_pt": "3 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
-   "jobs_url": "https://contabilizei.inhire.app/vagas",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
+   "jobs_url": "https://job-boards.greenhouse.io/isomorphiclabs",
+   "employees_estimate": "about 515",
+   "employees_source": "TipRanks, 2026-12-21 (516; Alphabet-owned): https://www.tipranks.com/private-companies/isomorphic-labs",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Quantexa",
@@ -296,8 +199,9 @@
    "suggested_angle_es": "4 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "4 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
    "jobs_url": "https://jobs.ashbyhq.com/quantexa",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 890",
+   "employees_source": "Tracxn 2026-11-30 (886) and LinkedIn snippet (888): https://tracxn.com/d/companies/quantexa/__r62ZeHP1_-LYRyTZG1OOenF_ZdCaFRt2v-mlcVTqYb0",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Zenvia",
@@ -317,8 +221,9 @@
    "suggested_angle_es": "2 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
    "suggested_angle_pt": "2 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
    "jobs_url": "https://zenvia.gupy.io/",
-   "employees_estimate": "700 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 750",
+   "employees_source": "LinkedIn public page, Nov 2026 (746): https://linkedin.com/company/zenvia-inc",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Paddle",
@@ -338,8 +243,9 @@
    "suggested_angle_es": "3 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
    "suggested_angle_pt": "3 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
    "jobs_url": "https://jobs.ashbyhq.com/paddle",
-   "employees_estimate": "300 to 500",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 440",
+   "employees_source": "Enrich Layer, Dec 2026 (438): https://enrichlayer.com/company/paddle",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Flagstone",
@@ -359,8 +265,9 @@
    "suggested_angle_es": "2 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
    "suggested_angle_pt": "2 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
    "jobs_url": "https://jobs.ashbyhq.com/flagstone",
-   "employees_estimate": "200 to 400",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "about 390",
+   "employees_source": "LinkedIn public page, Dec 2026 (392): https://linkedin.com/company/flagstone-group-ltd",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
    "company": "Synthesia",
@@ -380,50 +287,119 @@
    "suggested_angle_es": "2 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
    "suggested_angle_pt": "2 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
    "jobs_url": "https://jobs.ashbyhq.com/synthesia",
-   "employees_estimate": "400 to 600",
-   "read_at": "2026-12-27T00:08:38Z"
+   "employees_estimate": "850 to 950",
+   "employees_source": "Revelio Labs Jun 2026 (844) and LinkedIn Nov 2026 (939): https://www.reveliolabs.com/companies/synthesia/employees",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
-   "company": "Asaas",
-   "website": "https://www.asaas.com",
-   "country": "Brazil",
+   "company": "Float",
+   "website": "https://floatfinancial.com",
+   "country": "Canada",
+   "department_mix": {
+    "Engineering": 0,
+    "Sales": 1,
+    "Product": 0,
+    "Other": 2
+   },
+   "new_roles_7d": 3,
+   "total_open": 20,
+   "growth_pct": 15.0,
+   "ats": "Ashby",
+   "suggested_angle": "2 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
+   "suggested_angle_es": "2 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
+   "suggested_angle_pt": "2 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
+   "jobs_url": "https://jobs.ashbyhq.com/float",
+   "employees_estimate": "about 225",
+   "employees_source": "Tracxn, 2026-11-30 (223): https://tracxn.com/d/companies/float/__b85JXPuk7vSXLQwCttAAsi7GW_0UjQ50cYdxOAf2nPs",
+   "read_at": "2026-12-27T00:32:53Z"
+  },
+  {
+   "company": "Granola",
+   "website": "https://www.granola.ai",
+   "country": "UK",
    "department_mix": {
     "Engineering": 1,
-    "Sales": 3,
+    "Sales": 0,
     "Product": 0,
-    "Other": 0
+    "Other": 2
    },
-   "new_roles_7d": 4,
-   "total_open": 16,
-   "growth_pct": 25.0,
-   "ats": "Gupy",
-   "suggested_angle": "3 new sales roles: pitch sales tooling, outsourced SDRs or sales recruiting.",
-   "suggested_angle_es": "3 vacantes nuevas de ventas: ofrecé herramientas comerciales, SDR tercerizados o reclutamiento de ventas.",
-   "suggested_angle_pt": "3 vagas novas de vendas: ofereça ferramentas comerciais, SDRs terceirizados ou recrutamento de vendas.",
-   "jobs_url": "https://asaas.gupy.io/",
-   "employees_estimate": "500 to 1,000",
-   "read_at": "2026-12-27T00:08:38Z"
+   "new_roles_7d": 3,
+   "total_open": 27,
+   "growth_pct": 11.1,
+   "ats": "Ashby",
+   "suggested_angle": "2 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
+   "suggested_angle_es": "2 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
+   "suggested_angle_pt": "2 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
+   "jobs_url": "https://jobs.ashbyhq.com/granola",
+   "employees_estimate": "about 185",
+   "employees_source": "LinkedIn snippet, Dec 2026 (185): https://linkedin.com/company/meetgranola",
+   "read_at": "2026-12-27T00:32:53Z"
   },
   {
-   "company": "Vanta",
-   "website": "https://www.vanta.com",
-   "country": "US",
+   "company": "PhysicsX",
+   "website": "https://www.physicsx.ai",
+   "country": "UK",
    "department_mix": {
-    "Engineering": 2,
+    "Engineering": 0,
+    "Sales": 0,
+    "Product": 1,
+    "Other": 2
+   },
+   "new_roles_7d": 3,
+   "total_open": 42,
+   "growth_pct": 7.1,
+   "ats": "Greenhouse",
+   "suggested_angle": "2 new roles in ops, finance and G&A: pitch recruiting, HR tech or onboarding services.",
+   "suggested_angle_es": "2 vacantes nuevas en operaciones, finanzas y administración: ofrecé reclutamiento, HR tech u onboarding.",
+   "suggested_angle_pt": "2 vagas novas em operações, finanças e administrativo: ofereça recrutamento, HR tech ou onboarding.",
+   "jobs_url": "https://job-boards.greenhouse.io/physicsx",
+   "employees_estimate": "about 360",
+   "employees_source": "Tracxn, 2026-11-30 (358): https://tracxn.com/d/companies/physicsx/__hok5fdWTydefwCO1e175XVPJRWdbtq9y2OjcJDzTacs",
+   "read_at": "2026-12-27T00:32:53Z"
+  },
+  {
+   "company": "Butternut Box",
+   "website": "https://butternutbox.com",
+   "country": "UK",
+   "department_mix": {
+    "Engineering": 1,
     "Sales": 1,
     "Product": 0,
     "Other": 1
    },
-   "new_roles_7d": 4,
-   "total_open": 37,
-   "growth_pct": 10.8,
+   "new_roles_7d": 3,
+   "total_open": 45,
+   "growth_pct": 6.7,
+   "ats": "Greenhouse",
+   "suggested_angle": "1 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
+   "suggested_angle_es": "1 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
+   "suggested_angle_pt": "1 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
+   "jobs_url": "https://job-boards.greenhouse.io/butternutbox",
+   "employees_estimate": "about 575",
+   "employees_source": "LinkedIn snippet, Dec 2026 (576): https://linkedin.com/company/butternut-box",
+   "read_at": "2026-12-27T00:32:53Z"
+  },
+  {
+   "company": "Kaluza",
+   "website": "https://www.kaluza.com",
+   "country": "UK",
+   "department_mix": {
+    "Engineering": 3,
+    "Sales": 0,
+    "Product": 0,
+    "Other": 0
+   },
+   "new_roles_7d": 3,
+   "total_open": 48,
+   "growth_pct": 6.2,
    "ats": "Ashby",
-   "suggested_angle": "2 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
-   "suggested_angle_es": "2 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
-   "suggested_angle_pt": "2 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
-   "jobs_url": "https://jobs.ashbyhq.com/vanta",
-   "employees_estimate": "500 to 800",
-   "read_at": "2026-12-27T00:08:38Z"
+   "suggested_angle": "3 new engineering roles: pitch tech recruiting, dev tooling or nearshore engineering capacity.",
+   "suggested_angle_es": "3 vacantes nuevas de ingeniería: ofrecé reclutamiento técnico, herramientas para desarrolladores o equipos nearshore.",
+   "suggested_angle_pt": "3 vagas novas de engenharia: ofereça recrutamento tech, ferramentas para devs ou squads nearshore.",
+   "jobs_url": "https://jobs.ashbyhq.com/kaluza",
+   "employees_estimate": "about 640 to 690",
+   "employees_source": "LinkedIn snippet Dec 2026 (631) and Tracxn Oct 2026 (687): https://tracxn.com/d/companies/kaluza/__teM__YYDoUhtWZxbPhwswk0hPP05u6XRwu3ZLBNRmDw",
+   "read_at": "2026-12-27T00:32:53Z"
   }
  ]
 }

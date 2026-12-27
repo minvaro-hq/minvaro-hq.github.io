@@ -1,11 +1,12 @@
 (function(){
 var d=document,q=function(s,r){return(r||d).querySelector(s)},qa=function(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))};
-// Events: no cookies, nothing paid. Outbound links already carry UTM tags (Whop, Apify, GitHub) and mailto subjects carry [ref:...].
-// Cloudflare Web Analytics has no custom events, so each event is queued in window.mvq and sent with navigator.sendBeacon
-// only when window.MV_EV_URL is set (empty by default: no request is made).
+// Events: no cookies, no IDs, nothing paid. Outbound links also carry UTM tags (Whop, Apify, GitHub) and mailto subjects carry [ref:...].
+// Each event is queued in window.mvq and sent with navigator.sendBeacon to the free Cloudflare Worker minvaro-events
+// (Workers KV counters; see work/web/analytics-events.md). Payload: {event, page, lang, meta}.
+window.MV_EV_URL=window.MV_EV_URL||'https://minvaro-events.minvaro-global.workers.dev/e';
 window.mvq=window.mvq||[];
-function ev(n,v){var e={e:n,v:v||'',p:location.pathname,t:Date.now()};window.mvq.push(e);
- try{var c=JSON.parse(sessionStorage.getItem('mvq')||'[]');c.push(e);sessionStorage.setItem('mvq',JSON.stringify(c.slice(-50)))}catch(x){}
+function short(v){v=String(v||'');try{if(/^https?:/.test(v)){var u=new URL(v);return(u.hostname+u.pathname).slice(0,80)}}catch(x){}if(v.indexOf('mailto:')===0)return'mailto';return v.slice(0,80)}
+function ev(n,v){var e={event:n,page:location.pathname,lang:(d.documentElement.lang||'en').toLowerCase(),meta:short(v)};window.mvq.push(e);
  if(window.MV_EV_URL&&navigator.sendBeacon){try{navigator.sendBeacon(window.MV_EV_URL,JSON.stringify(e))}catch(x){}}}
 window.mvEv=ev;
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ev]');if(a)ev(a.getAttribute('data-ev'),a.getAttribute('href')||'')});
