@@ -6,9 +6,17 @@ var d=document,q=function(s,r){return(r||d).querySelector(s)},qa=function(s,r){r
 window.MV_EV_URL=window.MV_EV_URL||'https://minvaro-events.minvaro-global.workers.dev/e';
 window.mvq=window.mvq||[];
 function short(v){v=String(v||'');try{if(/^https?:/.test(v)){var u=new URL(v);return(u.hostname+u.pathname).slice(0,80)}}catch(x){}if(v.indexOf('mailto:')===0)return'mailto';return v.slice(0,80)}
-function ev(n,v){var e={event:n,page:location.pathname,lang:(d.documentElement.lang||'en').toLowerCase(),meta:short(v)};window.mvq.push(e);
+// UTM passthrough (2026-12-29, scheme in work/social/utm.md): the landing URL's utm_source/medium/campaign are kept in
+// sessionStorage for this visit only (no cookies, no IDs) and sent with every event; Whop links get the same utm_* so Whop
+// records the source on checkout. Internal tags (utm_source=minvaro-site) are ignored.
+var UTM='',LAND=0;try{var sp=new URLSearchParams(location.search),us=(sp.get('utm_source')||'').toLowerCase();
+ if(us&&us!=='minvaro-site'){UTM=[us,sp.get('utm_medium')||'',sp.get('utm_campaign')||''].join('/').toLowerCase().slice(0,90);sessionStorage.setItem('mv_utm',UTM);LAND=1}
+ else{UTM=sessionStorage.getItem('mv_utm')||''}}catch(x){}
+function ev(n,v){var e={event:n,page:location.pathname,lang:(d.documentElement.lang||'en').toLowerCase(),meta:short(v),utm:UTM};window.mvq.push(e);
  if(window.MV_EV_URL&&navigator.sendBeacon){try{navigator.sendBeacon(window.MV_EV_URL,JSON.stringify(e))}catch(x){}}}
 window.mvEv=ev;
+if(LAND)ev('pageview','utm-landing');
+if(UTM){var up=UTM.split('/');qa('a[href*="whop.com/"]').forEach(function(a){try{var u=new URL(a.href);u.searchParams.set('utm_source',up[0]);u.searchParams.set('utm_medium',up[1]||'');u.searchParams.set('utm_campaign',up[2]||'');a.href=u.toString()}catch(x){}})}
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ev]');if(a)ev(a.getAttribute('data-ev'),a.getAttribute('href')||'')});
 // Table filters
 var tb=q('#sig tbody'),f={c:'',d:''};
